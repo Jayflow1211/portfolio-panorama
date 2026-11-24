@@ -1,45 +1,45 @@
 {
-  "asof": "2026-11-25 05:40 CST",
+  "asof": "2026-11-25 05:57 CST",
   "account": {
     "name": "Xianjie Shen",
     "masked": "U****6865",
     "status": "ready"
   },
-  "source": "plaid+nasdaq_official_close+month_tab+rank+pending_fills+USOptions sheet premiums",
-  "nav": 117972.46,
-  "stock": 107063.86,
+  "source": "plaid+yahoo_official_close+month_tab+rank+pending_fills+USOptions sheet premiums",
+  "nav": 117627.45,
+  "stock": 106718.85,
   "opt": -9326.52,
   "cash": 20181.82,
   "other": 53.3,
   "realized": 39253.85,
   "risk": 86772,
-  "equity_unrealized": -36738.59,
+  "equity_unrealized": -37083.6,
   "open_short_contracts": 11,
   "equity_count": 8,
-  "stock_pct": 90.75,
-  "opt_pct": -7.91,
-  "cash_pct": 17.11,
+  "stock_pct": 90.73,
+  "opt_pct": -7.93,
+  "cash_pct": 17.16,
   "other_pct": 0.05,
-  "risk_pct": 73.55,
+  "risk_pct": 73.77,
   "daily_pl": null,
   "note_daily_pl": "Plaid/Finance holdings do not expose daily P/L; column left N/A",
   "allocation_abs": {
-    "sum": 136625.5,
+    "sum": 136280.49,
     "slices": [
       {
         "key": "cash",
         "label": "现金",
         "value": 20181.82,
         "signed": 20181.82,
-        "pct_nav": 17.11,
+        "pct_nav": 17.16,
         "color": "#22c55e"
       },
       {
         "key": "stock",
         "label": "股票",
-        "value": 107063.86,
-        "signed": 107063.86,
-        "pct_nav": 90.75,
+        "value": 106718.85,
+        "signed": 106718.85,
+        "pct_nav": 90.73,
         "color": "#38bdf8"
       },
       {
@@ -47,7 +47,7 @@
         "label": "期权",
         "value": 9326.52,
         "signed": -9326.52,
-        "pct_nav": -7.91,
+        "pct_nav": -7.93,
         "color": "#c084fc"
       },
       {
@@ -65,18 +65,18 @@
       "ticker": "SPCX",
       "name": "SpaceX Class A",
       "qty": 425,
-      "price": 126.4166,
-      "mv": 53727.06,
+      "price": 125.81,
+      "mv": 53469.25,
       "cost": 56615.8786,
       "sector": "AI基建",
       "color": "#c084fc",
-      "pl": -2888.82,
-      "pct_stock": 50.18,
-      "pct_nav": 45.54,
+      "pl": -3146.63,
+      "pct_stock": 50.1,
+      "pct_nav": 45.46,
       "daily_pl": null,
       "pending_plaid": true,
       "plaid_qty": 420,
-      "qty_source": "official Plaid 420 / 55970.8786 (Monday absorbed, conn 2026-11-24T06:50:49Z) plus IB confirm BOUGHT 5 SPCX @129 on 2026-11-24; book 56615.8786; price Nasdaq official 2026-11-24 16:00 ET close 126.4166; commission unknown, not invented",
+      "qty_source": "official Plaid 420 / 55970.8786 (Monday absorbed, conn 2026-11-24T06:50:49Z) plus IB confirm BOUGHT 5 SPCX @129 on 2026-11-24; book 56615.8786; commission unknown, not invented; price Yahoo Finance official regular-session close 2026-11-24 16:00:01 ET (NMS) 125.81; earlier 126.4166 overlay was not the official close",
       "pending_fills": [
         {
           "mrn": "5-17955325152600284-790774",
@@ -89,7 +89,7 @@
       "costs": {
         "brokerCostPerShare": 133.21,
         "displayBookTotal": 56615.8786,
-        "displayUnrealized": -2888.82,
+        "displayUnrealized": -3146.63,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 56615.8786,
         "plaidOfficial": {
@@ -126,7 +126,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": true,
           "inputAsOf": "2026-11-25T05:40:08+08:00",
-          "holdingsAsOf": "2026-11-25 05:40 CST",
+          "holdingsAsOf": "2026-11-25 05:57 CST",
           "asofMatched": true,
           "carryForward": false,
           "holdingsConnectionUpdated": null
@@ -188,18 +188,18 @@
       "ticker": "RKLB",
       "name": "Rocket Lab",
       "qty": 670,
-      "price": 46.22,
-      "mv": 30967.4,
+      "price": 45.98,
+      "mv": 30806.6,
       "cost": 51128.6782,
       "sector": "太空",
       "color": "#2563eb",
-      "pl": -20161.28,
-      "pct_stock": 28.92,
-      "pct_nav": 26.25,
+      "pl": -20322.08,
+      "pct_stock": 28.87,
+      "pct_nav": 26.19,
       "daily_pl": null,
       "pending_plaid": true,
       "plaid_qty": 650,
-      "qty_source": "official Plaid 650 / 50228.6782 (Monday absorbed, conn 2026-11-24T06:50:49Z) plus IB confirm BOUGHT 20 RKLB @45 on 2026-11-24; book 51128.6782; price Nasdaq official 2026-11-24 16:00 ET close 46.22; commission unknown, not invented",
+      "qty_source": "official Plaid 650 / 50228.6782 (Monday absorbed, conn 2026-11-24T06:50:49Z) plus IB confirm BOUGHT 20 RKLB @45 on 2026-11-24; book 51128.6782; commission unknown, not invented; price Yahoo Finance official regular-session close 2026-11-24 16:00:01 ET (NMS) 45.98; earlier 46.22 overlay was not the official close",
       "pending_fills": [
         {
           "mrn": "5-17955340755690531-790774",
@@ -212,7 +212,7 @@
       "costs": {
         "brokerCostPerShare": 76.31,
         "displayBookTotal": 51128.6782,
-        "displayUnrealized": -20161.28,
+        "displayUnrealized": -20322.08,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 51128.6782,
         "plaidOfficial": {
@@ -249,7 +249,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": true,
           "inputAsOf": "2026-11-25T05:40:08+08:00",
-          "holdingsAsOf": "2026-11-25 05:40 CST",
+          "holdingsAsOf": "2026-11-25 05:57 CST",
           "asofMatched": true,
           "carryForward": false,
           "holdingsConnectionUpdated": null
@@ -307,18 +307,18 @@
       "ticker": "NVDA",
       "name": "NVIDIA Corp",
       "qty": 50,
-      "price": 153.8739,
-      "mv": 7693.7,
+      "price": 155.38,
+      "mv": 7769,
       "cost": 7473.5001,
       "sector": "其他",
       "color": "#64748b",
-      "pl": 220.2,
-      "pct_stock": 7.19,
-      "pct_nav": 6.52,
+      "pl": 295.5,
+      "pct_stock": 7.28,
+      "pct_nav": 6.6,
       "daily_pl": null,
       "pending_plaid": true,
       "plaid_qty": 40,
-      "qty_source": "official Plaid 40 / 5893.5001 after Monday SOLD 10 absorbed (restated from prior average-cost estimate 5915.20016), plus IB confirm BOUGHT 10 NVDA @158 on 2026-11-24; book 7473.5001; price Nasdaq official 2026-11-24 16:00 ET close 153.8739; commission unknown, not invented",
+      "qty_source": "official Plaid 40 / 5893.5001 after Monday SOLD 10 absorbed (restated from prior average-cost estimate 5915.20016), plus IB confirm BOUGHT 10 NVDA @158 on 2026-11-24; book 7473.5001; commission unknown, not invented; price Yahoo Finance official regular-session close 2026-11-24 16:00:01 ET (NMS) 155.38 (NVIDIA IR 4:00 PM also 155.38); earlier 153.8739 overlay was not the official close",
       "pending_fills": [
         {
           "mrn": "5-17955309637390471-790774",
@@ -331,7 +331,7 @@
       "costs": {
         "brokerCostPerShare": 149.47,
         "displayBookTotal": 7473.5001,
-        "displayUnrealized": 220.2,
+        "displayUnrealized": 295.5,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 7473.5001,
         "plaidOfficial": {
@@ -368,7 +368,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": true,
           "inputAsOf": "2026-11-25T05:40:08+08:00",
-          "holdingsAsOf": "2026-11-25 05:40 CST",
+          "holdingsAsOf": "2026-11-25 05:57 CST",
           "asofMatched": true,
           "carryForward": false,
           "holdingsConnectionUpdated": null
@@ -427,19 +427,19 @@
       "ticker": "ECHO",
       "name": "EchoStar",
       "qty": 80,
-      "price": 85.27,
-      "mv": 6821.6,
+      "price": 85.6,
+      "mv": 6848,
       "cost": 9393.0002,
       "sector": "太空",
       "color": "#60a5fa",
-      "pl": -2571.4,
-      "pct_stock": 6.37,
-      "pct_nav": 5.78,
+      "pl": -2545,
+      "pct_stock": 6.42,
+      "pct_nav": 5.82,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 117.41,
         "displayBookTotal": 9393.0002,
-        "displayUnrealized": -2571.4,
+        "displayUnrealized": -2545,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 9393.0002,
         "plaidOfficial": {
@@ -476,7 +476,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-11-25 05:40 CST",
+          "holdingsAsOf": "2026-11-25 05:57 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -522,19 +522,19 @@
       "ticker": "APLD",
       "name": "Applied Digital",
       "qty": 300,
-      "price": 12.2,
-      "mv": 3660,
+      "price": 12.22,
+      "mv": 3666,
       "cost": 10412.8888,
       "sector": "AI基建",
       "color": "#9333ea",
-      "pl": -6752.89,
-      "pct_stock": 3.42,
-      "pct_nav": 3.1,
+      "pl": -6746.89,
+      "pct_stock": 3.44,
+      "pct_nav": 3.12,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 34.71,
         "displayBookTotal": 10412.8888,
-        "displayUnrealized": -6752.89,
+        "displayUnrealized": -6746.89,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 10412.8888,
         "plaidOfficial": {
@@ -571,7 +571,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-11-25 05:40 CST",
+          "holdingsAsOf": "2026-11-25 05:57 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -617,19 +617,19 @@
       "ticker": "ASTS",
       "name": "AST SpaceMobile Inc",
       "qty": 100,
-      "price": 23.92,
-      "mv": 2392,
+      "price": 23.6,
+      "mv": 2360,
       "cost": 4305.1013,
       "sector": "其他",
       "color": "#64748b",
-      "pl": -1913.1,
-      "pct_stock": 2.23,
-      "pct_nav": 2.03,
+      "pl": -1945.1,
+      "pct_stock": 2.21,
+      "pct_nav": 2.01,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 43.05,
         "displayBookTotal": 4305.1013,
-        "displayUnrealized": -1913.1,
+        "displayUnrealized": -1945.1,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 4305.1013,
         "plaidOfficial": {
@@ -666,7 +666,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-11-25 05:40 CST",
+          "holdingsAsOf": "2026-11-25 05:57 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -712,19 +712,19 @@
       "ticker": "HIMS",
       "name": "Hims & Hers",
       "qty": 100,
-      "price": 14.77,
-      "mv": 1477,
+      "price": 14.74,
+      "mv": 1474,
       "cost": 3672.4018,
       "sector": "医疗",
       "color": "#22c55e",
-      "pl": -2195.4,
+      "pl": -2198.4,
       "pct_stock": 1.38,
       "pct_nav": 1.25,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 36.72,
         "displayBookTotal": 3672.4018,
-        "displayUnrealized": -2195.4,
+        "displayUnrealized": -2198.4,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 3672.4018,
         "plaidOfficial": {
@@ -761,7 +761,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-11-25 05:40 CST",
+          "holdingsAsOf": "2026-11-25 05:57 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -807,19 +807,19 @@
       "ticker": "SOXL",
       "name": "Direxion Shares ETF Trust",
       "qty": 10,
-      "price": 32.51,
-      "mv": 325.1,
+      "price": 32.6,
+      "mv": 326,
       "cost": 801,
       "sector": "其他",
       "color": "#64748b",
-      "pl": -475.9,
-      "pct_stock": 0.3,
+      "pl": -475,
+      "pct_stock": 0.31,
       "pct_nav": 0.28,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 80.1,
         "displayBookTotal": 801,
-        "displayUnrealized": -475.9,
+        "displayUnrealized": -475,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 801,
         "plaidOfficial": {
@@ -856,7 +856,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-11-25 05:40 CST",
+          "holdingsAsOf": "2026-11-25 05:57 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -899,57 +899,57 @@
       }
     }
   ],
-  "stock_total": 107063.86,
+  "stock_total": 106718.85,
   "sectors": [
     {
       "name": "太空",
-      "amount": 37789,
-      "pct_stock": 35.3,
+      "amount": 37654.6,
+      "pct_stock": 35.28,
       "color": "#2563eb",
       "holdings": [
         {
           "ticker": "RKLB",
-          "amount": 30967.4,
-          "pct_stock": 28.92,
-          "pct_sector": 81.95
+          "amount": 30806.6,
+          "pct_stock": 28.87,
+          "pct_sector": 81.81
         },
         {
           "ticker": "ECHO",
-          "amount": 6821.6,
-          "pct_stock": 6.37,
-          "pct_sector": 18.05
+          "amount": 6848,
+          "pct_stock": 6.42,
+          "pct_sector": 18.19
         }
       ]
     },
     {
       "name": "AI基建",
-      "amount": 57387.06,
-      "pct_stock": 53.6,
+      "amount": 57135.25,
+      "pct_stock": 53.54,
       "color": "#9333ea",
       "holdings": [
         {
           "ticker": "SPCX",
-          "amount": 53727.06,
-          "pct_stock": 50.18,
-          "pct_sector": 93.62
+          "amount": 53469.25,
+          "pct_stock": 50.1,
+          "pct_sector": 93.58
         },
         {
           "ticker": "APLD",
-          "amount": 3660,
-          "pct_stock": 3.42,
-          "pct_sector": 6.38
+          "amount": 3666,
+          "pct_stock": 3.44,
+          "pct_sector": 6.42
         }
       ]
     },
     {
       "name": "医疗",
-      "amount": 1477,
+      "amount": 1474,
       "pct_stock": 1.38,
       "color": "#22c55e",
       "holdings": [
         {
           "ticker": "HIMS",
-          "amount": 1477,
+          "amount": 1474,
           "pct_stock": 1.38,
           "pct_sector": 100
         }
@@ -957,26 +957,26 @@
     },
     {
       "name": "其他",
-      "amount": 10410.8,
-      "pct_stock": 9.72,
+      "amount": 10455,
+      "pct_stock": 9.8,
       "color": "#64748b",
       "holdings": [
         {
           "ticker": "NVDA",
-          "amount": 7693.7,
-          "pct_stock": 7.19,
-          "pct_sector": 73.9
+          "amount": 7769,
+          "pct_stock": 7.28,
+          "pct_sector": 74.31
         },
         {
           "ticker": "ASTS",
-          "amount": 2392,
-          "pct_stock": 2.23,
-          "pct_sector": 22.98
+          "amount": 2360,
+          "pct_stock": 2.21,
+          "pct_sector": 22.57
         },
         {
           "ticker": "SOXL",
-          "amount": 325.1,
-          "pct_stock": 0.3,
+          "amount": 326,
+          "pct_stock": 0.31,
           "pct_sector": 3.12
         }
       ]
