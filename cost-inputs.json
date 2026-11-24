@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "asof": "2026-11-24T05:42:17+08:00",
+  "asof": "2026-11-25T05:40:08+08:00",
   "timezone": "Asia/Shanghai",
   "currency": "USD",
   "formula": "strategy_cost_per_share = (book_cost_total - unembedded_realized_stock_pnl - unembedded_realized_option_pnl) / shares",
@@ -16,31 +16,31 @@
   "records": [
     {
       "ticker": "SPCX",
-      "shares": "420.0000000000",
-      "book_cost_total": "55970.8786",
-      "book_cost_per_share": "133.2639966666666666666666667",
+      "shares": "425.0000000000",
+      "book_cost_total": "56615.8786",
+      "book_cost_per_share": "133.213832",
       "unembedded_realized_stock_pnl": "965.9661423",
       "unembedded_realized_option_pnl": "6685.0625634",
       "assignment_adjustment_excluded": "161.6220216",
-      "strategy_cost_total": "48319.8498943",
-      "strategy_cost_per_share": "115.0472616530952380952380952",
+      "strategy_cost_total": "48964.8498943",
+      "strategy_cost_per_share": "115.211411516",
       "status": "approximate",
-      "asof": "2026-11-24T05:42:17+08:00",
+      "asof": "2026-11-25T05:40:08+08:00",
       "currency": "USD",
       "coverage": {
         "queried_history_from": "2025-01-01",
-        "queried_history_to": "2026-11-23",
+        "queried_history_to": "2026-11-24",
         "first_returned_account_trade": "2025-02-24",
         "ticker_first_observed_trade": "20260612",
-        "ticker_last_observed_trade": "20261123",
+        "ticker_last_observed_trade": "20261124",
         "all_returned_trade_records_processed": true,
         "all_requested_period_stock_and_option_closes_matched": false,
         "source_reports_have_transfers_and_corporate_actions": false,
         "full_history_complete": false,
         "since_inception_verified": false,
         "remaining_basis_embedding_verified": false,
-        "reported_holdings_valuation_timestamp": "2026-11-21T09:35:42.402063+00:00",
-        "holdings_connection_updated_asia_shanghai": "2026-11-21T17:35:42.402063+08:00"
+        "reported_holdings_valuation_timestamp": "2026-11-24T06:50:49.127324+00:00",
+        "holdings_connection_updated_asia_shanghai": "2026-11-24T14:50:49.127324+08:00"
       },
       "fees_missing": [],
       "provenance": [
@@ -57,17 +57,20 @@
         "2026-11-19: no new SPCX stock or realized option fills; official Plaid still unabsorbed on Wednesday sales/125P close; valuation uses Nasdaq official 2026-11-19 16:00 ET close 138.43. Strategy/book figures unchanged from the Wednesday pending average-cost remaining 370 / 49437.900205.",
         "Plaid official holdings 2026-11-21T09:35:42Z snapshot absorbed Friday 2026-11-20 fills (SPCX 420 / 55970.8786). Prior pending average-cost estimate 56037.900205 restated to official remaining book; difference is commissions/fees in official Plaid, not invented.",
         "2026-11-23 IB trade confirmation: BOUGHT 1 SPCX Dec18'26 115 PUT @1.7 closing 11月 R11 (open H=3.3, sheet P=$160). Premium close is not in remaining stock book, subtracted once.",
-        "Nasdaq official 2026-11-23 16:00 ET close for valuation (SPCX 133.35). Remaining Dec18 115P @3.53 stays open and is not treated as realized."
+        "Nasdaq official 2026-11-23 16:00 ET close for valuation (SPCX 133.35). Remaining Dec18 115P @3.53 stays open and is not treated as realized.",
+        "Plaid official holdings 2026-11-24T06:50:49Z snapshot absorbed Monday 2026-11-23 fills (SPCX still 420 / 55970.8786; Monday option close already subtracted once as P=$160).",
+        "2026-11-24 IB trade confirmation: BOUGHT 5 SPCX @129 (gmail 1a20e13fe87c48da). Display book 55970.8786+645=56615.8786 for 425 shares pending official Plaid. Commission unknown, not invented. No Tuesday SPCX option close; remaining Dec18 115P @3.53 stays open and is not treated as realized.",
+        "Nasdaq official 2026-11-24 16:00 ET close for valuation (SPCX 126.4166)."
       ],
       "known_components": {
-        "scope": "Returned executions 2025-01-01 through 2026-11-09 (Flex) plus later IB confirm/sheet increments. Official Plaid remaining book is now 55970.8786/420 as of 2026-11-21T09:35:42Z (Friday 2026-11-20 fills absorbed). The previous pending estimate 56037.900205 was restated to this official remaining book (do not use both). Covered-period realized stock 965.9661423 is unchanged (no Monday SPCX stock trade). Option realized 6525.0625634 + Monday close P=$160 (BOT 1 SPCX Dec18'26 115P @1.7 vs H=3.3, 11月 R11) = 6685.0625634. Assignment credit 161.6220216 stays excluded from a second subtraction. The remaining Dec18 115P @3.53 is still open; its premium is not treated as realized. Commissions on the Monday close unknown, not invented.",
+        "scope": "Returned executions 2025-01-01 through 2026-11-09 (Flex) plus later IB confirm/sheet increments. Official Plaid remaining book is still 55970.8786/420 as of 2026-11-24T06:50:49Z (Monday absorbed). Display adds pending Tuesday BOUGHT 5 @129 (cash 645, commissions unknown) → 56615.8786/425. Covered-period realized stock 965.9661423 and option 6685.0625634 (includes Monday close P=$160) are unchanged; no Tuesday realized SPCX stock or option P&L. Assignment credit 161.6220216 stays excluded from a second subtraction. The remaining Dec18 115P @3.53 is still open; its premium is not treated as realized.",
         "realized_stock_net_in_covered_period": "965.9661423",
         "realized_option_net_excluding_embedded_puts_in_covered_period": "6685.0625634",
         "assigned_call_credit_included_once_in_option_pnl": "0",
-        "strategy_cost_total_if_no_earlier_unembedded_pnl": "48319.8498943",
-        "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "115.0472616530952380952380952",
-        "reconstructed_current_quantity": 420,
-        "reconstructed_broker_basis": "55970.8786",
+        "strategy_cost_total_if_no_earlier_unembedded_pnl": "48964.8498943",
+        "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "115.211411516",
+        "reconstructed_current_quantity": 425,
+        "reconstructed_broker_basis": "56615.8786",
         "broker_basis_minus_reconstruction": "0",
         "last_close_commission_verified": "0.7653",
         "previous_missing_fee_now_resolved": true,
@@ -80,7 +83,9 @@
         "nov20_stock_buy_qty": 50,
         "nov20_stock_buy_cash": "6600",
         "nov23_option_close_pnl": "160",
-        "official_plaid_book_after_friday_absorption": "55970.8786"
+        "official_plaid_book_after_friday_absorption": "55970.8786",
+        "nov24_stock_buy_qty": 5,
+        "nov24_stock_buy_cash": "645"
       },
       "gaps": [
         "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
@@ -95,7 +100,7 @@
         "strategy_fallback_text": null,
         "do_not_coerce_null_to_zero": true,
         "validate_shares_before_join": true,
-        "strategy_approximate_per_share": "115.0472616530952380952380952",
+        "strategy_approximate_per_share": "115.211411516",
         "strategy_prefix": null,
         "strategy_suffix": "已审计历史口径"
       },
@@ -103,38 +108,38 @@
         "status": "pending_official_book",
         "matches_institution_snapshot": false,
         "matches_original_statement_or_assignment_bridge": false,
-        "difference_vs_unrounded_fill_reconstruction": "official Plaid still 53446.3786/400; display 56037.900205/420 from confirmed fills, commissions unknown",
-        "meaning": "Average-cost remaining book after confirmed but not-yet-absorbed Nov 18 sales of 30 shares; will restate from official Plaid remaining book when absorbed, without double-counting the book change",
-        "holdings_valuation_timestamp_provided": false
+        "difference_vs_unrounded_fill_reconstruction": "official Plaid still 55970.8786/420; display 56615.8786/425 from confirmed Tuesday buy, commissions unknown",
+        "meaning": "Average-cost remaining book after confirmed but not-yet-absorbed Nov 24 buy of 5 shares; will restate from official Plaid remaining book when absorbed, without double-counting the book change",
+        "holdings_valuation_timestamp_provided": true
       }
     },
     {
       "ticker": "RKLB",
-      "shares": "650.0000000000",
-      "book_cost_total": "50228.6782",
-      "book_cost_per_share": "77.27488953846153846153846154",
+      "shares": "670.0000000000",
+      "book_cost_total": "51128.6782",
+      "book_cost_per_share": "76.31146",
       "unembedded_realized_stock_pnl": null,
       "unembedded_realized_option_pnl": null,
       "assignment_adjustment_excluded": "1846.12243",
       "strategy_cost_total": null,
       "strategy_cost_per_share": null,
       "status": "approximate",
-      "asof": "2026-11-24T05:42:17+08:00",
+      "asof": "2026-11-25T05:40:08+08:00",
       "currency": "USD",
       "coverage": {
         "queried_history_from": "2025-01-01",
-        "queried_history_to": "2026-11-20",
+        "queried_history_to": "2026-11-24",
         "first_returned_account_trade": "2025-02-24",
         "ticker_first_observed_trade": "20250808",
-        "ticker_last_observed_trade": "20261120",
+        "ticker_last_observed_trade": "20261124",
         "all_returned_trade_records_processed": true,
         "all_requested_period_stock_and_option_closes_matched": false,
         "source_reports_have_transfers_and_corporate_actions": false,
         "full_history_complete": false,
         "since_inception_verified": false,
         "remaining_basis_embedding_verified": false,
-        "reported_holdings_valuation_timestamp": "2026-11-21T09:35:42.402063+00:00",
-        "holdings_connection_updated_asia_shanghai": "2026-11-21T17:35:42.402063+08:00"
+        "reported_holdings_valuation_timestamp": "2026-11-24T06:50:49.127324+00:00",
+        "holdings_connection_updated_asia_shanghai": "2026-11-24T14:50:49.127324+08:00"
       },
       "fees_missing": [],
       "provenance": [
@@ -147,17 +152,20 @@
         "2026-11-19 IB trade confirmations: BOUGHT 10 RKLB @51 (13:17:17 ET) and BOUGHT 10 RKLB @51 (14:58:26 ET); commissions unknown, not invented",
         "Nasdaq official 2026-11-19 16:00 ET close for valuation (RKLB 50.99); display book 47736.8781+1020=48756.8781 for 620 shares pending official Plaid",
         "Plaid official holdings 2026-11-21T09:35:42Z snapshot absorbed Friday 2026-11-20 fills (RKLB 650 / 50228.6782). Prior pending estimate 50223.6781 restated to official remaining book.",
-        "2026-11-23: no new RKLB stock or realized option fills. Nasdaq official 2026-11-23 16:00 ET close for valuation (RKLB 49.63). Open Dec18 50P ×2 and LEAPS puts remain open and are not treated as realized."
+        "2026-11-23: no new RKLB stock or realized option fills. Nasdaq official 2026-11-23 16:00 ET close for valuation (RKLB 49.63). Open Dec18 50P ×2 and LEAPS puts remain open and are not treated as realized.",
+        "Plaid official holdings 2026-11-24T06:50:49Z snapshot absorbed Monday 2026-11-23 (RKLB still 650 / 50228.6782; no Monday RKLB stock or option close).",
+        "2026-11-24 IB trade confirmation: BOUGHT 20 RKLB @45 (gmail 1a20e2bce78c629c). Display book 50228.6782+900=51128.6782 for 670 shares pending official Plaid. Commission unknown, not invented. Open Dec18 50P ×2 and LEAPS puts remain open and are not treated as realized.",
+        "Nasdaq official 2026-11-24 16:00 ET close for valuation (RKLB 46.22)."
       ],
       "known_components": {
-        "scope": "Returned executions 2025-01-01 through 2026-11-09 (Flex) plus later IB confirm/sheet increments. Official Plaid remaining book is now 50228.6782/650 as of 2026-11-21T09:35:42Z (Friday 2026-11-20 fills absorbed). The previous pending estimate 50223.6781 was restated to this official remaining book (do not use both). Covered-period realized stock 15068.98268 and option 11525.7092296 are unchanged (no Monday RKLB stock trade or option close). Embedded assignment credit 1846.12243 stays excluded from a second subtraction. Open Dec18 50P contracts remain open; premium not treated as realized.",
+        "scope": "Returned executions 2025-01-01 through 2026-11-09 (Flex) plus later IB confirm/sheet increments. Official Plaid remaining book is still 50228.6782/650 as of 2026-11-24T06:50:49Z (Monday absorbed). Display adds pending Tuesday BOUGHT 20 @45 (cash 900, commissions unknown) → 51128.6782/670. Covered-period realized stock 15068.98268 and option 11525.7092296 are unchanged; no Tuesday realized RKLB stock or option P&L. Assignment credit 1846.12243 stays excluded from a second subtraction.",
         "realized_stock_net_in_covered_period": "15068.98268",
         "realized_option_net_excluding_embedded_puts_in_covered_period": "11525.7092296",
         "assigned_call_credit_included_once_in_option_pnl": "418.94388",
-        "strategy_cost_total_if_no_earlier_unembedded_pnl": "23633.9862904",
-        "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "36.35997890830769230769230769",
-        "reconstructed_current_quantity": 650,
-        "reconstructed_broker_basis": "50228.6782",
+        "strategy_cost_total_if_no_earlier_unembedded_pnl": "24533.9862904",
+        "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "36.61788998567164179104477612",
+        "reconstructed_current_quantity": 670,
+        "reconstructed_broker_basis": "51128.6782",
         "broker_basis_minus_reconstruction": "0",
         "nov11_option_close_pnl": "219",
         "nov19_stock_buy_qty": 20,
@@ -165,7 +173,9 @@
         "nov19_stock_buy_cash": "1020",
         "nov20_stock_buy_qty": 30,
         "nov20_stock_buy_cash": "1466.80",
-        "official_plaid_book_after_friday_absorption": "50228.6782"
+        "official_plaid_book_after_friday_absorption": "50228.6782",
+        "nov24_stock_buy_qty": 20,
+        "nov24_stock_buy_cash": "900"
       },
       "gaps": [
         "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
@@ -181,7 +191,7 @@
         "strategy_fallback_text": null,
         "do_not_coerce_null_to_zero": true,
         "validate_shares_before_join": true,
-        "strategy_approximate_per_share": "36.35997890830769230769230769",
+        "strategy_approximate_per_share": "36.61788998567164179104477612",
         "strategy_prefix": null,
         "strategy_suffix": "已审计历史口径"
       },
@@ -189,9 +199,9 @@
         "status": "pending_official_book",
         "matches_institution_snapshot": false,
         "matches_original_statement_or_assignment_bridge": false,
-        "difference_vs_unrounded_fill_reconstruction": "official Plaid still 47736.8781/600; display 48756.8781/620 after confirmed BOUGHT 20 @51",
-        "meaning": "Pending official-book estimate after confirmed but not-yet-absorbed Nov 19 buys of 20 shares @51; will restate from official Plaid remaining book when absorbed, without double-counting the book change",
-        "holdings_valuation_timestamp_provided": false
+        "difference_vs_unrounded_fill_reconstruction": "official Plaid still 50228.6782/650; display 51128.6782/670 from confirmed Tuesday buy, commissions unknown",
+        "meaning": "Average-cost remaining book after confirmed but not-yet-absorbed Nov 24 buy of 20 shares; will restate from official Plaid remaining book when absorbed, without double-counting the book change",
+        "holdings_valuation_timestamp_provided": true
       }
     },
     {
@@ -536,31 +546,31 @@
     },
     {
       "ticker": "NVDA",
-      "shares": "40.0000000000",
-      "book_cost_total": "5915.20016",
-      "book_cost_per_share": "147.880004",
+      "shares": "50.0000000000",
+      "book_cost_total": "7473.5001",
+      "book_cost_per_share": "149.470002",
       "unembedded_realized_stock_pnl": null,
       "unembedded_realized_option_pnl": null,
       "assignment_adjustment_excluded": null,
       "strategy_cost_total": null,
       "strategy_cost_per_share": null,
       "status": "partial",
-      "asof": "2026-11-24T05:42:17+08:00",
+      "asof": "2026-11-25T05:40:08+08:00",
       "currency": "USD",
       "coverage": {
         "queried_history_from": "2026-11-19",
-        "queried_history_to": "2026-11-23",
+        "queried_history_to": "2026-11-24",
         "first_returned_account_trade": null,
         "ticker_first_observed_trade": "20261119",
-        "ticker_last_observed_trade": "20261123",
+        "ticker_last_observed_trade": "20261124",
         "all_returned_trade_records_processed": true,
         "all_requested_period_stock_and_option_closes_matched": false,
         "source_reports_have_transfers_and_corporate_actions": false,
         "full_history_complete": false,
         "since_inception_verified": false,
         "remaining_basis_embedding_verified": false,
-        "reported_holdings_valuation_timestamp": "2026-11-21T09:35:42.402063+00:00",
-        "holdings_connection_updated_asia_shanghai": "2026-11-21T17:35:42.402063+08:00"
+        "reported_holdings_valuation_timestamp": "2026-11-24T06:50:49.127324+00:00",
+        "holdings_connection_updated_asia_shanghai": "2026-11-24T14:50:49.127324+08:00"
       },
       "fees_missing": [
         "commissions on 2026-11-19 and 2026-11-20 NVDA buys unknown, not invented"
@@ -573,17 +583,20 @@
         "Plaid official holdings 2026-11-21T09:35:42Z snapshot absorbed Friday 2026-11-20 fills (NVDA 50 / 7394.0002). Prior pending notional 7390 restated to official remaining book before the Monday sale.",
         "2026-11-23 IB trade confirmation: SOLD 10 NVDA @165 (gmail 1a208e6cf551ef04). Average-cost allocated basis 7394.0002×10/50=1478.80004, proceeds 1650, stock profit 171.19996; remaining 40 / 5915.20016. Commission unknown, not invented.",
         "Monday option closes BOT 1 NVDA Dec04'26 125P @0.5 (P=$160) and BOT 1 NVDA Feb19'27 125P @3 (P=$400), plus Friday P=-340, remain unallocated to this lot so they are not subtracted from share cost (no audited Flex join yet).",
-        "Nasdaq official 2026-11-23 16:00 ET close for valuation (NVDA 165.05)."
+        "Nasdaq official 2026-11-23 16:00 ET close for valuation (NVDA 165.05).",
+        "Plaid official holdings 2026-11-24T06:50:49Z snapshot absorbed Monday 2026-11-23 SOLD 10 NVDA: official remaining 40 / 5893.5001 (prior average-cost estimate 5915.20016 restated; difference 21.70006 is official sold-share basis vs average-cost estimate, not subtracted twice). Monday option closes remain unallocated to this lot.",
+        "2026-11-24 IB trade confirmation: BOUGHT 10 NVDA @158 (gmail 1a20dfc52b093e4e). Display book 5893.5001+1580=7473.5001 for 50 shares pending official Plaid. Commission unknown, not invented. Tuesday short puts (Jan15 130P and 120P) are still open and are not treated as realized.",
+        "Nasdaq official 2026-11-24 16:00 ET close for valuation (NVDA 153.8739)."
       ],
       "known_components": {
-        "scope": "Lot established 2026-11-19 from IB confirms and increased 2026-11-20 by BOUGHT 10 @142; official Plaid remaining book after Friday absorption is 7394.0002/50 as of 2026-11-21T09:35:42Z. 2026-11-23 SOLD 10 @165: average-cost allocated basis 1478.80004, remaining 40 / 5915.20016, estimated stock profit 171.19996 (commission unknown, not invented). No audited Flex/statement reconstruction has been joined to this lot. Prior account NVDA option closes, including Friday BOT 1 NVDA Nov20'26 145P P=-340 and Monday BOT Dec04 125P P=$160 and BOT Feb19 125P P=$400, remain unallocated to these shares so they are not subtracted here.",
+        "scope": "Lot established 2026-11-19 from IB confirms and increased 2026-11-20 by BOUGHT 10 @142; official Plaid remaining book after Friday absorption was 7394.0002/50 as of 2026-11-21T09:35:42Z. Monday SOLD 10 @165 is now absorbed: official remaining 40 / 5893.5001 as of 2026-11-24T06:50:49Z (prior average-cost remaining 5915.20016 restated; estimated sale profit 171.19996 would restate to 149.4999 = 1650 − 1500.5001 official allocated basis, but is still not subtracted into strategy cost). Tuesday BOUGHT 10 @158 added as pending: display 50 / 7473.5001. No audited Flex/statement reconstruction has been joined to this lot. Prior account NVDA option closes, including Friday P=-340 and Monday P=$160 and P=$400, remain unallocated to these shares so they are not subtracted here. Tuesday short puts are still open.",
         "realized_stock_net_in_covered_period": null,
         "realized_option_net_excluding_embedded_puts_in_covered_period": null,
         "assigned_call_credit_included_once_in_option_pnl": null,
         "strategy_cost_total_if_no_earlier_unembedded_pnl": null,
         "strategy_cost_per_share_if_no_earlier_unembedded_pnl": null,
-        "reconstructed_current_quantity": 40,
-        "reconstructed_broker_basis": "5915.20016",
+        "reconstructed_current_quantity": 50,
+        "reconstructed_broker_basis": "7473.5001",
         "broker_basis_minus_reconstruction": "0",
         "nov19_stock_buy_notional": "5970",
         "nov20_stock_buy_qty": 10,
@@ -594,7 +607,12 @@
         "nov23_stock_sale_price": 165,
         "nov23_stock_sale_proceeds": "1650",
         "nov23_stock_sale_profit_average_cost_estimate": "171.19996",
-        "nov23_option_close_pnl_unallocated": 560
+        "nov23_option_close_pnl_unallocated": 560,
+        "official_plaid_book_after_monday_absorption": "5893.5001",
+        "nov23_official_allocated_sold_basis": "1500.5001",
+        "nov23_stock_sale_profit_official_book_estimate": "149.4999",
+        "nov24_stock_buy_qty": 10,
+        "nov24_stock_buy_cash": "1580"
       },
       "gaps": [
         "Account inception date and pre-2025 realized history not confirmed.",
@@ -613,9 +631,9 @@
         "status": "pending_official_book",
         "matches_institution_snapshot": false,
         "matches_original_statement_or_assignment_bridge": false,
-        "difference_vs_unrounded_fill_reconstruction": "official Plaid has 0 NVDA shares; display 7390/50 from confirmed fills, commissions unknown",
-        "meaning": "Pending official-book estimate for a new lot; will restate from official Plaid when absorbed, without inventing commissions or allocating earlier option P&L",
-        "holdings_valuation_timestamp_provided": false
+        "difference_vs_unrounded_fill_reconstruction": "official Plaid 40 / 5893.5001 after Monday absorption; display 50 / 7473.5001 includes confirmed Tuesday buy, commissions unknown",
+        "meaning": "Pending official-book estimate after Tuesday buy; will restate from official Plaid when absorbed, without inventing commissions or allocating earlier option P&L",
+        "holdings_valuation_timestamp_provided": true
       }
     }
   ],
