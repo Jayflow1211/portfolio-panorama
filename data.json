@@ -154,7 +154,8 @@
           "nov23_option_close_pnl": "160",
           "official_plaid_book_after_friday_absorption": "55970.8786",
           "nov24_stock_buy_qty": 5,
-          "nov24_stock_buy_cash": "645"
+          "nov24_stock_buy_cash": "645",
+          "official_plaid_book_after_tuesday_absorption": "56616.8787"
         },
         "gaps": [
           "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
@@ -243,12 +244,12 @@
         "feesMissing": [],
         "assignmentExcluded": 1846.12243,
         "knownComponents": {
-          "scope": "Returned executions 2025-01-01 through 2026-11-09 (Flex) plus later IB confirm/sheet increments. Official Plaid remaining book is still 50228.6782/650 as of 2026-11-24T06:50:49Z (Monday absorbed). Display adds pending Tuesday BOUGHT 20 @45 (cash 900, commissions unknown) → 51128.6782/670. Covered-period realized stock 15068.98268 and option 11525.7092296 are unchanged; no Tuesday realized RKLB stock or option P&L. Assignment credit 1846.12243 stays excluded from a second subtraction.",
+          "scope": "Returned executions 2025-01-01 through 2026-11-09 (Flex) plus later IB confirm/sheet increments. Official Plaid remaining book is 51129.6783/670 as of 2026-11-25T10:02:32Z (Tuesday absorbed). Prior pending estimate 51128.6782 was restated to the official book; the difference is commissions/fees in official Plaid, not invented. Covered-period realized stock 15068.98268 and option 11525.7092296 are unchanged; no Tuesday or Wednesday realized RKLB stock or option P&L. Assignment credit 1846.12243 stays excluded from a second subtraction. Open Dec18 50P ×2 and LEAPS puts remain open and are not treated as realized.",
           "realized_stock_net_in_covered_period": "15068.98268",
           "realized_option_net_excluding_embedded_puts_in_covered_period": "11525.7092296",
           "assigned_call_credit_included_once_in_option_pnl": "418.94388",
-          "strategy_cost_total_if_no_earlier_unembedded_pnl": "24533.9862904",
-          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "36.61788998567164179104477612",
+          "strategy_cost_total_if_no_earlier_unembedded_pnl": "24534.9863904",
+          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "36.61938267223880597014925373",
           "reconstructed_current_quantity": 670,
           "reconstructed_broker_basis": "51129.6783",
           "broker_basis_minus_reconstruction": "0",
@@ -260,7 +261,8 @@
           "nov20_stock_buy_cash": "1466.80",
           "official_plaid_book_after_friday_absorption": "50228.6782",
           "nov24_stock_buy_qty": 20,
-          "nov24_stock_buy_cash": "900"
+          "nov24_stock_buy_cash": "900",
+          "official_plaid_book_after_tuesday_absorption": "51129.6783"
         },
         "gaps": [
           "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
@@ -359,7 +361,7 @@
         ],
         "assignmentExcluded": null,
         "knownComponents": {
-          "scope": "Lot established 2026-11-19 from IB confirms and increased 2026-11-20 by BOUGHT 10 @142; official Plaid remaining book after Friday absorption was 7394.0002/50 as of 2026-11-21T09:35:42Z. Monday SOLD 10 @165 is now absorbed: official remaining 40 / 5893.5001 as of 2026-11-24T06:50:49Z (prior average-cost remaining 5915.20016 restated; estimated sale profit 171.19996 would restate to 149.4999 = 1650 − 1500.5001 official allocated basis, but is still not subtracted into strategy cost). Tuesday BOUGHT 10 @158 added as pending: display 50 / 7473.5001. No audited Flex/statement reconstruction has been joined to this lot. Prior account NVDA option closes, including Friday P=-340 and Monday P=$160 and P=$400, remain unallocated to these shares so they are not subtracted here. Tuesday short puts are still open.",
+          "scope": "Lot established 2026-11-19 from IB confirms and increased 2026-11-20 by BOUGHT 10 @142; official Plaid remaining book after Friday absorption was 7394.0002/50 as of 2026-11-21T09:35:42Z. Monday SOLD 10 @165 was absorbed as official remaining 40 / 5893.5001 as of 2026-11-24T06:50:49Z. Tuesday BOUGHT 10 @158 is now absorbed: official remaining 50 / 7474.5002 as of 2026-11-25T10:02:32Z (prior pending estimate 7473.5001 restated; difference is commissions/fees in official Plaid, not invented). Wednesday BOUGHT 20 @144.13 added as pending: display 70 / 10357.1002, commissions unknown, not invented. No audited Flex/statement reconstruction has been joined to this lot. Prior account NVDA option closes, including Friday P=-340 and Monday P=$160 and P=$400, remain unallocated to these shares so they are not subtracted here. Tuesday short puts and any later opens remain open and are not treated as realized.",
           "realized_stock_net_in_covered_period": null,
           "realized_option_net_excluding_embedded_puts_in_covered_period": null,
           "assigned_call_credit_included_once_in_option_pnl": null,
@@ -382,12 +384,15 @@
           "nov23_official_allocated_sold_basis": "1500.5001",
           "nov23_stock_sale_profit_official_book_estimate": "149.4999",
           "nov24_stock_buy_qty": 10,
-          "nov24_stock_buy_cash": "1580"
+          "nov24_stock_buy_cash": "1580",
+          "official_plaid_book_after_tuesday_absorption": "7474.5002",
+          "nov25_stock_buy_qty": 20,
+          "nov25_stock_buy_cash": "2882.60"
         },
         "gaps": [
           "Account inception date and pre-2025 realized history not confirmed.",
-          "This NVDA lot is new on 2026-11-19 and is not yet in official Plaid; remaining book will be restated from official Plaid when absorbed, including commissions if then known.",
-          "Historical NVDA option P&L from earlier cash-secured puts is not allocated onto this new 40-share lot (no evidence those premiums are unembedded in this remaining book). Strategy cost left unset (全历史待核实), not coerced to 0."
+          "Tuesday 2026-11-24 BOUGHT 10 NVDA is now in official Plaid (50 / 7474.5002). Wednesday BOUGHT 20 @144.13 is not yet absorbed; display book 10357.1002 / 70 will be restated from official Plaid when absorbed, including commissions if then known.",
+          "Historical NVDA option P&L from earlier cash-secured puts is not allocated onto this lot (no evidence those premiums are unembedded in this remaining book). Strategy cost left unset (全历史待核实), not coerced to 0."
         ],
         "holdingsSyncWarning": null,
         "methodology": "economic-attribution-v1",
