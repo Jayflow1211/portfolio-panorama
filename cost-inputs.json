@@ -554,15 +554,15 @@
     {
       "ticker": "NVDA",
       "shares": "70.0000000000",
-      "book_cost_total": "10357.1002",
-      "book_cost_per_share": "147.958574285714285714285714286",
+      "book_cost_total": "10358.1002",
+      "book_cost_per_share": "147.97286",
       "unembedded_realized_stock_pnl": null,
       "unembedded_realized_option_pnl": null,
       "assignment_adjustment_excluded": null,
       "strategy_cost_total": null,
       "strategy_cost_per_share": null,
       "status": "partial",
-      "asof": "2026-11-26T05:36:00+08:00",
+      "asof": "2026-11-27T05:30:00+08:00",
       "currency": "USD",
       "coverage": {
         "queried_history_from": "2026-11-19",
@@ -577,25 +577,24 @@
         "since_inception_verified": false,
         "remaining_basis_embedding_verified": false,
         "reported_holdings_valuation_timestamp": "2026-11-25T10:02:32.129400+00:00",
-        "holdings_connection_updated_asia_shanghai": "2026-11-25T18:02:32.129400+08:00"
+        "holdings_connection_updated_asia_shanghai": "2026-11-26T15:13:50.814967+08:00"
       },
       "fees_missing": [
         "commissions on 2026-11-19 and 2026-11-20 NVDA buys unknown, not invented"
       ],
       "provenance": [
+        "Official Plaid institutional holdings snapshot after Wednesday absorption (connection updated_at 2026-11-26T07:13:50.814967+00:00).",
+        "Official remaining book 10358.1002 / 70 restated from pending estimate 10357.1002 / 70; $1.00 official commission/fees not subtracted twice.",
+        "Lifetime strategy cost not invented (status partial; 待核实).",
         "2026-11-19 IB trade confirmations: BOUGHT 20 NVDA @150 (12:01:56 ET), BOUGHT 10 NVDA @149 (13:00:00 ET), BOUGHT 10 NVDA @148 (14:07:08 ET); not in official Plaid 2026-11-18T08:11:00Z snapshot",
         "Display book 20*150+10*149+10*148=5970 for 40 shares; commissions unknown, not invented",
         "Nasdaq official 2026-11-19 16:00 ET close for valuation (NVDA 145.98)",
         "Open short put SOLD 1 NVDA Nov20'26 145 PUT @1.1 is not treated as realized and is not subtracted from share cost",
-        "Plaid official holdings 2026-11-21T09:35:42Z snapshot absorbed Friday 2026-11-20 fills (NVDA 50 / 7394.0002). Prior pending notional 7390 restated to official remaining book before the Monday sale.",
         "2026-11-23 IB trade confirmation: SOLD 10 NVDA @165. Average-cost allocated basis 7394.0002×10/50=1478.80004, proceeds 1650, stock profit 171.19996; remaining 40 / 5915.20016. Commission unknown, not invented.",
         "Monday option closes BOT 1 NVDA Dec04'26 125P @0.5 (P=$160) and BOT 1 NVDA Feb19'27 125P @3 (P=$400), plus Friday P=-340, remain unallocated to this lot so they are not subtracted from share cost (no audited Flex join yet).",
         "Nasdaq official 2026-11-23 16:00 ET close for valuation (NVDA 165.05).",
         "Plaid official holdings 2026-11-24T06:50:49Z snapshot absorbed Monday 2026-11-23 SOLD 10 NVDA: official remaining 40 / 5893.5001 (prior average-cost estimate 5915.20016 restated; difference 21.70006 is official sold-share basis vs average-cost estimate, not subtracted twice). Monday option closes remain unallocated to this lot.",
-        "2026-11-24 IB trade confirmation: BOUGHT 10 NVDA @158. Display book 5893.5001+1580=7473.5001 for 50 shares pending official Plaid. Commission unknown, not invented. Tuesday short puts (Jan15 130P and 120P) are still open and are not treated as realized.",
         "Yahoo Finance official regular-session close 2026-11-24 16:00 ET for valuation (NVDA 155.38); replaces earlier mislabeled close 153.8739.",
-        "Plaid official holdings 2026-11-25T10:02:32Z snapshot absorbed Tuesday 2026-11-24 fills (NVDA 50 / 7474.5002). Prior pending average-cost estimate 7473.5001 restated to official remaining book; difference is commissions/fees in official Plaid, not invented.",
-        "2026-11-25 IB trade confirmation: BOUGHT 20 NVDA @144.13. Display book 7474.5002+2882.60=10357.1002 for 70 shares pending official Plaid. Commission unknown, not invented. Wednesday SPCX 105P is a different underlying. Open NVDA Jan15 130P and 120P remain open and are not treated as realized.",
         "Yahoo Finance official regular-session close 2026-11-25 16:00:01 ET for valuation (NVDA 149.30)."
       ],
       "known_components": {
@@ -606,7 +605,7 @@
         "strategy_cost_total_if_no_earlier_unembedded_pnl": null,
         "strategy_cost_per_share_if_no_earlier_unembedded_pnl": null,
         "reconstructed_current_quantity": 70,
-        "reconstructed_broker_basis": "10357.1002",
+        "reconstructed_broker_basis": "10358.1002",
         "broker_basis_minus_reconstruction": "0",
         "nov19_stock_buy_notional": "5970",
         "nov20_stock_buy_qty": 10,
@@ -625,11 +624,12 @@
         "nov24_stock_buy_cash": "1580",
         "official_plaid_book_after_tuesday_absorption": "7474.5002",
         "nov25_stock_buy_qty": 20,
-        "nov25_stock_buy_cash": "2882.60"
+        "nov25_stock_buy_cash": "2882.60",
+        "official_plaid_book_after_wednesday_absorption": "10358.1002"
       },
       "gaps": [
         "Account inception date and pre-2025 realized history not confirmed.",
-        "Tuesday 2026-11-24 BOUGHT 10 NVDA is now in official Plaid (50 / 7474.5002). Wednesday BOUGHT 20 @144.13 is not yet absorbed; display book 10357.1002 / 70 will be restated from official Plaid when absorbed, including commissions if then known.",
+        "Wednesday 2026-11-25 BOUGHT 20 NVDA @144.13 is now in official Plaid (70 / 10358.1002). Display book restated from pending estimate 10357.1002 / 70; the $1.00 difference is official commission/fees, not subtracted twice.",
         "Historical NVDA option P&L from earlier cash-secured puts is not allocated onto this lot (no evidence those premiums are unembedded in this remaining book). Strategy cost left unset (全历史待核实), not coerced to 0."
       ],
       "display": {
@@ -641,14 +641,14 @@
         "validate_shares_before_join": true
       },
       "book_cost_verification": {
-        "status": "pending_official_book",
-        "matches_institution_snapshot": false,
+        "status": "matches_institution_snapshot",
+        "matches_institution_snapshot": true,
         "matches_original_statement_or_assignment_bridge": false,
-        "difference_vs_unrounded_fill_reconstruction": "official Plaid 50 / 7474.5002 as of 2026-11-25T10:02:32Z (Tuesday absorbed); display 70 / 10357.1002 adds confirmed Wednesday BOUGHT 20 @144.13, commissions unknown",
-        "meaning": "Pending official-book estimate after Wednesday buy; will restate from official Plaid when absorbed, without inventing commissions or allocating earlier option P&L",
+        "difference_vs_unrounded_fill_reconstruction": "official Plaid 70 / 10358.1002 as of 2026-11-26T07:13:50.814967+00:00 (Wednesday absorbed). Prior pending estimate was 70 / 10357.1002; $1.00 official commission/fees not subtracted twice.",
+        "meaning": "Official remaining book after Wednesday NVDA buy; lifetime strategy cost not invented and earlier option P&L not allocated onto this lot.",
         "holdings_valuation_timestamp_provided": true
       }
     }
   ],
-  "book_cost_status": "As of Plaid connection 2026-11-25T10:02:32.129400+00:00 (rechecked unchanged 2026-11-26 05:44 CST): official remaining books are SPCX 425 / 56616.8787, RKLB 670 / 51129.6783, NVDA 50 / 7474.5002, ECHO 80 / 9393.0002, APLD 300 / 10412.8888, ASTS 100 / 4305.1013, HIMS 100 / 3672.4018, SOXL 10 / 801.0000. Tuesday 2026-11-24 fills are absorbed in official Plaid (including BOUGHT 5 SPCX, BOUGHT 20 RKLB, BOUGHT 10 NVDA, and the two NVDA Jan15 short puts). Official books restated from prior pending estimates 56615.8786 / 51128.6782 / 7473.5001; the differences are commissions/fees in official Plaid, not invented. Display overlays unabsorbed Wednesday 2026-11-25 IB confirms: BOUGHT 20 NVDA @144.13 (10357.1002 / 70); Wednesday commissions unknown, not invented. SOLD 1 SPCX Feb19'27 105P @8.37 is still open and is excluded from stock book and realized option P&L. Covered-period strategy costs for SPCX and RKLB use audited available history (not since-inception), restated on official remaining books. NVDA/ECHO/APLD/ASTS/HIMS/SOXL show broker book only; lifetime strategy cost is not invented. Pending NVDA book will be restated from official Plaid when absorbed, without subtracting official-vs-estimate book differences twice."
+  "book_cost_status": "As of Plaid connection 2026-11-26T07:13:50.814967+00:00 (Thanksgiving close refresh 2026-11-27 05:30 CST): official remaining books are SPCX 425 / 56616.8787, RKLB 670 / 51129.6783, NVDA 70 / 10358.1002, ECHO 80 / 9393.0002, APLD 300 / 10412.8888, ASTS 100 / 4305.1013, HIMS 100 / 3672.4018, SOXL 10 / 801.0000. Wednesday 2026-11-25 fills are absorbed in official Plaid (BOUGHT 20 NVDA @144.13 and SOLD 1 SPCX Feb19'27 105P). Official NVDA book restated from prior pending estimate 10357.1002 / 70 to 10358.1002 / 70; the $1.00 difference is official commission/fees, not subtracted twice. SPCX and RKLB qty and remaining book unchanged from last audited records, so covered-period historical costs are carried (coverage dates not restamped). NVDA/ECHO/APLD/ASTS/HIMS/SOXL show broker book only; lifetime strategy cost is not invented. Open option premium, including the now-listed SPCX Feb19 105P, is excluded from stock book and realized option P&L."
 }
