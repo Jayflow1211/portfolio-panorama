@@ -1,0 +1,10 @@
+# Private IB / Plaid snapshots — never commit real financial JSON
+/private/ib/*.json
+/private/ib/*.jsonl
+/portfolio-recap-private/
+portfolio-recap-private/
+*.token
+*.env
+.env.*
+*plaid*secret*
+ace-test-input*.json
