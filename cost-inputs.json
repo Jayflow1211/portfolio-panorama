@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "asof": "2026-11-26T05:36:00+08:00",
+  "asof": "2026-11-28T05:33:00+08:00",
   "timezone": "Asia/Shanghai",
   "currency": "USD",
   "formula": "strategy_cost_per_share = (book_cost_total - unembedded_realized_stock_pnl - unembedded_realized_option_pnl) / shares",
@@ -25,7 +25,7 @@
       "strategy_cost_total": "48965.8499943",
       "strategy_cost_per_share": "115.213764692470588235294117647",
       "status": "approximate",
-      "asof": "2026-11-26T05:36:00+08:00",
+      "asof": "2026-11-28T05:33:00+08:00",
       "currency": "USD",
       "coverage": {
         "queried_history_from": "2025-01-01",
@@ -63,7 +63,8 @@
         "Yahoo Finance official regular-session close 2026-11-24 16:00 ET for valuation (SPCX 125.81); replaces earlier mislabeled close 126.4166.",
         "Plaid official holdings 2026-11-25T10:02:32Z snapshot absorbed Tuesday 2026-11-24 fills (SPCX 425 / 56616.8787). Prior pending average-cost estimate 56615.8786 restated to official remaining book; difference is commissions/fees in official Plaid, not invented.",
         "2026-11-25 IB trade confirmation: SOLD 1 SPCX Feb19'27 105 PUT @8.37, booked 11月 R13, still open. Open premium is excluded from strategy cost (not realized). No Wednesday SPCX stock fill.",
-        "Yahoo Finance official regular-session close 2026-11-25 16:00:01 ET for valuation (SPCX 127.44)."
+        "Yahoo Finance official regular-session close 2026-11-25 16:00:01 ET for valuation (SPCX 127.44).",
+        "2026-11-27 Black Friday early close: personal Gmail (incl spam/trash) had no new SPCX/RKLB/NVDA/other stock or realized option fills; official Plaid still 2026-11-27T10:28:07Z Friday 05:28 ET pre-open (absorbed through 2026-11-25). Remaining books unchanged: SPCX 56616.8787/425, RKLB 51129.6783/670, NVDA 10358.1002/70. Valuation uses Yahoo official early close 2026-11-27 13:00 ET. Strategy/book figures unchanged; open premiums remain excluded."
       ],
       "known_components": {
         "scope": "Returned executions 2025-01-01 through 2026-11-09 (Flex) plus later IB confirm/sheet increments. Official Plaid remaining book is 56616.8787/425 as of 2026-11-25T10:02:32Z (Tuesday absorbed). Covered-period realized stock 965.9661423 and option 6685.0625634 are unchanged; no Wednesday realized SPCX stock or option P&L. Assignment credit 161.6220216 stays excluded from a second subtraction. The remaining Dec18 115P @3.53 and new Feb19 105P @8.37 are still open; their premiums are not treated as realized.",
@@ -128,7 +129,7 @@
       "strategy_cost_total": null,
       "strategy_cost_per_share": null,
       "status": "approximate",
-      "asof": "2026-11-26T05:36:00+08:00",
+      "asof": "2026-11-28T05:33:00+08:00",
       "currency": "USD",
       "coverage": {
         "queried_history_from": "2025-01-01",
@@ -161,7 +162,8 @@
         "2026-11-24 IB trade confirmation: BOUGHT 20 RKLB @45. Display book 50228.6782+900=51128.6782 for 670 shares pending official Plaid. Commission unknown, not invented. Open Dec18 50P ×2 and LEAPS puts remain open and are not treated as realized.",
         "Yahoo Finance official regular-session close 2026-11-24 16:00 ET for valuation (RKLB 45.98); replaces earlier mislabeled close 46.22.",
         "Plaid official holdings 2026-11-25T10:02:32Z snapshot absorbed Tuesday 2026-11-24 fills (RKLB 670 / 51129.6783). Prior pending average-cost estimate 51128.6782 restated to official remaining book; difference is commissions/fees in official Plaid, not invented. No Wednesday RKLB stock fill. Open Dec18 50P ×2 and LEAPS puts remain open and are not treated as realized.",
-        "Yahoo Finance official regular-session close 2026-11-25 16:00:01 ET for valuation (RKLB 47.02)."
+        "Yahoo Finance official regular-session close 2026-11-25 16:00:01 ET for valuation (RKLB 47.02).",
+        "2026-11-27 Black Friday early close: personal Gmail (incl spam/trash) had no new SPCX/RKLB/NVDA/other stock or realized option fills; official Plaid still 2026-11-27T10:28:07Z Friday 05:28 ET pre-open (absorbed through 2026-11-25). Remaining books unchanged: SPCX 56616.8787/425, RKLB 51129.6783/670, NVDA 10358.1002/70. Valuation uses Yahoo official early close 2026-11-27 13:00 ET. Strategy/book figures unchanged; open premiums remain excluded."
       ],
       "known_components": {
         "scope": "Returned executions 2025-01-01 through 2026-11-09 (Flex) plus later IB confirm/sheet increments. Official Plaid remaining book is 51129.6783/670 as of 2026-11-25T10:02:32Z (Tuesday absorbed). Prior pending estimate 51128.6782 was restated to the official book; the difference is commissions/fees in official Plaid, not invented. Covered-period realized stock 15068.98268 and option 11525.7092296 are unchanged; no Tuesday or Wednesday realized RKLB stock or option P&L. Assignment credit 1846.12243 stays excluded from a second subtraction. Open Dec18 50P ×2 and LEAPS puts remain open and are not treated as realized.",
@@ -562,7 +564,7 @@
       "strategy_cost_total": null,
       "strategy_cost_per_share": null,
       "status": "partial",
-      "asof": "2026-11-27T05:30:00+08:00",
+      "asof": "2026-11-28T05:33:00+08:00",
       "currency": "USD",
       "coverage": {
         "queried_history_from": "2026-11-19",
@@ -595,7 +597,8 @@
         "Nasdaq official 2026-11-23 16:00 ET close for valuation (NVDA 165.05).",
         "Plaid official holdings 2026-11-24T06:50:49Z snapshot absorbed Monday 2026-11-23 SOLD 10 NVDA: official remaining 40 / 5893.5001 (prior average-cost estimate 5915.20016 restated; difference 21.70006 is official sold-share basis vs average-cost estimate, not subtracted twice). Monday option closes remain unallocated to this lot.",
         "Yahoo Finance official regular-session close 2026-11-24 16:00 ET for valuation (NVDA 155.38); replaces earlier mislabeled close 153.8739.",
-        "Yahoo Finance official regular-session close 2026-11-25 16:00:01 ET for valuation (NVDA 149.30)."
+        "Yahoo Finance official regular-session close 2026-11-25 16:00:01 ET for valuation (NVDA 149.30).",
+        "2026-11-27 Black Friday early close: personal Gmail (incl spam/trash) had no new SPCX/RKLB/NVDA/other stock or realized option fills; official Plaid still 2026-11-27T10:28:07Z Friday 05:28 ET pre-open (absorbed through 2026-11-25). Remaining books unchanged: SPCX 56616.8787/425, RKLB 51129.6783/670, NVDA 10358.1002/70. Valuation uses Yahoo official early close 2026-11-27 13:00 ET. Strategy/book figures unchanged; open premiums remain excluded."
       ],
       "known_components": {
         "scope": "Lot established 2026-11-19 from IB confirms and increased 2026-11-20 by BOUGHT 10 @142; official Plaid remaining book after Friday absorption was 7394.0002/50 as of 2026-11-21T09:35:42Z. Monday SOLD 10 @165 was absorbed as official remaining 40 / 5893.5001 as of 2026-11-24T06:50:49Z. Tuesday BOUGHT 10 @158 is now absorbed: official remaining 50 / 7474.5002 as of 2026-11-25T10:02:32Z (prior pending estimate 7473.5001 restated; difference is commissions/fees in official Plaid, not invented). Wednesday BOUGHT 20 @144.13 added as pending: display 70 / 10357.1002, commissions unknown, not invented. No audited Flex/statement reconstruction has been joined to this lot. Prior account NVDA option closes, including Friday P=-340 and Monday P=$160 and P=$400, remain unallocated to these shares so they are not subtracted here. Tuesday short puts and any later opens remain open and are not treated as realized.",
