@@ -85,21 +85,21 @@
           "bookCostTotal": 56616.8787,
           "bookCostPerShare": 133.22
         },
-        "strategyCostPerShare": 115.21,
-        "strategyApproximatePerShare": 115.21,
+        "strategyCostPerShare": 114.78,
+        "strategyApproximatePerShare": 114.78,
         "status": "approximate",
-        "asof": "2026-11-28T05:33:00+08:00",
+        "asof": "2026-12-01T05:53:23+08:00",
         "coverage": {
           "remainingStockBookCost": "present",
           "historicalRealizedStockNetProfit": "present",
           "historicalRealizedOptionNetProfit": "present",
           "currentShares": "present",
           "quantityJoin": "matched",
-          "asofJoin": "carried",
+          "asofJoin": "matched",
           "fullHistoryComplete": false,
           "sinceInceptionVerified": false,
           "queriedHistoryFrom": "2025-01-01",
-          "queriedHistoryTo": "2026-11-25"
+          "queriedHistoryTo": "2026-11-30"
         },
         "join": {
           "qtyMatched": true,
@@ -113,16 +113,16 @@
           "plaidBook": 56616.8787,
           "snapshotKind": "primary",
           "pendingPlaid": false,
-          "inputAsOf": "2026-11-28T05:33:00+08:00",
+          "inputAsOf": "2026-12-01T05:53:23+08:00",
           "holdingsAsOf": "2026-12-01 05:37 CST",
-          "asofMatched": false,
-          "carryForward": true,
+          "asofMatched": true,
+          "carryForward": false,
           "holdingsConnectionUpdated": null
         },
         "observedPeriod": {
-          "strategyCostPerShare": 115.21,
+          "strategyCostPerShare": 114.78,
           "from": "2025-01-01",
-          "to": "2026-11-25",
+          "to": "2026-11-30",
           "lifetime": false
         },
         "strategyDisplayMode": "approximate_audited_history",
@@ -132,12 +132,12 @@
         "feesMissing": [],
         "assignmentExcluded": 161.6220216,
         "knownComponents": {
-          "scope": "Returned executions 2025-01-01 through 2026-11-09 (Flex) plus later IB confirm/sheet increments. Official Plaid remaining book is 56616.8787/425 as of 2026-11-25T10:02:32Z (Tuesday absorbed). Covered-period realized stock 965.9661423 and option 6685.0625634 are unchanged; no Wednesday realized SPCX stock or option P&L. Assignment credit 161.6220216 stays excluded from a second subtraction. The remaining Dec18 115P @3.53 and new Feb19 105P @8.37 are still open; their premiums are not treated as realized.",
+          "scope": "Returned executions 2025-01-01 through 2026-11-09 (Flex) plus later IB confirm/sheet increments. Official Plaid remaining book is still 56616.8787/425 as of connection 2026-11-28T07:34:13.790867+00:00 (Saturday 02:34 ET snapshot; finance_query_portfolio_transactions still through 2026-11-25 only). Covered-period realized stock 965.9661423 unchanged; no Monday SPCX stock fill. Covered-period realized option 6685.0625634 + Monday close of the remaining Dec18'26 115P (11月 R12, open H=3.53, BOUGHT @1.7, sheet/rank P=$183, commission unknown and not invented) = 6868.0625634. Premium close is not in remaining stock book, subtracted once. Assignment credit 161.6220216 stays excluded from a second subtraction. SPCX Feb19'27 105P @8.37 remains open and is not treated as realized.",
           "realized_stock_net_in_covered_period": "965.9661423",
-          "realized_option_net_excluding_embedded_puts_in_covered_period": "6685.0625634",
+          "realized_option_net_excluding_embedded_puts_in_covered_period": "6868.0625634",
           "assigned_call_credit_included_once_in_option_pnl": "0",
-          "strategy_cost_total_if_no_earlier_unembedded_pnl": "48965.8499943",
-          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "115.213764692470588235294117647",
+          "strategy_cost_total_if_no_earlier_unembedded_pnl": "48782.8499943",
+          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "114.783176457176470588235294100",
           "reconstructed_current_quantity": 425,
           "reconstructed_broker_basis": "56616.8787",
           "broker_basis_minus_reconstruction": "0",
@@ -155,20 +155,23 @@
           "official_plaid_book_after_friday_absorption": "55970.8786",
           "nov24_stock_buy_qty": 5,
           "nov24_stock_buy_cash": "645",
-          "official_plaid_book_after_tuesday_absorption": "56616.8787"
+          "official_plaid_book_after_tuesday_absorption": "56616.8787",
+          "nov30_option_close_pnl": "183",
+          "nov30_option_close_commission": "unknown_not_invented"
         },
         "gaps": [
           "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
           "Trade-only Flex exports omit transfer/corporate-action history; current quantity and remaining-basis bridge reconcile, but no claim about invisible earlier roundtrips.",
           "Existing SPCX audit preserved and refined to unrounded original Flex cash. June stock sale date is June15 in monthly statement vs June16 in Flex; matching amount/quantity, counted once. Account-inception caveat still explicit.",
-          "2026-11-12: Plaid absorbed the Nov 11 sale of 40 shares (official remaining 400 / 53446.3786; conn 2026-11-12T07:51:57Z pre-open). Prior pending estimate used average-cost remaining 53772.8806 and sale profit 463.6919 = confirm proceeds 5840.98 − 59150.1687×40/440. Official remaining book is 326.5020 lower, so allocated sold-share basis is 5703.7901 and confirm-proceeds profit is 137.1899. Unembedded stock PnL restated 990.9465373 → 664.4445373 (difference 326.5020 equals the book decline); strategy cost total stays 47376.8714993 / 118.44217874825 so the official book drop is not subtracted twice. Option unembedded 5405.0625634 (includes Nov 11 BOT 1 140P P=$130) unchanged. No new 2026-11-12 option closes. Flex Query 1605999 toDate=20261111 does not cover 2026-11-12; not a new full Flex audit. Account-inception caveat still explicit."
+          "2026-11-12: Plaid absorbed the Nov 11 sale of 40 shares (official remaining 400 / 53446.3786; conn 2026-11-12T07:51:57Z pre-open). Prior pending estimate used average-cost remaining 53772.8806 and sale profit 463.6919 = confirm proceeds 5840.98 − 59150.1687×40/440. Official remaining book is 326.5020 lower, so allocated sold-share basis is 5703.7901 and confirm-proceeds profit is 137.1899. Unembedded stock PnL restated 990.9465373 → 664.4445373 (difference 326.5020 equals the book decline); strategy cost total stays 47376.8714993 / 118.44217874825 so the official book drop is not subtracted twice. Option unembedded 5405.0625634 (includes Nov 11 BOT 1 140P P=$130) unchanged. No new 2026-11-12 option closes. Flex Query 1605999 toDate=20261111 does not cover 2026-11-12; not a new full Flex audit. Account-inception caveat still explicit.",
+          "2026-11-30: added sheet/rank close P=$183 for Dec18 115P. Close commission is unknown and was not invented; Flex Query 1605999 toDate=20261127 whenGenerated=20261130;163320 does not cover this session. Plaid holdings/transactions have not absorbed the Monday close. Account-inception caveat still explicit."
         ],
         "holdingsSyncWarning": null,
         "methodology": "economic-attribution-v1",
         "components": {
           "remainingStockBookCost": 56616.8787,
           "historicalRealizedStockNetProfitNotAlreadyEmbedded": 965.9661423,
-          "historicalRealizedOptionNetProfitNotAlreadyEmbedded": 6685.0625634,
+          "historicalRealizedOptionNetProfitNotAlreadyEmbedded": 6868.0625634,
           "currentShares": 425
         }
       }
@@ -1100,7 +1103,7 @@
   "equity_costs": {
     "schema_version": 1,
     "methodology": "economic-attribution-v1",
-    "asof": "2026-11-28T05:33:00+08:00",
+    "asof": "2026-12-01T05:53:23+08:00",
     "holdings_connection_updated": null,
     "currency": "USD",
     "coverage": {
