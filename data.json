@@ -73,7 +73,109 @@
       "pl": 1820.62,
       "pct_stock": 46.59,
       "pct_nav": 43.35,
-      "daily_pl": null
+      "daily_pl": null,
+      "costs": {
+        "brokerCostPerShare": 133.22,
+        "displayBookTotal": 56616.8787,
+        "displayUnrealized": 1820.62,
+        "bookSource": "plaid_holdings",
+        "rawOverlayBook": 56616.8787,
+        "plaidOfficial": {
+          "shares": 425,
+          "bookCostTotal": 56616.8787,
+          "bookCostPerShare": 133.22
+        },
+        "strategyCostPerShare": 114.78,
+        "strategyApproximatePerShare": 114.78,
+        "status": "approximate",
+        "asof": "2026-12-02T05:49:57+08:00",
+        "coverage": {
+          "remainingStockBookCost": "present",
+          "historicalRealizedStockNetProfit": "present",
+          "historicalRealizedOptionNetProfit": "present",
+          "currentShares": "present",
+          "quantityJoin": "matched",
+          "asofJoin": "matched",
+          "fullHistoryComplete": false,
+          "sinceInceptionVerified": false,
+          "queriedHistoryFrom": "2025-01-01",
+          "queriedHistoryTo": "2026-11-30"
+        },
+        "join": {
+          "qtyMatched": true,
+          "bookMatched": true,
+          "displayShares": 425,
+          "inputShares": 425,
+          "displayBook": 56616.8787,
+          "inputBook": 56616.8787,
+          "plaidQty": null,
+          "plaidShares": 425,
+          "plaidBook": 56616.8787,
+          "snapshotKind": "primary",
+          "pendingPlaid": false,
+          "inputAsOf": "2026-12-02T05:49:57+08:00",
+          "holdingsAsOf": "2026-12-02 05:41 CST",
+          "asofMatched": true,
+          "carryForward": false,
+          "holdingsConnectionUpdated": null
+        },
+        "observedPeriod": {
+          "strategyCostPerShare": 114.78,
+          "from": "2025-01-01",
+          "to": "2026-11-30",
+          "lifetime": false
+        },
+        "strategyDisplayMode": "approximate_audited_history",
+        "strategyPrefix": null,
+        "strategySuffix": "已审计历史口径",
+        "strategyFallback": null,
+        "feesMissing": [],
+        "assignmentExcluded": 161.6220216,
+        "knownComponents": {
+          "scope": "Returned executions 2025-01-01 through 2026-11-09 (Flex) plus later IB confirm/sheet increments. Official Plaid remaining book is still 56616.8787/425 as of connection 2026-12-01T10:46:05.501554+00:00 (Tue 05:46 ET snapshot; finance_query_portfolio_transactions now includes the 2026-11-30 SPCX Dec18 115P close with official fee 0.7653, and has no 2026-12-01 rows). Covered-period realized stock 965.9661423 unchanged; no Tuesday SPCX stock fill. Covered-period realized option restated 6868.0625634 → 6867.2972634 after subtracting the official Plaid commission 0.7653 on the Monday Dec18'26 115P close (11月 R12, open H=3.53, BOUGHT @1.7, sheet/rank gross P=$183, net 182.2347). Premium close is not in remaining stock book, subtracted once. Assignment credit 161.6220216 stays excluded from a second subtraction. SPCX Feb19'27 105P @8.37 and other still-open shorts remain open and are not treated as realized.",
+          "realized_stock_net_in_covered_period": "965.9661423",
+          "realized_option_net_excluding_embedded_puts_in_covered_period": "6867.2972634",
+          "assigned_call_credit_included_once_in_option_pnl": "0",
+          "strategy_cost_total_if_no_earlier_unembedded_pnl": "48783.6152943",
+          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "114.78497716305882352941176470588235294117647058824",
+          "reconstructed_current_quantity": 425,
+          "reconstructed_broker_basis": "56616.8787",
+          "broker_basis_minus_reconstruction": "0",
+          "last_close_commission_verified": "0.7653",
+          "previous_missing_fee_now_resolved": true,
+          "nov11_stock_sale_profit_before_fees": "137.1899",
+          "nov11_option_close_pnl": "130",
+          "nov11_stock_sale_profit_previous_average_cost_estimate": "463.6919",
+          "nov18_stock_sale_proceeds": "4310",
+          "nov18_stock_sale_profit_average_cost_estimate": "301.521605",
+          "nov18_option_close_pnl": 90,
+          "nov20_stock_buy_qty": 50,
+          "nov20_stock_buy_cash": "6600",
+          "nov23_option_close_pnl": "160",
+          "official_plaid_book_after_friday_absorption": "55970.8786",
+          "nov24_stock_buy_qty": 5,
+          "nov24_stock_buy_cash": "645",
+          "official_plaid_book_after_tuesday_absorption": "56616.8787",
+          "nov30_option_close_pnl": "183",
+          "nov30_option_close_commission": "0.7653",
+          "nov30_option_close_pnl_net": "182.2347"
+        },
+        "gaps": [
+          "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
+          "Trade-only Flex exports omit transfer/corporate-action history; current quantity and remaining-basis bridge reconcile, but no claim about invisible earlier roundtrips.",
+          "Existing SPCX audit preserved and refined to unrounded original Flex cash. June stock sale date is June15 in monthly statement vs June16 in Flex; matching amount/quantity, counted once. Account-inception caveat still explicit.",
+          "2026-11-12: Plaid absorbed the Nov 11 sale of 40 shares (official remaining 400 / 53446.3786; conn 2026-11-12T07:51:57Z pre-open). Prior pending estimate used average-cost remaining 53772.8806 and sale profit 463.6919 = confirm proceeds 5840.98 − 59150.1687×40/440. Official remaining book is 326.5020 lower, so allocated sold-share basis is 5703.7901 and confirm-proceeds profit is 137.1899. Unembedded stock PnL restated 990.9465373 → 664.4445373 (difference 326.5020 equals the book decline); strategy cost total stays 47376.8714993 / 118.44217874825 so the official book drop is not subtracted twice. Option unembedded 5405.0625634 (includes Nov 11 BOT 1 140P P=$130) unchanged. No new 2026-11-12 option closes. Flex Query 1605999 toDate=20261111 does not cover 2026-11-12; not a new full Flex audit. Account-inception caveat still explicit.",
+          "2026-11-30 Dec18 115P close commission is now official in Plaid transactions (2026-11-30 buy SPCX261218P00115000, fees 0.7653, qty 100). Gross sheet/rank P=$183 restated to net 182.2347; display 当前成本 133.22 / 历史成本 114.78 unchanged at two decimals. Account-inception caveat still explicit."
+        ],
+        "holdingsSyncWarning": null,
+        "methodology": "economic-attribution-v1",
+        "components": {
+          "remainingStockBookCost": 56616.8787,
+          "historicalRealizedStockNetProfitNotAlreadyEmbedded": 965.9661423,
+          "historicalRealizedOptionNetProfitNotAlreadyEmbedded": 6867.2972634,
+          "currentShares": 425
+        }
+      }
     },
     {
       "ticker": "RKLB",
@@ -87,7 +189,105 @@
       "pl": -12142.38,
       "pct_stock": 31.08,
       "pct_nav": 28.92,
-      "daily_pl": null
+      "daily_pl": null,
+      "costs": {
+        "brokerCostPerShare": 76.31,
+        "displayBookTotal": 51129.6783,
+        "displayUnrealized": -12142.38,
+        "bookSource": "plaid_holdings",
+        "rawOverlayBook": 51129.6783,
+        "plaidOfficial": {
+          "shares": 670,
+          "bookCostTotal": 51129.6783,
+          "bookCostPerShare": 76.31
+        },
+        "strategyCostPerShare": null,
+        "strategyApproximatePerShare": 36.04,
+        "status": "approximate",
+        "asof": "2026-12-02T05:49:57+08:00",
+        "coverage": {
+          "remainingStockBookCost": "present",
+          "historicalRealizedStockNetProfit": "missing",
+          "historicalRealizedOptionNetProfit": "missing",
+          "currentShares": "present",
+          "quantityJoin": "matched",
+          "asofJoin": "matched",
+          "fullHistoryComplete": false,
+          "sinceInceptionVerified": false,
+          "queriedHistoryFrom": "2025-01-01",
+          "queriedHistoryTo": "2026-12-01"
+        },
+        "join": {
+          "qtyMatched": true,
+          "bookMatched": true,
+          "displayShares": 670,
+          "inputShares": 670,
+          "displayBook": 51129.6783,
+          "inputBook": 51129.6783,
+          "plaidQty": null,
+          "plaidShares": 670,
+          "plaidBook": 51129.6783,
+          "snapshotKind": "primary",
+          "pendingPlaid": false,
+          "inputAsOf": "2026-12-02T05:49:57+08:00",
+          "holdingsAsOf": "2026-12-02 05:41 CST",
+          "asofMatched": true,
+          "carryForward": false,
+          "holdingsConnectionUpdated": null
+        },
+        "observedPeriod": {
+          "strategyCostPerShare": 36.04,
+          "from": "2025-01-01",
+          "to": "2026-12-01",
+          "lifetime": false
+        },
+        "strategyDisplayMode": "approximate_audited_history",
+        "strategyPrefix": null,
+        "strategySuffix": "已审计历史口径",
+        "strategyFallback": null,
+        "feesMissing": [],
+        "assignmentExcluded": 1846.12243,
+        "knownComponents": {
+          "scope": "Returned executions 2025-01-01 through 2026-11-09 (Flex) plus later IB confirm/sheet increments. Official Plaid remaining book is still 51129.6783/670 as of connection 2026-12-01T10:46:05.501554+00:00 (Tue 05:46 ET snapshot; finance_query_portfolio_transactions has the 2026-11-30 SPCX close and no 2026-12-01 rows). Covered-period realized stock 15068.98268 unchanged; no Tuesday RKLB stock fill and remaining book unchanged. Covered-period realized option 11525.7092296 + Tuesday close of both remaining Dec18'26 50P (IB confirm 1a2320a6459892d4 BOUGHT 2 @1.8, 11月 R4 open H=3.5 P=$170 and R5 open H=4 P=$220, sheet/rank total P=$390, commission unknown and not invented) = 11915.7092296. Premium close is not in remaining stock book, subtracted once. Assignment credit 1846.12243 stays excluded from a second subtraction. Open LEAPS puts remain open and are not treated as realized.",
+          "realized_stock_net_in_covered_period": "15068.98268",
+          "realized_option_net_excluding_embedded_puts_in_covered_period": "11915.7092296",
+          "assigned_call_credit_included_once_in_option_pnl": "418.94388",
+          "strategy_cost_total_if_no_earlier_unembedded_pnl": "24144.9863904",
+          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "36.03729312",
+          "reconstructed_current_quantity": 670,
+          "reconstructed_broker_basis": "51129.6783",
+          "broker_basis_minus_reconstruction": "0",
+          "nov11_option_close_pnl": "219",
+          "nov19_stock_buy_qty": 20,
+          "nov19_stock_buy_price": 51,
+          "nov19_stock_buy_cash": "1020",
+          "nov20_stock_buy_qty": 30,
+          "nov20_stock_buy_cash": "1466.80",
+          "official_plaid_book_after_friday_absorption": "50228.6782",
+          "nov24_stock_buy_qty": 20,
+          "nov24_stock_buy_cash": "900",
+          "official_plaid_book_after_tuesday_absorption": "51129.6783",
+          "dec01_option_close_pnl": "390",
+          "dec01_option_close_commission": "unknown_not_invented",
+          "dec01_option_close_contracts": 2
+        },
+        "gaps": [
+          "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
+          "Trade-only Flex exports omit transfer/corporate-action history; current quantity and remaining-basis bridge reconcile, but no claim about invisible earlier roundtrips.",
+          "Monthly statement has one 150-share row that did not match original executions; that unmatched row was not mixed into the Flex execution totals used for this formula.",
+          "2026-11-11: BOT 1 RKLB Nov20'26 60P @1.81 booked P=$219 added to observed-period option net (not in remaining stock book; qty/book still 600 / 47736.8781; top-level lifetime unembedded fields stay null). Flex Query 1605999 toDate=20261110 did not cover the session; increment is confirm/sheet only. Account-inception caveat still explicit.",
+          "2026-11-19: BOUGHT 20 RKLB @51 (two IB confirms of 10) not in official Plaid 2026-11-18T08:11:00Z snapshot; display book adds 1020 cash with commissions unknown, not invented. Covered-period strategy cost restated on the new share count only (no new realized stock/option P&L). Account-inception caveat still explicit.",
+          "2026-12-01: added sheet/rank close P=$390 for both remaining Dec18'26 50P (2 contracts @1.8). Close commission is unknown and was not invented; trade-confirmation body has MRN only, Flex Query 1605999 toDate=20261130 whenGenerated=20261201;163535 is stale for this session, and Plaid transactions have no 2026-12-01 row. Covered-period approximate 历史成本 36.62 → 36.04. Account-inception caveat still explicit. Lifetime unembedded fields stay null."
+        ],
+        "holdingsSyncWarning": null,
+        "methodology": "economic-attribution-v1",
+        "components": {
+          "remainingStockBookCost": 51129.6783,
+          "historicalRealizedStockNetProfitNotAlreadyEmbedded": null,
+          "historicalRealizedOptionNetProfitNotAlreadyEmbedded": null,
+          "currentShares": 670
+        }
+      }
     },
     {
       "ticker": "NVDA",
@@ -101,7 +301,109 @@
       "pl": 608.8,
       "pct_stock": 8.74,
       "pct_nav": 8.14,
-      "daily_pl": null
+      "daily_pl": null,
+      "costs": {
+        "brokerCostPerShare": 147.97,
+        "displayBookTotal": 10358.1002,
+        "displayUnrealized": 608.8,
+        "bookSource": "plaid_holdings",
+        "rawOverlayBook": 10358.1002,
+        "plaidOfficial": {
+          "shares": 70,
+          "bookCostTotal": 10358.1002,
+          "bookCostPerShare": 147.97
+        },
+        "strategyCostPerShare": null,
+        "strategyApproximatePerShare": null,
+        "status": "partial",
+        "asof": "2026-11-28T05:33:00+08:00",
+        "coverage": {
+          "remainingStockBookCost": "present",
+          "historicalRealizedStockNetProfit": "missing",
+          "historicalRealizedOptionNetProfit": "missing",
+          "currentShares": "present",
+          "quantityJoin": "matched",
+          "asofJoin": "carried",
+          "fullHistoryComplete": false,
+          "sinceInceptionVerified": false,
+          "queriedHistoryFrom": "2026-11-19",
+          "queriedHistoryTo": "2026-11-25"
+        },
+        "join": {
+          "qtyMatched": true,
+          "bookMatched": true,
+          "displayShares": 70,
+          "inputShares": 70,
+          "displayBook": 10358.1002,
+          "inputBook": 10358.1002,
+          "plaidQty": null,
+          "plaidShares": 70,
+          "plaidBook": 10358.1002,
+          "snapshotKind": "primary",
+          "pendingPlaid": false,
+          "inputAsOf": "2026-11-28T05:33:00+08:00",
+          "holdingsAsOf": "2026-12-02 05:41 CST",
+          "asofMatched": false,
+          "carryForward": true,
+          "holdingsConnectionUpdated": null
+        },
+        "observedPeriod": null,
+        "strategyDisplayMode": "pending",
+        "strategyPrefix": null,
+        "strategySuffix": null,
+        "strategyFallback": "全历史待核实",
+        "feesMissing": [
+          "commissions on 2026-11-19 and 2026-11-20 NVDA buys unknown, not invented",
+          "commissions on 2026-12-01 NVDA Jan15 120P close unknown, not invented"
+        ],
+        "assignmentExcluded": null,
+        "knownComponents": {
+          "scope": "Lot established 2026-11-19 from IB confirms and increased 2026-11-20 by BOUGHT 10 @142; official Plaid remaining book after Friday absorption was 7394.0002/50 as of 2026-11-21T09:35:42Z. Monday SOLD 10 @165 was absorbed as official remaining 40 / 5893.5001 as of 2026-11-24T06:50:49Z. Tuesday BOUGHT 10 @158 is now absorbed: official remaining 50 / 7474.5002 as of 2026-11-25T10:02:32Z (prior pending estimate 7473.5001 restated; difference is commissions/fees in official Plaid, not invented). Wednesday BOUGHT 20 @144.13 added as pending: display 70 / 10357.1002, commissions unknown, not invented. No audited Flex/statement reconstruction has been joined to this lot. Prior account NVDA option closes, including Friday P=-340 and Monday P=$160 and P=$400, remain unallocated to these shares so they are not subtracted here. The 2026-12-01 close BOUGHT 2 NVDA Jan15'27 120P @1.62 (11月 R19, open H=4, sheet/rank P=$476, commission unknown) remains unallocated to these shares so it is not subtracted here, same as earlier unallocated option closes. The remaining NVDA Jan15 130P and other still-open shorts are not treated as realized.",
+          "realized_stock_net_in_covered_period": null,
+          "realized_option_net_excluding_embedded_puts_in_covered_period": null,
+          "assigned_call_credit_included_once_in_option_pnl": null,
+          "strategy_cost_total_if_no_earlier_unembedded_pnl": null,
+          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": null,
+          "reconstructed_current_quantity": 70,
+          "reconstructed_broker_basis": "10358.1002",
+          "broker_basis_minus_reconstruction": "0",
+          "nov19_stock_buy_notional": "5970",
+          "nov20_stock_buy_qty": 10,
+          "nov20_stock_buy_cash": "1420",
+          "nov20_option_close_pnl_unallocated": -340,
+          "official_plaid_book_after_friday_absorption": "7394.0002",
+          "nov23_stock_sale_qty": 10,
+          "nov23_stock_sale_price": 165,
+          "nov23_stock_sale_proceeds": "1650",
+          "nov23_stock_sale_profit_average_cost_estimate": "171.19996",
+          "nov23_option_close_pnl_unallocated": 560,
+          "official_plaid_book_after_monday_absorption": "5893.5001",
+          "nov23_official_allocated_sold_basis": "1500.5001",
+          "nov23_stock_sale_profit_official_book_estimate": "149.4999",
+          "nov24_stock_buy_qty": 10,
+          "nov24_stock_buy_cash": "1580",
+          "official_plaid_book_after_tuesday_absorption": "7474.5002",
+          "nov25_stock_buy_qty": 20,
+          "nov25_stock_buy_cash": "2882.60",
+          "official_plaid_book_after_wednesday_absorption": "10358.1002",
+          "dec01_option_close_pnl_unallocated": 476,
+          "dec01_option_close_commission": "unknown_not_invented"
+        },
+        "gaps": [
+          "Account inception date and pre-2025 realized history not confirmed.",
+          "Wednesday 2026-11-25 BOUGHT 20 NVDA @144.13 is now in official Plaid (70 / 10358.1002). Display book restated from pending estimate 10357.1002 / 70; the $1.00 difference is official commission/fees, not subtracted twice.",
+          "Historical NVDA option P&L from earlier cash-secured puts is not allocated onto this lot (no evidence those premiums are unembedded in this remaining book). Strategy cost left unset (全历史待核实), not coerced to 0.",
+          "2026-12-01: sheet/rank close P=$476 for 2 NVDA Jan15'27 120P is confirmed by IB email but remains unallocated to this lot (no audited Flex/statement reconstruction joining earlier option P&L to these shares). Commission unknown, not invented. Strategy cost left unset, not coerced to 0."
+        ],
+        "holdingsSyncWarning": null,
+        "methodology": "economic-attribution-v1",
+        "components": {
+          "remainingStockBookCost": 10358.1002,
+          "historicalRealizedStockNetProfitNotAlreadyEmbedded": null,
+          "historicalRealizedOptionNetProfitNotAlreadyEmbedded": null,
+          "currentShares": 70
+        }
+      }
     },
     {
       "ticker": "ECHO",
@@ -115,7 +417,88 @@
       "pl": -1907.4,
       "pct_stock": 5.97,
       "pct_nav": 5.55,
-      "daily_pl": null
+      "daily_pl": null,
+      "costs": {
+        "brokerCostPerShare": 117.41,
+        "displayBookTotal": 9393.0002,
+        "displayUnrealized": -1907.4,
+        "bookSource": "plaid_holdings",
+        "rawOverlayBook": 9393.0002,
+        "plaidOfficial": {
+          "shares": 80,
+          "bookCostTotal": 9393.0002,
+          "bookCostPerShare": 117.41
+        },
+        "strategyCostPerShare": null,
+        "strategyApproximatePerShare": null,
+        "status": "partial",
+        "asof": "2026-11-19T05:42:20+08:00",
+        "coverage": {
+          "remainingStockBookCost": "present",
+          "historicalRealizedStockNetProfit": "missing",
+          "historicalRealizedOptionNetProfit": "missing",
+          "currentShares": "present",
+          "quantityJoin": "matched",
+          "asofJoin": "carried",
+          "fullHistoryComplete": false,
+          "sinceInceptionVerified": false,
+          "queriedHistoryFrom": "2025-01-01",
+          "queriedHistoryTo": "2026-11-09"
+        },
+        "join": {
+          "qtyMatched": true,
+          "bookMatched": true,
+          "displayShares": 80,
+          "inputShares": 80,
+          "displayBook": 9393.0002,
+          "inputBook": 9393.0002,
+          "plaidQty": null,
+          "plaidShares": 80,
+          "plaidBook": 9393.0002,
+          "snapshotKind": "primary",
+          "pendingPlaid": false,
+          "inputAsOf": "2026-11-19T05:42:20+08:00",
+          "holdingsAsOf": "2026-12-02 05:41 CST",
+          "asofMatched": false,
+          "carryForward": true,
+          "holdingsConnectionUpdated": null
+        },
+        "observedPeriod": {
+          "strategyCostPerShare": 136.42,
+          "from": "2025-01-01",
+          "to": "2026-11-09",
+          "lifetime": false
+        },
+        "strategyDisplayMode": "pending",
+        "strategyPrefix": null,
+        "strategySuffix": null,
+        "strategyFallback": "全历史待核实",
+        "feesMissing": [],
+        "assignmentExcluded": 0,
+        "knownComponents": {
+          "scope": "Returned executions 2025-01-01 through 2026-11-09 only; not asserted since inception",
+          "realized_stock_net_in_covered_period": "0",
+          "realized_option_net_excluding_embedded_puts_in_covered_period": "-1520.4379132",
+          "assigned_call_credit_included_once_in_option_pnl": "0",
+          "strategy_cost_total_if_no_earlier_unembedded_pnl": "10913.4381132",
+          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "136.417976415",
+          "reconstructed_current_quantity": "80",
+          "reconstructed_broker_basis": "9393.00024",
+          "broker_basis_minus_reconstruction": "-0.000040"
+        },
+        "gaps": [
+          "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
+          "Trade-only Flex exports omit transfer/corporate-action history; current quantity and remaining-basis bridge reconcile, but no claim about invisible earlier roundtrips."
+        ],
+        "holdingsSyncWarning": null,
+        "methodology": "economic-attribution-v1",
+        "components": {
+          "remainingStockBookCost": 9393.0002,
+          "historicalRealizedStockNetProfitNotAlreadyEmbedded": null,
+          "historicalRealizedOptionNetProfitNotAlreadyEmbedded": null,
+          "currentShares": 80
+        }
+      }
     },
     {
       "ticker": "APLD",
@@ -129,7 +512,88 @@
       "pl": -5825.89,
       "pct_stock": 3.66,
       "pct_nav": 3.4,
-      "daily_pl": null
+      "daily_pl": null,
+      "costs": {
+        "brokerCostPerShare": 34.71,
+        "displayBookTotal": 10412.8888,
+        "displayUnrealized": -5825.89,
+        "bookSource": "plaid_holdings",
+        "rawOverlayBook": 10412.8888,
+        "plaidOfficial": {
+          "shares": 300,
+          "bookCostTotal": 10412.8888,
+          "bookCostPerShare": 34.71
+        },
+        "strategyCostPerShare": null,
+        "strategyApproximatePerShare": null,
+        "status": "partial",
+        "asof": "2026-11-19T05:42:20+08:00",
+        "coverage": {
+          "remainingStockBookCost": "present",
+          "historicalRealizedStockNetProfit": "missing",
+          "historicalRealizedOptionNetProfit": "missing",
+          "currentShares": "present",
+          "quantityJoin": "matched",
+          "asofJoin": "carried",
+          "fullHistoryComplete": false,
+          "sinceInceptionVerified": false,
+          "queriedHistoryFrom": "2025-01-01",
+          "queriedHistoryTo": "2026-11-09"
+        },
+        "join": {
+          "qtyMatched": true,
+          "bookMatched": true,
+          "displayShares": 300,
+          "inputShares": 300,
+          "displayBook": 10412.8888,
+          "inputBook": 10412.8888,
+          "plaidQty": null,
+          "plaidShares": 300,
+          "plaidBook": 10412.8888,
+          "snapshotKind": "primary",
+          "pendingPlaid": false,
+          "inputAsOf": "2026-11-19T05:42:20+08:00",
+          "holdingsAsOf": "2026-12-02 05:41 CST",
+          "asofMatched": false,
+          "carryForward": true,
+          "holdingsConnectionUpdated": null
+        },
+        "observedPeriod": {
+          "strategyCostPerShare": 23.65,
+          "from": "2025-01-01",
+          "to": "2026-11-09",
+          "lifetime": false
+        },
+        "strategyDisplayMode": "pending",
+        "strategyPrefix": null,
+        "strategySuffix": null,
+        "strategyFallback": "全历史待核实",
+        "feesMissing": [],
+        "assignmentExcluded": 687.111166,
+        "knownComponents": {
+          "scope": "Returned executions 2025-01-01 through 2026-11-09 only; not asserted since inception",
+          "realized_stock_net_in_covered_period": "0",
+          "realized_option_net_excluding_embedded_puts_in_covered_period": "3318.372476",
+          "assigned_call_credit_included_once_in_option_pnl": "0",
+          "strategy_cost_total_if_no_earlier_unembedded_pnl": "7094.5163240",
+          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "23.648387746666666666666666666666666667",
+          "reconstructed_current_quantity": "300",
+          "reconstructed_broker_basis": "10412.888834",
+          "broker_basis_minus_reconstruction": "-0.000034"
+        },
+        "gaps": [
+          "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
+          "Trade-only Flex exports omit transfer/corporate-action history; current quantity and remaining-basis bridge reconcile, but no claim about invisible earlier roundtrips."
+        ],
+        "holdingsSyncWarning": null,
+        "methodology": "economic-attribution-v1",
+        "components": {
+          "remainingStockBookCost": 10412.8888,
+          "historicalRealizedStockNetProfitNotAlreadyEmbedded": null,
+          "historicalRealizedOptionNetProfitNotAlreadyEmbedded": null,
+          "currentShares": 300
+        }
+      }
     },
     {
       "ticker": "ASTS",
@@ -143,7 +607,88 @@
       "pl": -1350.1,
       "pct_stock": 2.36,
       "pct_nav": 2.19,
-      "daily_pl": null
+      "daily_pl": null,
+      "costs": {
+        "brokerCostPerShare": 43.05,
+        "displayBookTotal": 4305.1013,
+        "displayUnrealized": -1350.1,
+        "bookSource": "plaid_holdings",
+        "rawOverlayBook": 4305.1013,
+        "plaidOfficial": {
+          "shares": 100,
+          "bookCostTotal": 4305.1013,
+          "bookCostPerShare": 43.05
+        },
+        "strategyCostPerShare": null,
+        "strategyApproximatePerShare": null,
+        "status": "partial",
+        "asof": "2026-11-19T05:42:20+08:00",
+        "coverage": {
+          "remainingStockBookCost": "present",
+          "historicalRealizedStockNetProfit": "missing",
+          "historicalRealizedOptionNetProfit": "missing",
+          "currentShares": "present",
+          "quantityJoin": "matched",
+          "asofJoin": "carried",
+          "fullHistoryComplete": false,
+          "sinceInceptionVerified": false,
+          "queriedHistoryFrom": "2025-01-01",
+          "queriedHistoryTo": "2026-11-09"
+        },
+        "join": {
+          "qtyMatched": true,
+          "bookMatched": true,
+          "displayShares": 100,
+          "inputShares": 100,
+          "displayBook": 4305.1013,
+          "inputBook": 4305.1013,
+          "plaidQty": null,
+          "plaidShares": 100,
+          "plaidBook": 4305.1013,
+          "snapshotKind": "primary",
+          "pendingPlaid": false,
+          "inputAsOf": "2026-11-19T05:42:20+08:00",
+          "holdingsAsOf": "2026-12-02 05:41 CST",
+          "asofMatched": false,
+          "carryForward": true,
+          "holdingsConnectionUpdated": null
+        },
+        "observedPeriod": {
+          "strategyCostPerShare": 43.05,
+          "from": "2025-01-01",
+          "to": "2026-11-09",
+          "lifetime": false
+        },
+        "strategyDisplayMode": "pending",
+        "strategyPrefix": null,
+        "strategySuffix": null,
+        "strategyFallback": "全历史待核实",
+        "feesMissing": [],
+        "assignmentExcluded": 194.8986624,
+        "knownComponents": {
+          "scope": "Returned executions 2025-01-01 through 2026-11-09 only; not asserted since inception",
+          "realized_stock_net_in_covered_period": "0",
+          "realized_option_net_excluding_embedded_puts_in_covered_period": "0",
+          "assigned_call_credit_included_once_in_option_pnl": "0",
+          "strategy_cost_total_if_no_earlier_unembedded_pnl": "4305.1013",
+          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "43.051013",
+          "reconstructed_current_quantity": "100",
+          "reconstructed_broker_basis": "4305.1013376",
+          "broker_basis_minus_reconstruction": "-0.0000376"
+        },
+        "gaps": [
+          "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
+          "Trade-only Flex exports omit transfer/corporate-action history; current quantity and remaining-basis bridge reconcile, but no claim about invisible earlier roundtrips."
+        ],
+        "holdingsSyncWarning": null,
+        "methodology": "economic-attribution-v1",
+        "components": {
+          "remainingStockBookCost": 4305.1013,
+          "historicalRealizedStockNetProfitNotAlreadyEmbedded": null,
+          "historicalRealizedOptionNetProfitNotAlreadyEmbedded": null,
+          "currentShares": 100
+        }
+      }
     },
     {
       "ticker": "HIMS",
@@ -157,7 +702,88 @@
       "pl": -2122.4,
       "pct_stock": 1.24,
       "pct_nav": 1.15,
-      "daily_pl": null
+      "daily_pl": null,
+      "costs": {
+        "brokerCostPerShare": 36.72,
+        "displayBookTotal": 3672.4018,
+        "displayUnrealized": -2122.4,
+        "bookSource": "plaid_holdings",
+        "rawOverlayBook": 3672.4018,
+        "plaidOfficial": {
+          "shares": 100,
+          "bookCostTotal": 3672.4018,
+          "bookCostPerShare": 36.72
+        },
+        "strategyCostPerShare": null,
+        "strategyApproximatePerShare": null,
+        "status": "partial",
+        "asof": "2026-11-19T05:42:20+08:00",
+        "coverage": {
+          "remainingStockBookCost": "present",
+          "historicalRealizedStockNetProfit": "missing",
+          "historicalRealizedOptionNetProfit": "missing",
+          "currentShares": "present",
+          "quantityJoin": "matched",
+          "asofJoin": "carried",
+          "fullHistoryComplete": false,
+          "sinceInceptionVerified": false,
+          "queriedHistoryFrom": "2025-01-01",
+          "queriedHistoryTo": "2026-11-09"
+        },
+        "join": {
+          "qtyMatched": true,
+          "bookMatched": true,
+          "displayShares": 100,
+          "inputShares": 100,
+          "displayBook": 3672.4018,
+          "inputBook": 3672.4018,
+          "plaidQty": null,
+          "plaidShares": 100,
+          "plaidBook": 3672.4018,
+          "snapshotKind": "primary",
+          "pendingPlaid": false,
+          "inputAsOf": "2026-11-19T05:42:20+08:00",
+          "holdingsAsOf": "2026-12-02 05:41 CST",
+          "asofMatched": false,
+          "carryForward": true,
+          "holdingsConnectionUpdated": null
+        },
+        "observedPeriod": {
+          "strategyCostPerShare": 105.52,
+          "from": "2025-01-01",
+          "to": "2026-11-09",
+          "lifetime": false
+        },
+        "strategyDisplayMode": "pending",
+        "strategyPrefix": null,
+        "strategySuffix": null,
+        "strategyFallback": "全历史待核实",
+        "feesMissing": [],
+        "assignmentExcluded": 0,
+        "knownComponents": {
+          "scope": "Returned executions 2025-01-01 through 2026-11-09 only; not asserted since inception",
+          "realized_stock_net_in_covered_period": "0",
+          "realized_option_net_excluding_embedded_puts_in_covered_period": "-6879.67275",
+          "assigned_call_credit_included_once_in_option_pnl": "0",
+          "strategy_cost_total_if_no_earlier_unembedded_pnl": "10552.07455",
+          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "105.5207455",
+          "reconstructed_current_quantity": "100",
+          "reconstructed_broker_basis": "3672.401779",
+          "broker_basis_minus_reconstruction": "0.0000210000000000000000000000000000"
+        },
+        "gaps": [
+          "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
+          "Trade-only Flex exports omit transfer/corporate-action history; current quantity and remaining-basis bridge reconcile, but no claim about invisible earlier roundtrips."
+        ],
+        "holdingsSyncWarning": null,
+        "methodology": "economic-attribution-v1",
+        "components": {
+          "remainingStockBookCost": 3672.4018,
+          "historicalRealizedStockNetProfitNotAlreadyEmbedded": null,
+          "historicalRealizedOptionNetProfitNotAlreadyEmbedded": null,
+          "currentShares": 100
+        }
+      }
     },
     {
       "ticker": "SOXL",
@@ -171,7 +797,88 @@
       "pl": -344.3,
       "pct_stock": 0.36,
       "pct_nav": 0.34,
-      "daily_pl": null
+      "daily_pl": null,
+      "costs": {
+        "brokerCostPerShare": 80.1,
+        "displayBookTotal": 801,
+        "displayUnrealized": -344.3,
+        "bookSource": "plaid_holdings",
+        "rawOverlayBook": 801,
+        "plaidOfficial": {
+          "shares": 10,
+          "bookCostTotal": 801,
+          "bookCostPerShare": 80.1
+        },
+        "strategyCostPerShare": null,
+        "strategyApproximatePerShare": null,
+        "status": "partial",
+        "asof": "2026-11-19T05:42:20+08:00",
+        "coverage": {
+          "remainingStockBookCost": "present",
+          "historicalRealizedStockNetProfit": "missing",
+          "historicalRealizedOptionNetProfit": "missing",
+          "currentShares": "present",
+          "quantityJoin": "matched",
+          "asofJoin": "carried",
+          "fullHistoryComplete": false,
+          "sinceInceptionVerified": false,
+          "queriedHistoryFrom": "2025-01-01",
+          "queriedHistoryTo": "2026-11-09"
+        },
+        "join": {
+          "qtyMatched": true,
+          "bookMatched": true,
+          "displayShares": 10,
+          "inputShares": 10,
+          "displayBook": 801,
+          "inputBook": 801,
+          "plaidQty": null,
+          "plaidShares": 10,
+          "plaidBook": 801,
+          "snapshotKind": "primary",
+          "pendingPlaid": false,
+          "inputAsOf": "2026-11-19T05:42:20+08:00",
+          "holdingsAsOf": "2026-12-02 05:41 CST",
+          "asofMatched": false,
+          "carryForward": true,
+          "holdingsConnectionUpdated": null
+        },
+        "observedPeriod": {
+          "strategyCostPerShare": 80.1,
+          "from": "2025-01-01",
+          "to": "2026-11-09",
+          "lifetime": false
+        },
+        "strategyDisplayMode": "pending",
+        "strategyPrefix": null,
+        "strategySuffix": null,
+        "strategyFallback": "全历史待核实",
+        "feesMissing": [],
+        "assignmentExcluded": 0,
+        "knownComponents": {
+          "scope": "Returned executions 2025-01-01 through 2026-11-09 only; not asserted since inception",
+          "realized_stock_net_in_covered_period": "0",
+          "realized_option_net_excluding_embedded_puts_in_covered_period": "0",
+          "assigned_call_credit_included_once_in_option_pnl": "0",
+          "strategy_cost_total_if_no_earlier_unembedded_pnl": "801.0000",
+          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "80.1",
+          "reconstructed_current_quantity": "10",
+          "reconstructed_broker_basis": "801.00003",
+          "broker_basis_minus_reconstruction": "-0.000030"
+        },
+        "gaps": [
+          "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
+          "Trade-only Flex exports omit transfer/corporate-action history; current quantity and remaining-basis bridge reconcile, but no claim about invisible earlier roundtrips."
+        ],
+        "holdingsSyncWarning": null,
+        "methodology": "economic-attribution-v1",
+        "components": {
+          "remainingStockBookCost": 801,
+          "historicalRealizedStockNetProfitNotAlreadyEmbedded": null,
+          "historicalRealizedOptionNetProfitNotAlreadyEmbedded": null,
+          "currentShares": 10
+        }
+      }
     }
   ],
   "stock_total": 125426,
@@ -376,5 +1083,36 @@
     "short_put_mv": -8265.37,
     "covered_mv": 0,
     "long_put_mv": 307.5
+  },
+  "equity_costs": {
+    "schema_version": 1,
+    "methodology": "economic-attribution-v1",
+    "asof": "2026-12-02T05:49:57+08:00",
+    "holdings_connection_updated": null,
+    "currency": "USD",
+    "coverage": {
+      "status": "partial",
+      "held": 8,
+      "verified": 0,
+      "provisional": 0,
+      "approximate": 2,
+      "partial": 6,
+      "missing": 0,
+      "qty0": 0,
+      "qty_mismatch": 0,
+      "asof_mismatch": 0
+    },
+    "notes": [
+      "Economic attribution, not tax basis. Unknown is null, not 0.",
+      "Lifetime strategy_cost_per_share stays null unless inception/pre-2025 history is confirmed.",
+      "known_components period figures are observed-window estimates, not lifetime strategy cost.",
+      "Open option premium is excluded. Assigned premium already in broker book is excluded.",
+      "Daily holdings refresh reattaches last audited costs when qty and remaining book still match; coverage dates are not restamped to today.",
+      "New trades (qty or remaining-book change) need a new audited cost-inputs record. Do not bump old asof to today to bypass.",
+      "HIMS official Plaid 100-share book 3672.4018 joins on qty; overlay 3671.4017 is not the displayed row book.",
+      "RKLB 35.60 is covered-period audited history (not since inception). Embedded put 1846.12243 is not subtracted again.",
+      "Table book/unrealized use displayBookTotal (joined Plaid or overlay), not a mixed source.",
+      "Do not claim whole-account full-history verified while pre-2025 evidence is still open."
+    ]
   }
 }
