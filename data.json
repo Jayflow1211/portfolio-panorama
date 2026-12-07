@@ -1,45 +1,45 @@
 {
-  "asof": "2026-12-05 05:37 CST",
+  "asof": "2026-12-08 05:39 CST",
   "account": {
     "name": "Xianjie Shen",
     "masked": "U****6865",
     "status": "ready"
   },
-  "source": "plaid+nasdaq_official_close+month_tab+rank+USOptions sheet premiums",
-  "nav": 129777.04,
-  "stock": 117012.08,
+  "source": "plaid+nasdaq_official_close+pending_fill+month_tab+rank+USOptions sheet premiums",
+  "nav": 126446.56,
+  "stock": 114831.6,
   "opt": -6723.72,
-  "cash": 19471.5,
+  "cash": 18321.5,
   "other": 17.18,
   "realized": 40879.85,
   "risk": 43175,
-  "equity_unrealized": -27278.02,
+  "equity_unrealized": -30657.97,
   "open_short_contracts": 6,
   "equity_count": 9,
-  "stock_pct": 90.16,
-  "opt_pct": -5.18,
-  "cash_pct": 15,
+  "stock_pct": 90.81,
+  "opt_pct": -5.32,
+  "cash_pct": 14.49,
   "other_pct": 0.01,
-  "risk_pct": 33.27,
+  "risk_pct": 34.14,
   "daily_pl": null,
   "note_daily_pl": "Plaid/Finance holdings do not expose daily P/L; column left N/A",
   "allocation_abs": {
-    "sum": 143224.48,
+    "sum": 139894,
     "slices": [
       {
         "key": "cash",
         "label": "现金",
-        "value": 19471.5,
-        "signed": 19471.5,
-        "pct_nav": 15,
+        "value": 18321.5,
+        "signed": 18321.5,
+        "pct_nav": 14.49,
         "color": "#22c55e"
       },
       {
         "key": "stock",
         "label": "股票",
-        "value": 117012.08,
-        "signed": 117012.08,
-        "pct_nav": 90.16,
+        "value": 114831.6,
+        "signed": 114831.6,
+        "pct_nav": 90.81,
         "color": "#38bdf8"
       },
       {
@@ -47,7 +47,7 @@
         "label": "期权",
         "value": 6723.72,
         "signed": -6723.72,
-        "pct_nav": -5.18,
+        "pct_nav": -5.32,
         "color": "#c084fc"
       },
       {
@@ -65,19 +65,19 @@
       "ticker": "SPCX",
       "name": "SpaceX Class A",
       "qty": 425,
-      "price": 132.02,
-      "mv": 56108.5,
+      "price": 128.2,
+      "mv": 54485,
       "cost": 56616.8787,
       "sector": "AI基建",
       "color": "#c084fc",
-      "pl": -508.38,
-      "pct_stock": 47.95,
-      "pct_nav": 43.23,
+      "pl": -2131.88,
+      "pct_stock": 47.45,
+      "pct_nav": 43.09,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 133.22,
         "displayBookTotal": 56616.8787,
-        "displayUnrealized": -508.38,
+        "displayUnrealized": -2131.88,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 56616.8787,
         "plaidOfficial": {
@@ -114,7 +114,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-03T05:48:34+08:00",
-          "holdingsAsOf": "2026-12-05 05:37 CST",
+          "holdingsAsOf": "2026-12-08 05:39 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -191,19 +191,19 @@
       "ticker": "RKLB",
       "name": "Rocket Lab",
       "qty": 670,
-      "price": 55.92,
-      "mv": 37466.4,
+      "price": 54.5,
+      "mv": 36515,
       "cost": 51129.6783,
       "sector": "太空",
       "color": "#2563eb",
-      "pl": -13663.28,
-      "pct_stock": 32.02,
-      "pct_nav": 28.87,
+      "pl": -14614.68,
+      "pct_stock": 31.8,
+      "pct_nav": 28.88,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 76.31,
         "displayBookTotal": 51129.6783,
-        "displayUnrealized": -13663.28,
+        "displayUnrealized": -14614.68,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 51129.6783,
         "plaidOfficial": {
@@ -240,7 +240,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-03T05:48:34+08:00",
-          "holdingsAsOf": "2026-12-05 05:37 CST",
+          "holdingsAsOf": "2026-12-08 05:39 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -306,19 +306,19 @@
       "ticker": "NVDA",
       "name": "NVIDIA Corp",
       "qty": 70,
-      "price": 138.63,
-      "mv": 9704.1,
+      "price": 130.82,
+      "mv": 9157.4,
       "cost": 10358.1002,
       "sector": "其他",
       "color": "#64748b",
-      "pl": -654,
-      "pct_stock": 8.29,
-      "pct_nav": 7.48,
+      "pl": -1200.7,
+      "pct_stock": 7.97,
+      "pct_nav": 7.24,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 147.97,
         "displayBookTotal": 10358.1002,
-        "displayUnrealized": -654,
+        "displayUnrealized": -1200.7,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 10358.1002,
         "plaidOfficial": {
@@ -355,7 +355,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-28T05:33:00+08:00",
-          "holdingsAsOf": "2026-12-05 05:37 CST",
+          "holdingsAsOf": "2026-12-08 05:39 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -421,19 +421,19 @@
       "ticker": "ECHO",
       "name": "EchoStar",
       "qty": 80,
-      "price": 90.57,
-      "mv": 7245.6,
+      "price": 92.57,
+      "mv": 7405.6,
       "cost": 9393.0002,
       "sector": "太空",
       "color": "#60a5fa",
-      "pl": -2147.4,
-      "pct_stock": 6.19,
-      "pct_nav": 5.58,
+      "pl": -1987.4,
+      "pct_stock": 6.45,
+      "pct_nav": 5.86,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 117.41,
         "displayBookTotal": 9393.0002,
-        "displayUnrealized": -2147.4,
+        "displayUnrealized": -1987.4,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 9393.0002,
         "plaidOfficial": {
@@ -470,7 +470,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-12-05 05:37 CST",
+          "holdingsAsOf": "2026-12-08 05:39 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -516,19 +516,19 @@
       "ticker": "APLD",
       "name": "Applied Digital",
       "qty": 300,
-      "price": 14.4801,
-      "mv": 4344.03,
+      "price": 13.185,
+      "mv": 3955.5,
       "cost": 10412.8888,
       "sector": "AI基建",
       "color": "#9333ea",
-      "pl": -6068.86,
-      "pct_stock": 3.71,
-      "pct_nav": 3.35,
+      "pl": -6457.39,
+      "pct_stock": 3.44,
+      "pct_nav": 3.13,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 34.71,
         "displayBookTotal": 10412.8888,
-        "displayUnrealized": -6068.86,
+        "displayUnrealized": -6457.39,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 10412.8888,
         "plaidOfficial": {
@@ -565,7 +565,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-12-05 05:37 CST",
+          "holdingsAsOf": "2026-12-08 05:39 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -611,19 +611,19 @@
       "ticker": "ASTS",
       "name": "AST SpaceMobile Inc",
       "qty": 100,
-      "price": 27.935,
-      "mv": 2793.5,
+      "price": 26.88,
+      "mv": 2688,
       "cost": 4305.1013,
       "sector": "其他",
       "color": "#64748b",
-      "pl": -1511.6,
-      "pct_stock": 2.39,
-      "pct_nav": 2.15,
+      "pl": -1617.1,
+      "pct_stock": 2.34,
+      "pct_nav": 2.13,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 43.05,
         "displayBookTotal": 4305.1013,
-        "displayUnrealized": -1511.6,
+        "displayUnrealized": -1617.1,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 4305.1013,
         "plaidOfficial": {
@@ -660,7 +660,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-12-05 05:37 CST",
+          "holdingsAsOf": "2026-12-08 05:39 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -706,19 +706,19 @@
       "ticker": "HIMS",
       "name": "Hims & Hers",
       "qty": 100,
-      "price": 14.88,
-      "mv": 1488,
+      "price": 14.499,
+      "mv": 1449.9,
       "cost": 3672.4018,
       "sector": "医疗",
       "color": "#22c55e",
-      "pl": -2184.4,
-      "pct_stock": 1.27,
+      "pl": -2222.5,
+      "pct_stock": 1.26,
       "pct_nav": 1.15,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 36.72,
         "displayBookTotal": 3672.4018,
-        "displayUnrealized": -2184.4,
+        "displayUnrealized": -2222.5,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 3672.4018,
         "plaidOfficial": {
@@ -755,7 +755,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-12-05 05:37 CST",
+          "holdingsAsOf": "2026-12-08 05:39 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -801,19 +801,19 @@
       "ticker": "SOXL",
       "name": "Direxion Shares ETF Trust",
       "qty": 10,
-      "price": 38.195,
-      "mv": 381.95,
+      "price": 33.35,
+      "mv": 333.5,
       "cost": 801,
       "sector": "其他",
       "color": "#64748b",
-      "pl": -419.05,
-      "pct_stock": 0.33,
-      "pct_nav": 0.29,
+      "pl": -467.5,
+      "pct_stock": 0.29,
+      "pct_nav": 0.26,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 80.1,
         "displayBookTotal": 801,
-        "displayUnrealized": -419.05,
+        "displayUnrealized": -467.5,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 801,
         "plaidOfficial": {
@@ -850,7 +850,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-12-05 05:37 CST",
+          "holdingsAsOf": "2026-12-08 05:39 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -895,22 +895,33 @@
     {
       "ticker": "ANT",
       "name": "Anthropic PBC",
-      "qty": -20,
-      "price": 126,
-      "mv": -2520,
-      "cost": -2398.9505,
+      "qty": -10,
+      "price": 115.83,
+      "mv": -1158.3,
+      "cost": -1199.4752,
       "sector": "其他",
       "color": "#64748b",
-      "pl": -121.05,
-      "pct_stock": -2.15,
-      "pct_nav": -1.94,
+      "pl": 41.18,
+      "pct_stock": -1.01,
+      "pct_nav": -0.92,
       "daily_pl": null,
+      "pending_plaid": true,
+      "plaid_qty": -20,
+      "qty_source": "official Plaid short -20 / cost -2398.9505 (conn updated_at 2026-12-04T11:51:58.190135+00:00 / Fri 06:51 ET) plus IB confirm BOUGHT 10 ANT @115 on 2026-12-07 (gmail 1a250f760c0a441f, Sent 2026.12.07 09:45:13 -0500); remaining short -10, remaining book -1199.47525; price Nasdaq official regular-session close 2026-12-07 16:00 ET 115.83 (Plaid mark was 121.04); commission unknown, not invented",
+      "pending_fills": [
+        {
+          "side": "BOUGHT",
+          "qty": 10,
+          "price": 115,
+          "trade_time_et": "2026-12-07 09:45:13 -0500"
+        }
+      ],
       "costs": {
         "brokerCostPerShare": 119.95,
-        "displayBookTotal": -2398.9505,
-        "displayUnrealized": -121.05,
+        "displayBookTotal": -1199.4752,
+        "displayUnrealized": 41.18,
         "bookSource": "plaid_holdings",
-        "rawOverlayBook": -2398.9505,
+        "rawOverlayBook": -1199.4752,
         "plaidOfficial": null,
         "strategyCostPerShare": null,
         "strategyApproximatePerShare": null,
@@ -931,17 +942,17 @@
         "join": {
           "qtyMatched": true,
           "bookMatched": true,
-          "displayShares": -20,
+          "displayShares": -10,
           "inputShares": null,
-          "displayBook": -2398.9505,
+          "displayBook": -1199.4752,
           "inputBook": null,
-          "plaidQty": null,
+          "plaidQty": -20,
           "plaidShares": null,
           "plaidBook": null,
           "snapshotKind": "primary",
-          "pendingPlaid": false,
+          "pendingPlaid": true,
           "inputAsOf": "2026-12-03T05:48:34+08:00",
-          "holdingsAsOf": "2026-12-05 05:37 CST",
+          "holdingsAsOf": "2026-12-08 05:39 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -958,99 +969,99 @@
         "holdingsSyncWarning": null,
         "methodology": "economic-attribution-v1",
         "components": {
-          "remainingStockBookCost": -2398.9505,
+          "remainingStockBookCost": -1199.4752,
           "historicalRealizedStockNetProfitNotAlreadyEmbedded": null,
           "historicalRealizedOptionNetProfitNotAlreadyEmbedded": null,
-          "currentShares": -20
+          "currentShares": -10
         }
       }
     }
   ],
-  "stock_total": 117012.08,
+  "stock_total": 114831.6,
   "sectors": [
     {
       "name": "太空",
-      "amount": 44712,
-      "pct_stock": 38.21,
+      "amount": 43920.6,
+      "pct_stock": 38.25,
       "color": "#2563eb",
       "holdings": [
         {
           "ticker": "RKLB",
-          "amount": 37466.4,
-          "pct_stock": 32.02,
-          "pct_sector": 83.79
+          "amount": 36515,
+          "pct_stock": 31.8,
+          "pct_sector": 83.14
         },
         {
           "ticker": "ECHO",
-          "amount": 7245.6,
-          "pct_stock": 6.19,
-          "pct_sector": 16.21
+          "amount": 7405.6,
+          "pct_stock": 6.45,
+          "pct_sector": 16.86
         }
       ]
     },
     {
       "name": "AI基建",
-      "amount": 60452.53,
-      "pct_stock": 51.66,
+      "amount": 58440.5,
+      "pct_stock": 50.89,
       "color": "#9333ea",
       "holdings": [
         {
           "ticker": "SPCX",
-          "amount": 56108.5,
-          "pct_stock": 47.95,
-          "pct_sector": 92.81
+          "amount": 54485,
+          "pct_stock": 47.45,
+          "pct_sector": 93.23
         },
         {
           "ticker": "APLD",
-          "amount": 4344.03,
-          "pct_stock": 3.71,
-          "pct_sector": 7.19
+          "amount": 3955.5,
+          "pct_stock": 3.44,
+          "pct_sector": 6.77
         }
       ]
     },
     {
       "name": "医疗",
-      "amount": 1488,
-      "pct_stock": 1.27,
+      "amount": 1449.9,
+      "pct_stock": 1.26,
       "color": "#22c55e",
       "holdings": [
         {
           "ticker": "HIMS",
-          "amount": 1488,
-          "pct_stock": 1.27,
+          "amount": 1449.9,
+          "pct_stock": 1.26,
           "pct_sector": 100
         }
       ]
     },
     {
       "name": "其他",
-      "amount": 10359.55,
-      "pct_stock": 8.85,
+      "amount": 11020.6,
+      "pct_stock": 9.6,
       "color": "#64748b",
       "holdings": [
         {
           "ticker": "NVDA",
-          "amount": 9704.1,
-          "pct_stock": 8.29,
-          "pct_sector": 93.67
+          "amount": 9157.4,
+          "pct_stock": 7.97,
+          "pct_sector": 83.09
         },
         {
           "ticker": "ASTS",
-          "amount": 2793.5,
-          "pct_stock": 2.39,
-          "pct_sector": 26.97
+          "amount": 2688,
+          "pct_stock": 2.34,
+          "pct_sector": 24.39
         },
         {
           "ticker": "SOXL",
-          "amount": 381.95,
-          "pct_stock": 0.33,
-          "pct_sector": 3.69
+          "amount": 333.5,
+          "pct_stock": 0.29,
+          "pct_sector": 3.03
         },
         {
           "ticker": "ANT",
-          "amount": -2520,
-          "pct_stock": -2.15,
-          "pct_sector": -24.33
+          "amount": -1158.3,
+          "pct_stock": -1.01,
+          "pct_sector": -10.51
         }
       ]
     }
