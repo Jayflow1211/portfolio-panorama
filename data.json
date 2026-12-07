@@ -129,17 +129,15 @@
         "strategyPrefix": null,
         "strategySuffix": "已审计历史口径",
         "strategyFallback": null,
-        "feesMissing": [
-          "commission on 2026-12-02 SPCX Feb19 105P close unknown, not invented"
-        ],
+        "feesMissing": [],
         "assignmentExcluded": 161.6220216,
         "knownComponents": {
-          "scope": "Returned executions 2025-01-01 through 2026-11-09 (Flex) plus later IB confirm/sheet increments. Official Plaid remaining book is still 56616.8787/425 as of connection 2026-12-02T07:49:49.059702+00:00 (Wed 02:49 ET snapshot / Tuesday book; finance_query_portfolio_transactions now includes 2026-12-01 NVDA Jan15 120P and RKLB Dec18 50P close rows, and has no 2026-12-02 rows). Covered-period realized stock 965.9661423 unchanged; no Wednesday SPCX stock fill and remaining book unchanged. Covered-period realized option 6867.2972634 + Wednesday close of SPCX Feb19'27 105P (IB confirm 1a237faedabcac0a BOUGHT 1 @2.6, 11月 R13 open H=8.37, sheet/rank gross P=$577) using official Plaid opening net premium 835.9485 (2026-11-25 sell, already net of open fee 1.0515) minus close debit 260 = net 575.9485; close commission unknown and not invented. New option net 7443.2457634. Premium close is not in remaining stock book, subtracted once. Assignment credit 161.6220216 stays excluded from a second subtraction. Other still-open shorts remain open and are not treated as realized.",
+          "scope": "Returned executions 2025-01-01 through 2026-11-09 (Flex) plus later IB confirm/sheet increments. Official Plaid remaining book is still 56616.8787/425 as of connection 2026-12-02T07:49:49.059702+00:00 (Wed 02:49 ET snapshot / Tuesday book; finance_query_portfolio_transactions now includes 2026-12-01 NVDA Jan15 120P and RKLB Dec18 50P close rows, and has no 2026-12-02 rows). Covered-period realized stock 965.9661423 unchanged; no Wednesday SPCX stock fill and remaining book unchanged. Covered-period realized option 6867.2972634 + Wednesday close of SPCX Feb19'27 105P (IB confirm 1a237faedabcac0a BOUGHT 1 @2.6, 11月 R13 open H=8.37, sheet/rank gross P=$577) using official Plaid opening net premium 835.9485 (2026-11-25 sell, already net of open fee 1.0515) minus close debit 260 = net 575.9485; close commission was unknown at the time; Flex option trade tracker generated 2026-12-07 16:35 EST (toDate 20261204) now shows official close commission 0.7403 (netCash -260.7403), so the close net is restated 575.9485 → 575.2082. New option net 7443.2457634 → 7442.5054634. Premium close is not in remaining stock book, subtracted once. Assignment credit 161.6220216 stays excluded from a second subtraction. Other still-open shorts remain open and are not treated as realized.",
           "realized_stock_net_in_covered_period": "965.9661423",
-          "realized_option_net_excluding_embedded_puts_in_covered_period": "7443.2457634",
+          "realized_option_net_excluding_embedded_puts_in_covered_period": "7442.5054634",
           "assigned_call_credit_included_once_in_option_pnl": "0",
-          "strategy_cost_total_if_no_earlier_unembedded_pnl": "48207.6667943",
-          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "113.42980422188235294117647058823529411764705882352941176470588235294117647058824",
+          "strategy_cost_total_if_no_earlier_unembedded_pnl": "48208.4070943",
+          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "113.4315461042352941176470588",
           "reconstructed_current_quantity": 425,
           "reconstructed_broker_basis": "56616.8787",
           "broker_basis_minus_reconstruction": "0",
@@ -166,8 +164,8 @@
           "dec02_option_open_net_premium": "835.9485",
           "dec02_option_open_commission": "1.0515",
           "dec02_option_close_debit": "260",
-          "dec02_option_close_commission": "unknown_not_invented",
-          "dec02_option_close_pnl_net": "575.9485"
+          "dec02_option_close_commission": "0.7403",
+          "dec02_option_close_pnl_net": "575.2082"
         },
         "gaps": [
           "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
@@ -175,14 +173,15 @@
           "Existing SPCX audit preserved and refined to unrounded original Flex cash. June stock sale date is June15 in monthly statement vs June16 in Flex; matching amount/quantity, counted once. Account-inception caveat still explicit.",
           "2026-11-12: Plaid absorbed the Nov 11 sale of 40 shares (official remaining 400 / 53446.3786; conn 2026-11-12T07:51:57Z pre-open). Prior pending estimate used average-cost remaining 53772.8806 and sale profit 463.6919 = confirm proceeds 5840.98 − 59150.1687×40/440. Official remaining book is 326.5020 lower, so allocated sold-share basis is 5703.7901 and confirm-proceeds profit is 137.1899. Unembedded stock PnL restated 990.9465373 → 664.4445373 (difference 326.5020 equals the book decline); strategy cost total stays 47376.8714993 / 118.44217874825 so the official book drop is not subtracted twice. Option unembedded 5405.0625634 (includes Nov 11 BOT 1 140P P=$130) unchanged. No new 2026-11-12 option closes. Flex Query 1605999 toDate=20261111 does not cover 2026-11-12; not a new full Flex audit. Account-inception caveat still explicit.",
           "2026-11-30 Dec18 115P close commission is now official in Plaid transactions (2026-11-30 buy SPCX261218P00115000, fees 0.7653, qty 100). Gross sheet/rank P=$183 restated to net 182.2347; display 当前成本 133.22 / 历史成本 114.78 unchanged at two decimals. Account-inception caveat still explicit.",
-          "2026-12-02: added SPCX Feb19'27 105P close (1 contract @2.6, sheet/rank gross P=$577). Net 575.9485 uses official Plaid 2026-11-25 opening proceeds 835.9485 already net of open fee 1.0515 minus close cash 260. Close commission is unknown and was not invented; trade-confirmation body has MRN only, Plaid transactions have no 2026-12-02 row, and the 12/02 Daily Activity Statement has not arrived. Covered-period approximate 历史成本 114.78 → 113.43. Account-inception caveat still explicit."
+          "2026-12-02: added SPCX Feb19'27 105P close (1 contract @2.6, sheet/rank gross P=$577). Net 575.9485 uses official Plaid 2026-11-25 opening proceeds 835.9485 already net of open fee 1.0515 minus close cash 260. Close commission is unknown and was not invented; trade-confirmation body has MRN only, Plaid transactions have no 2026-12-02 row, and the 12/02 Daily Activity Statement has not arrived. Covered-period approximate 历史成本 114.78 → 113.43. Account-inception caveat still explicit.",
+          "2026-12-08: SPCX Feb19'27 105P close (2026-12-02) commission now official in Flex (0.7403). Covered-period option net restated 7443.2457634 → 7442.5054634; strategy per share 113.42980422 → 113.4315461042; display 历史成本 113.43 unchanged at two decimals. Stock qty/book unchanged 425 / 56616.8787. Not inception-verified."
         ],
         "holdingsSyncWarning": null,
         "methodology": "economic-attribution-v1",
         "components": {
           "remainingStockBookCost": 56616.8787,
           "historicalRealizedStockNetProfitNotAlreadyEmbedded": 965.9661423,
-          "historicalRealizedOptionNetProfitNotAlreadyEmbedded": 7443.2457634,
+          "historicalRealizedOptionNetProfitNotAlreadyEmbedded": 7442.5054634,
           "currentShares": 425
         }
       }
