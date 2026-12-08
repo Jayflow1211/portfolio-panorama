@@ -77,7 +77,7 @@
       "costs": {
         "brokerCostPerShare": 133.22,
         "displayBookTotal": 56616.8787,
-        "displayUnrealized": -2131.88,
+        "displayUnrealized": 811.25,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 56616.8787,
         "plaidOfficial": {
@@ -114,7 +114,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-03T05:48:34+08:00",
-          "holdingsAsOf": "2026-12-08 05:39 CST",
+          "holdingsAsOf": "2026-12-09 05:32 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -202,7 +202,7 @@
       "costs": {
         "brokerCostPerShare": 76.31,
         "displayBookTotal": 51129.6783,
-        "displayUnrealized": -14614.68,
+        "displayUnrealized": -12906.18,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 51129.6783,
         "plaidOfficial": {
@@ -239,7 +239,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-03T05:48:34+08:00",
-          "holdingsAsOf": "2026-12-08 05:39 CST",
+          "holdingsAsOf": "2026-12-09 05:32 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -317,7 +317,7 @@
       "costs": {
         "brokerCostPerShare": 147.97,
         "displayBookTotal": 10358.1002,
-        "displayUnrealized": -1200.7,
+        "displayUnrealized": -1277.7,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 10358.1002,
         "plaidOfficial": {
@@ -354,7 +354,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-28T05:33:00+08:00",
-          "holdingsAsOf": "2026-12-08 05:39 CST",
+          "holdingsAsOf": "2026-12-09 05:32 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -432,7 +432,7 @@
       "costs": {
         "brokerCostPerShare": 117.41,
         "displayBookTotal": 9393.0002,
-        "displayUnrealized": -1987.4,
+        "displayUnrealized": -1800.2,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 9393.0002,
         "plaidOfficial": {
@@ -469,7 +469,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-12-08 05:39 CST",
+          "holdingsAsOf": "2026-12-09 05:32 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -527,7 +527,7 @@
       "costs": {
         "brokerCostPerShare": 34.71,
         "displayBookTotal": 10412.8888,
-        "displayUnrealized": -6457.39,
+        "displayUnrealized": -6529.39,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 10412.8888,
         "plaidOfficial": {
@@ -564,7 +564,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-12-08 05:39 CST",
+          "holdingsAsOf": "2026-12-09 05:32 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -622,7 +622,7 @@
       "costs": {
         "brokerCostPerShare": 43.05,
         "displayBookTotal": 4305.1013,
-        "displayUnrealized": -1617.1,
+        "displayUnrealized": -1587.1,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 4305.1013,
         "plaidOfficial": {
@@ -659,7 +659,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-12-08 05:39 CST",
+          "holdingsAsOf": "2026-12-09 05:32 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -717,7 +717,7 @@
       "costs": {
         "brokerCostPerShare": 36.72,
         "displayBookTotal": 3672.4018,
-        "displayUnrealized": -2222.5,
+        "displayUnrealized": -2247.4,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 3672.4018,
         "plaidOfficial": {
@@ -754,7 +754,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-12-08 05:39 CST",
+          "holdingsAsOf": "2026-12-09 05:32 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -812,7 +812,7 @@
       "costs": {
         "brokerCostPerShare": 80.1,
         "displayBookTotal": 801,
-        "displayUnrealized": -467.5,
+        "displayUnrealized": -474.23,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 801,
         "plaidOfficial": {
@@ -849,7 +849,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-12-08 05:39 CST",
+          "holdingsAsOf": "2026-12-09 05:32 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -916,21 +916,21 @@
         }
       ],
       "costs": {
-        "brokerCostPerShare": 119.95,
-        "displayBookTotal": -1199.4752,
-        "displayUnrealized": 41.18,
+        "brokerCostPerShare": null,
+        "displayBookTotal": 0,
+        "displayUnrealized": 0,
         "bookSource": "plaid_holdings",
-        "rawOverlayBook": -1199.4752,
+        "rawOverlayBook": 0,
         "plaidOfficial": null,
         "strategyCostPerShare": null,
         "strategyApproximatePerShare": null,
-        "status": "partial",
+        "status": "qty0",
         "asof": "2026-12-03T05:48:34+08:00",
         "coverage": {
           "remainingStockBookCost": "present",
           "historicalRealizedStockNetProfit": "missing",
           "historicalRealizedOptionNetProfit": "missing",
-          "currentShares": "present",
+          "currentShares": "zero",
           "quantityJoin": "not_required",
           "asofJoin": "carried",
           "fullHistoryComplete": false,
@@ -941,17 +941,17 @@
         "join": {
           "qtyMatched": true,
           "bookMatched": true,
-          "displayShares": -10,
+          "displayShares": 0,
           "inputShares": null,
-          "displayBook": -1199.4752,
+          "displayBook": 0,
           "inputBook": null,
-          "plaidQty": -20,
+          "plaidQty": -10,
           "plaidShares": null,
           "plaidBook": null,
           "snapshotKind": "primary",
           "pendingPlaid": true,
           "inputAsOf": "2026-12-03T05:48:34+08:00",
-          "holdingsAsOf": "2026-12-08 05:39 CST",
+          "holdingsAsOf": "2026-12-09 05:32 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -968,10 +968,10 @@
         "holdingsSyncWarning": null,
         "methodology": "economic-attribution-v1",
         "components": {
-          "remainingStockBookCost": -1199.4752,
+          "remainingStockBookCost": 0,
           "historicalRealizedStockNetProfitNotAlreadyEmbedded": null,
           "historicalRealizedOptionNetProfitNotAlreadyEmbedded": null,
-          "currentShares": -10
+          "currentShares": 0
         }
       }
     }
@@ -1183,9 +1183,9 @@
       "verified": 0,
       "provisional": 0,
       "approximate": 2,
-      "partial": 7,
+      "partial": 6,
       "missing": 0,
-      "qty0": 0,
+      "qty0": 1,
       "qty_mismatch": 0,
       "asof_mismatch": 0
     },
