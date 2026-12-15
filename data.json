@@ -95,7 +95,7 @@
           "historicalRealizedOptionNetProfit": "present",
           "currentShares": "present",
           "quantityJoin": "matched",
-          "asofJoin": "matched",
+          "asofJoin": "carried",
           "fullHistoryComplete": false,
           "sinceInceptionVerified": false,
           "queriedHistoryFrom": "2025-01-01",
@@ -114,9 +114,9 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-15T05:48:06+08:00",
-          "holdingsAsOf": "2026-12-15 05:34 CST",
-          "asofMatched": true,
-          "carryForward": false,
+          "holdingsAsOf": "2026-12-16 05:31 CST",
+          "asofMatched": false,
+          "carryForward": true,
           "holdingsConnectionUpdated": null
         },
         "observedPeriod": {
@@ -258,7 +258,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-03T05:48:34+08:00",
-          "holdingsAsOf": "2026-12-15 05:34 CST",
+          "holdingsAsOf": "2026-12-16 05:31 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -373,7 +373,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-28T05:33:00+08:00",
-          "holdingsAsOf": "2026-12-15 05:34 CST",
+          "holdingsAsOf": "2026-12-16 05:31 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -488,7 +488,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-12-15 05:34 CST",
+          "holdingsAsOf": "2026-12-16 05:31 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -583,7 +583,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-12-15 05:34 CST",
+          "holdingsAsOf": "2026-12-16 05:31 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -678,7 +678,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-12-15 05:34 CST",
+          "holdingsAsOf": "2026-12-16 05:31 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -773,7 +773,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-12-15 05:34 CST",
+          "holdingsAsOf": "2026-12-16 05:31 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -868,7 +868,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-11-19T05:42:20+08:00",
-          "holdingsAsOf": "2026-12-15 05:34 CST",
+          "holdingsAsOf": "2026-12-16 05:31 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
