@@ -424,9 +424,7 @@
         "strategyPrefix": null,
         "strategySuffix": null,
         "strategyFallback": null,
-        "feesMissing": [
-          "commissions on 2026-11-19 and 2026-11-20 NVDA buys unknown, not invented"
-        ],
+        "feesMissing": [],
         "assignmentExcluded": 0,
         "knownComponents": {
           "scope": "Audited 2025-01-01 through 2026-12-18 (Flex + official YTD statement + Plaid). Realized stock net 388.31737 = 239.85143 (2025-01-01..2026-11-16) + 148.46594 (2026-11-23 SOLD 10 @165 net 1648.96598 minus official Plaid removed basis 1500.50004). Realized option net 7890.15293 = 6830.991422 (through 2026-11-16) + 688.931508 (Nov19..Dec04 Flex closes: Nov20 145P -341.534866, Dec04 125P +158.181074, Feb19 125P +398.45498, Jan15 120P x2 +473.83032) + 370.23 (Dec10..Dec17 Jan15 120P Plaid net). Open Jan15'27 130P excluded. $0.02 2025 dividend does not change rounded $29.71.",
@@ -463,10 +461,7 @@
           "dec17_option_close_commission": 1.0153
         },
         "gaps": [
-          "Account inception date and pre-2025 realized history not confirmed.",
-          "Wednesday 2026-11-25 BOUGHT 20 NVDA @144.13 is now in official Plaid (70 / 10358.1002). Display book restated from pending estimate 10357.1002 / 70; the $1.00 difference is official commission/fees, not subtracted twice.",
-          "Historical NVDA option P&L from earlier cash-secured puts is not allocated onto this lot (no evidence those premiums are unembedded in this remaining book). Strategy cost left unset (全历史待核实), not coerced to 0.",
-          "2026-12-01: sheet/rank close P=$476 for 2 NVDA Jan15'27 120P is confirmed by IB email but remains unallocated to this lot (no audited Flex/statement reconstruction joining earlier option P&L to these shares). Commission unknown, not invented. Strategy cost left unset, not coerced to 0."
+          "Account inception date and pre-2025 realized history not confirmed."
         ],
         "holdingsSyncWarning": null,
         "methodology": "economic-attribution-v1",
