@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "asof": "2026-12-03T05:48:34+08:00",
+  "asof": "2026-12-19T05:52:00+08:00",
   "timezone": "Asia/Shanghai",
   "currency": "USD",
   "formula": "strategy_cost_per_share = (book_cost_total - unembedded_realized_stock_pnl - unembedded_realized_option_pnl) / shares",
@@ -184,9 +184,9 @@
         "strategy_fallback_text": null,
         "do_not_coerce_null_to_zero": true,
         "validate_shares_before_join": true,
-        "strategy_approximate_per_share": "107.04907023324324",
+        "strategy_approximate_per_share": "107.05",
         "strategy_prefix": null,
-        "strategy_suffix": "已审计历史口径"
+        "strategy_suffix": null
       },
       "book_cost_verification": {
         "status": "pending_plaid_pro_rata_estimate",
@@ -208,11 +208,11 @@
       "strategy_cost_total": null,
       "strategy_cost_per_share": null,
       "status": "approximate",
-      "asof": "2026-12-03T05:48:34+08:00",
+      "asof": "2026-12-19T05:52:00+08:00",
       "currency": "USD",
       "coverage": {
         "queried_history_from": "2025-01-01",
-        "queried_history_to": "2026-12-01",
+        "queried_history_to": "2026-12-18",
         "first_returned_account_trade": "2025-02-24",
         "ticker_first_observed_trade": "20250808",
         "ticker_last_observed_trade": "20261201",
@@ -247,12 +247,12 @@
         "Plaid 2026-12-01 buy RKLB261218P00050000 official fee 0.7806"
       ],
       "known_components": {
-        "scope": "Returned executions 2025-01-01 through 2026-11-09 (Flex) plus later IB confirm/sheet increments. Official Plaid remaining book is still 51129.6783/670 as of connection 2026-12-02T07:49:49.059702+00:00 (Wed 02:49 ET snapshot / Tuesday book; finance_query_portfolio_transactions now includes the 2026-12-01 RKLB Dec18 50P close with official fee 0.7806 on qty 200, and has no 2026-12-02 rows). Covered-period realized stock 15068.98268 unchanged; no Wednesday RKLB stock fill and remaining book unchanged. Covered-period realized option restated 11915.7092296 → 11914.9286296 after subtracting the official Plaid commission 0.7806 on the Tuesday close of both Dec18'26 50P (IB confirm 1a2320a6459892d4 BOUGHT 2 @1.8, 11月 R4 open H=3.5 P=$170 and R5 open H=4 P=$220, sheet/rank gross P=$390, net 389.2194). Plaid 2026-12-01 buy amount 748.4540 / price 3.74226975 matches the closed short's average cost, not the BTC fill @1.8; only the official fee is used, not the Plaid price, for this restatement. Premium close is not in remaining stock book, subtracted once. Assignment credit 1846.12243 stays excluded from a second subtraction. Open LEAPS puts remain open and are not treated as realized.",
+        "scope": "Verified zero RKLB stock or option close fills from 2026-12-02 through 2026-12-18 (Plaid + USOptions 12月). Open Jan21'28 45/50/55P remain excluded.",
         "realized_stock_net_in_covered_period": "15068.98268",
         "realized_option_net_excluding_embedded_puts_in_covered_period": "11914.9286296",
         "assigned_call_credit_included_once_in_option_pnl": "418.94388",
         "strategy_cost_total_if_no_earlier_unembedded_pnl": "24145.7669904",
-        "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "36.038458194626865671641791044776119402985074626865671641791044776119402985074627",
+        "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "36.03845819462687",
         "reconstructed_current_quantity": 670,
         "reconstructed_broker_basis": "51129.6783",
         "broker_basis_minus_reconstruction": "0",
@@ -288,9 +288,9 @@
         "strategy_fallback_text": null,
         "do_not_coerce_null_to_zero": true,
         "validate_shares_before_join": true,
-        "strategy_approximate_per_share": "36.038458194626865671641791044776119402985074626865671641791044776119402985074627",
+        "strategy_approximate_per_share": "36.04",
         "strategy_prefix": null,
-        "strategy_suffix": "已审计历史口径"
+        "strategy_suffix": null
       },
       "book_cost_verification": {
         "status": "matches_official_plaid_snapshot",
@@ -311,12 +311,12 @@
       "assignment_adjustment_excluded": "0",
       "strategy_cost_total": null,
       "strategy_cost_per_share": null,
-      "status": "partial",
-      "asof": "2026-11-19T05:42:20+08:00",
+      "status": "approximate",
+      "asof": "2026-12-19T05:52:00+08:00",
       "currency": "USD",
       "coverage": {
         "queried_history_from": "2025-01-01",
-        "queried_history_to": "2026-11-09",
+        "queried_history_to": "2026-12-18",
         "first_returned_account_trade": "2025-02-24",
         "ticker_first_observed_trade": "20260518",
         "ticker_last_observed_trade": "20260626",
@@ -341,7 +341,7 @@
         "Official statement security identity verifies SATS and ECHO are the same security; leveraged ECHX/SATG excluded"
       ],
       "known_components": {
-        "scope": "Returned executions 2025-01-01 through 2026-11-09 only; not asserted since inception",
+        "scope": "Audited 2025-01-01 through 2026-12-18 (Flex + official YTD statement + Plaid); zero fills after 2026-06-26. Realized option loss -1520.4379132 raises strategy effective cost to 136.42/share.",
         "realized_stock_net_in_covered_period": "0",
         "realized_option_net_excluding_embedded_puts_in_covered_period": "-1520.4379132",
         "assigned_call_credit_included_once_in_option_pnl": "0",
@@ -358,10 +358,13 @@
       "display": {
         "book_cost_label": "当前成本（账面/股）",
         "strategy_cost_label": "历史成本（策略有效/股）",
-        "strategy_display_mode": "pending",
+        "strategy_display_mode": "approximate_audited_history",
         "strategy_fallback_text": "全历史待核实",
         "do_not_coerce_null_to_zero": true,
-        "validate_shares_before_join": true
+        "validate_shares_before_join": true,
+        "strategy_approximate_per_share": "136.42",
+        "strategy_prefix": null,
+        "strategy_suffix": null
       },
       "book_cost_verification": {
         "status": "verified",
@@ -382,12 +385,12 @@
       "assignment_adjustment_excluded": "687.111166",
       "strategy_cost_total": null,
       "strategy_cost_per_share": null,
-      "status": "partial",
-      "asof": "2026-11-19T05:42:20+08:00",
+      "status": "approximate",
+      "asof": "2026-12-19T05:52:00+08:00",
       "currency": "USD",
       "coverage": {
         "queried_history_from": "2025-01-01",
-        "queried_history_to": "2026-11-09",
+        "queried_history_to": "2026-12-18",
         "first_returned_account_trade": "2025-02-24",
         "ticker_first_observed_trade": "20260427",
         "ticker_last_observed_trade": "20261007",
@@ -408,12 +411,12 @@
         "Read-only month-sheet and archived-workbook cross-check"
       ],
       "known_components": {
-        "scope": "Returned executions 2025-01-01 through 2026-11-09 only; not asserted since inception",
+        "scope": "Audited 2025-01-01 through 2026-12-18 (Flex + official YTD statement + Plaid); zero fills after 2026-10-07. Put assignment credit 687.111166 already in remaining book stays excluded from a second subtraction.",
         "realized_stock_net_in_covered_period": "0",
         "realized_option_net_excluding_embedded_puts_in_covered_period": "3318.372476",
         "assigned_call_credit_included_once_in_option_pnl": "0",
-        "strategy_cost_total_if_no_earlier_unembedded_pnl": "7094.5163240",
-        "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "23.648387746666666666666666666666666667",
+        "strategy_cost_total_if_no_earlier_unembedded_pnl": "7094.516324",
+        "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "23.64838774666667",
         "reconstructed_current_quantity": "300",
         "reconstructed_broker_basis": "10412.888834",
         "broker_basis_minus_reconstruction": "-0.000034"
@@ -425,10 +428,13 @@
       "display": {
         "book_cost_label": "当前成本（账面/股）",
         "strategy_cost_label": "历史成本（策略有效/股）",
-        "strategy_display_mode": "pending",
+        "strategy_display_mode": "approximate_audited_history",
         "strategy_fallback_text": "全历史待核实",
         "do_not_coerce_null_to_zero": true,
-        "validate_shares_before_join": true
+        "validate_shares_before_join": true,
+        "strategy_approximate_per_share": "23.65",
+        "strategy_prefix": null,
+        "strategy_suffix": null
       },
       "book_cost_verification": {
         "status": "verified",
@@ -449,15 +455,15 @@
       "assignment_adjustment_excluded": "194.8986624",
       "strategy_cost_total": null,
       "strategy_cost_per_share": null,
-      "status": "partial",
-      "asof": "2026-11-19T05:42:20+08:00",
+      "status": "approximate",
+      "asof": "2026-12-19T05:52:00+08:00",
       "currency": "USD",
       "coverage": {
         "queried_history_from": "2025-01-01",
-        "queried_history_to": "2026-11-09",
+        "queried_history_to": "2026-12-18",
         "first_returned_account_trade": "2025-02-24",
         "ticker_first_observed_trade": "20261013",
-        "ticker_last_observed_trade": "20261109",
+        "ticker_last_observed_trade": "20261113",
         "all_returned_trade_records_processed": true,
         "all_requested_period_stock_and_option_closes_matched": true,
         "source_reports_have_transfers_and_corporate_actions": false,
@@ -475,12 +481,12 @@
         "Read-only month-sheet and archived-workbook cross-check"
       ],
       "known_components": {
-        "scope": "Returned executions 2025-01-01 through 2026-11-09 only; not asserted since inception",
+        "scope": "Audited 2025-01-01 through 2026-12-18 (Flex + official YTD statement + Plaid). Includes 2026-11-09 SOLD 1 Nov13'26 44C @0.51 (commission -1.5063506, expired worthless 2026-11-13) net +49.4936494. Put assignment credit 194.8986624 already in remaining book stays excluded.",
         "realized_stock_net_in_covered_period": "0",
-        "realized_option_net_excluding_embedded_puts_in_covered_period": "0",
+        "realized_option_net_excluding_embedded_puts_in_covered_period": "49.4936494",
         "assigned_call_credit_included_once_in_option_pnl": "0",
-        "strategy_cost_total_if_no_earlier_unembedded_pnl": "4305.1013",
-        "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "43.051013",
+        "strategy_cost_total_if_no_earlier_unembedded_pnl": "4255.6076506",
+        "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "42.556076506",
         "reconstructed_current_quantity": "100",
         "reconstructed_broker_basis": "4305.1013376",
         "broker_basis_minus_reconstruction": "-0.0000376"
@@ -492,10 +498,13 @@
       "display": {
         "book_cost_label": "当前成本（账面/股）",
         "strategy_cost_label": "历史成本（策略有效/股）",
-        "strategy_display_mode": "pending",
+        "strategy_display_mode": "approximate_audited_history",
         "strategy_fallback_text": "全历史待核实",
         "do_not_coerce_null_to_zero": true,
-        "validate_shares_before_join": true
+        "validate_shares_before_join": true,
+        "strategy_approximate_per_share": "42.56",
+        "strategy_prefix": null,
+        "strategy_suffix": null
       },
       "book_cost_verification": {
         "status": "verified",
@@ -516,12 +525,12 @@
       "assignment_adjustment_excluded": "0",
       "strategy_cost_total": null,
       "strategy_cost_per_share": null,
-      "status": "partial",
-      "asof": "2026-11-19T05:42:20+08:00",
+      "status": "approximate",
+      "asof": "2026-12-19T05:52:00+08:00",
       "currency": "USD",
       "coverage": {
         "queried_history_from": "2025-01-01",
-        "queried_history_to": "2026-11-09",
+        "queried_history_to": "2026-12-18",
         "first_returned_account_trade": "2025-02-24",
         "ticker_first_observed_trade": "20250623",
         "ticker_last_observed_trade": "20261109",
@@ -543,7 +552,7 @@
         "Fresh institutional holdings now independently confirms 100-share quantity and basis; previous bridge no longer needed"
       ],
       "known_components": {
-        "scope": "Returned executions 2025-01-01 through 2026-11-09 only; not asserted since inception",
+        "scope": "Audited 2025-01-01 through 2026-12-18 (Flex + official YTD statement + Plaid); zero fills after 2026-11-09. Remaining equity book 3672.4018 excludes open long 5x Jan15'27 13P ($1,828.4938). Realized option loss -6879.67275 raises strategy effective cost to 105.52/share.",
         "realized_stock_net_in_covered_period": "0",
         "realized_option_net_excluding_embedded_puts_in_covered_period": "-6879.67275",
         "assigned_call_credit_included_once_in_option_pnl": "0",
@@ -560,10 +569,13 @@
       "display": {
         "book_cost_label": "当前成本（账面/股）",
         "strategy_cost_label": "历史成本（策略有效/股）",
-        "strategy_display_mode": "pending",
+        "strategy_display_mode": "approximate_audited_history",
         "strategy_fallback_text": "全历史待核实",
         "do_not_coerce_null_to_zero": true,
-        "validate_shares_before_join": true
+        "validate_shares_before_join": true,
+        "strategy_approximate_per_share": "105.52",
+        "strategy_prefix": null,
+        "strategy_suffix": null
       },
       "book_cost_verification": {
         "status": "verified",
@@ -584,12 +596,12 @@
       "assignment_adjustment_excluded": "0",
       "strategy_cost_total": null,
       "strategy_cost_per_share": null,
-      "status": "partial",
-      "asof": "2026-11-19T05:42:20+08:00",
+      "status": "approximate",
+      "asof": "2026-12-19T05:52:00+08:00",
       "currency": "USD",
       "coverage": {
         "queried_history_from": "2025-01-01",
-        "queried_history_to": "2026-11-09",
+        "queried_history_to": "2026-12-18",
         "first_returned_account_trade": "2025-02-24",
         "ticker_first_observed_trade": "20261030",
         "ticker_last_observed_trade": "20261030",
@@ -610,7 +622,7 @@
         "Read-only month-sheet and archived-workbook cross-check"
       ],
       "known_components": {
-        "scope": "Returned executions 2025-01-01 through 2026-11-09 only; not asserted since inception",
+        "scope": "Audited 2025-01-01 through 2026-12-18 (Flex + official YTD statement + Plaid); single buy of 10 shares on 2026-10-30, zero realized stock or option P&L.",
         "realized_stock_net_in_covered_period": "0",
         "realized_option_net_excluding_embedded_puts_in_covered_period": "0",
         "assigned_call_credit_included_once_in_option_pnl": "0",
@@ -627,10 +639,13 @@
       "display": {
         "book_cost_label": "当前成本（账面/股）",
         "strategy_cost_label": "历史成本（策略有效/股）",
-        "strategy_display_mode": "pending",
+        "strategy_display_mode": "approximate_audited_history",
         "strategy_fallback_text": "全历史待核实",
         "do_not_coerce_null_to_zero": true,
-        "validate_shares_before_join": true
+        "validate_shares_before_join": true,
+        "strategy_approximate_per_share": "80.10",
+        "strategy_prefix": null,
+        "strategy_suffix": null
       },
       "book_cost_verification": {
         "status": "verified",
@@ -648,17 +663,17 @@
       "book_cost_per_share": "147.97286",
       "unembedded_realized_stock_pnl": null,
       "unembedded_realized_option_pnl": null,
-      "assignment_adjustment_excluded": null,
+      "assignment_adjustment_excluded": "0",
       "strategy_cost_total": null,
       "strategy_cost_per_share": null,
-      "status": "partial",
+      "status": "approximate",
       "asof": "2026-12-19T05:52:00+08:00",
       "currency": "USD",
       "coverage": {
-        "queried_history_from": "2026-11-19",
+        "queried_history_from": "2025-01-01",
         "queried_history_to": "2026-12-18",
         "first_returned_account_trade": null,
-        "ticker_first_observed_trade": "20261119",
+        "ticker_first_observed_trade": "20250404",
         "ticker_last_observed_trade": "20261217",
         "all_returned_trade_records_processed": true,
         "all_requested_period_stock_and_option_closes_matched": false,
@@ -692,12 +707,12 @@
         "2026-12-19: Official Plaid (updated_at 2026-12-18T10:59:16.745224+00:00) absorbed 2026-12-17 BOUGHT 1 NVDA Jan15'27 120 PUT @3.28 (Plaid txn 7bc6db7d-30af-466c-947a-47adb436562b, official close fee 1.0153). Official net realized option P&L = 699.2453 - 328.00 - 1.0153 = 370.23 (remains unallocated to current 70-share lot; lifetime strategy cost stays partial/null)."
       ],
       "known_components": {
-        "scope": "Lot established 2026-11-19 from IB confirms and increased 2026-11-20 by BOUGHT 10 @142; official Plaid remaining book after Friday absorption was 7394.0002/50 as of 2026-11-21T09:35:42Z. Monday SOLD 10 @165 was absorbed as official remaining 40 / 5893.5001 as of 2026-11-24T06:50:49Z. Tuesday BOUGHT 10 @158 is now absorbed: official remaining 50 / 7474.5002 as of 2026-11-25T10:02:32Z (prior pending estimate 7473.5001 restated; difference is commissions/fees in official Plaid, not invented). Wednesday BOUGHT 20 @144.13 added as pending: display 70 / 10357.1002, commissions unknown, not invented. No audited Flex/statement reconstruction has been joined to this lot. Prior account NVDA option closes, including Friday P=-340 and Monday P=$160 and P=$400, remain unallocated to these shares so they are not subtracted here. The 2026-12-01 close BOUGHT 2 NVDA Jan15'27 120P @1.62 (11月 R19, open H=4, sheet/rank P=$476, commission unknown) remains unallocated to these shares so it is not subtracted here, same as earlier unallocated option closes. The remaining NVDA Jan15 130P and other still-open shorts are not treated as realized.",
-        "realized_stock_net_in_covered_period": null,
-        "realized_option_net_excluding_embedded_puts_in_covered_period": null,
+        "scope": "Audited 2025-01-01 through 2026-12-18 (Flex + official YTD statement + Plaid). Realized stock net 388.31737 = 239.85143 (2025-01-01..2026-11-16) + 148.46594 (2026-11-23 SOLD 10 @165 net 1648.96598 minus official Plaid removed basis 1500.50004). Realized option net 7890.15293 = 6830.991422 (through 2026-11-16) + 688.931508 (Nov19..Dec04 Flex closes: Nov20 145P -341.534866, Dec04 125P +158.181074, Feb19 125P +398.45498, Jan15 120P x2 +473.83032) + 370.23 (Dec10..Dec17 Jan15 120P Plaid net). Open Jan15'27 130P excluded. $0.02 2025 dividend does not change rounded $29.71.",
+        "realized_stock_net_in_covered_period": "388.31737",
+        "realized_option_net_excluding_embedded_puts_in_covered_period": "7890.15293",
         "assigned_call_credit_included_once_in_option_pnl": null,
-        "strategy_cost_total_if_no_earlier_unembedded_pnl": null,
-        "strategy_cost_per_share_if_no_earlier_unembedded_pnl": null,
+        "strategy_cost_total_if_no_earlier_unembedded_pnl": "2079.6299",
+        "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "29.70899857142857",
         "reconstructed_current_quantity": 70,
         "reconstructed_broker_basis": "10358.1002",
         "broker_basis_minus_reconstruction": "0",
@@ -734,10 +749,13 @@
       "display": {
         "book_cost_label": "当前成本（账面/股）",
         "strategy_cost_label": "历史成本（策略有效/股）",
-        "strategy_display_mode": "pending",
+        "strategy_display_mode": "approximate_audited_history",
         "strategy_fallback_text": "全历史待核实",
         "do_not_coerce_null_to_zero": true,
-        "validate_shares_before_join": true
+        "validate_shares_before_join": true,
+        "strategy_approximate_per_share": "29.71",
+        "strategy_prefix": null,
+        "strategy_suffix": null
       },
       "book_cost_verification": {
         "status": "matches_institution_snapshot",

@@ -318,7 +318,31 @@
       </div>`;
     }).join('');
     const legend = document.getElementById('cost-legend');
-    if (legend) legend.textContent = t('costPairLegend');
+    if (legend) {
+      legend.innerHTML = `
+        <div class="cf-head">
+          <div class="cf-title">${esc(t('cfTitle'))}</div>
+          <span class="cf-badge">${esc(t('cfBadge'))}</span>
+        </div>
+        <div class="cf-grid">
+          <div class="cf-item">
+            <div class="cf-label">${esc(t('cfCurrentLabel'))}</div>
+            <div class="cf-eq">${esc(t('cfCurrentEq'))}</div>
+            <div class="cf-sub">${esc(t('cfCurrentSub'))}</div>
+          </div>
+          <div class="cf-item">
+            <div class="cf-label">${esc(t('cfHistLabel'))}</div>
+            <div class="cf-eq">${esc(t('cfHistEq'))}</div>
+            <div class="cf-sub">${esc(t('cfHistSub'))}</div>
+          </div>
+        </div>
+        <ul class="cf-rules">
+          <li>${esc(t('cfRule1'))}</li>
+          <li>${esc(t('cfRule2'))}</li>
+          <li>${esc(t('cfRule3'))}</li>
+        </ul>
+      `;
+    }
     const diag = document.getElementById('cost-diag');
     if (diag) {
       const rklb = (d.equities || []).find((e) => e.ticker === 'RKLB');

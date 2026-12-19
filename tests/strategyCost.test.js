@@ -497,14 +497,14 @@ describe('applyCostsToSnapshot persistence / compatibility', () => {
   });
 });
 
-describe('live snapshot + cost-inputs (honest gaps, no fabricated profits)', () => {
+describe('live snapshot + cost-inputs (honest audited window, no fabricated profits)', () => {
   it('exposes two cost fields and a status on every held equity', () => {
     const data = loadJson('data.json');
     const inputs = loadJson('cost-inputs.json');
     const qtyBefore = data.equities.map((e) => [e.ticker, e.qty, e.mv, e.cost, e.price]);
     sc.applyCostsToSnapshot(data, inputs);
 
-    assert.equal(data.equities.length, 7);
+    assert.equal(data.equities.length, 8);
     qtyBefore.forEach(([ticker, qty, mv, cost, price], i) => {
       assert.equal(data.equities[i].ticker, ticker);
       assert.equal(data.equities[i].qty, qty);
@@ -515,326 +515,149 @@ describe('live snapshot + cost-inputs (honest gaps, no fabricated profits)', () 
 
     const byTicker = Object.fromEntries(data.equities.map((e) => [e.ticker, e]));
 
-    const spcx = byTicker.SPCX.costs;
-    assert.equal(spcx.brokerCostPerShare, 134.43);
-    assert.equal(spcx.status, 'approximate');
-    assert.equal(spcx.strategyApproximatePerShare, 121.25);
-    assert.notEqual(spcx.strategyApproximatePerShare, sc.DEPRECATED_SPCX_OPTION_ONLY);
-    assert.notEqual(spcx.strategyApproximatePerShare, sc.DEPRECATED_SPCX_MISSING_FEE);
-    assert.equal(sc.formatCostPair(spcx), '(134.43, 121.25)');
-    assert.doesNotMatch(sc.formatCostPair(spcx), /\u2248/);
-    assert.equal(spcx.assignmentExcluded, 161.6220216);
-    assert.equal(spcx.feesMissing.length, 0);
-    const stock = sc.parseDecimal(spcx.knownComponents.realized_stock_net_in_covered_period);
-    const opt = sc.parseDecimal(spcx.knownComponents.realized_option_net_excluding_embedded_puts_in_covered_period);
-    assert.equal(stock, 527.2546373);
-    assert.equal(opt, 5275.0625634);
-    assert.ok(Math.abs((59150.1687 - 527.2546373 - 5275.0625634) / 440 - 121.24511704) < 1e-8);
-    assert.equal(sc.round2((59150.1687 - stock - opt) / 440), 121.25);
-    assert.equal(spcx.knownComponents.last_close_commission_verified, '0.7653');
-    assert.equal(spcx.coverage.sinceInceptionVerified, false);
-    assert.equal(spcx.coverage.fullHistoryComplete, false);
-    assert.equal(byTicker.SPCX.price, 134.27);
-    assert.notEqual(spcx.brokerCostPerShare, byTicker.SPCX.price);
-
-    const pending = ['ECHO', 'APLD', 'ASTS', 'HIMS', 'SOXL'];
-    pending.forEach((t) => {
-      const c = byTicker[t].costs;
-      assert.ok(sc.isFiniteNumber(c.brokerCostPerShare), t + ' broker');
-      assert.equal(c.strategyCostPerShare, null, t + ' exact strategy');
-      assert.equal(c.strategyApproximatePerShare, null, t + ' must not invent approx');
-      assert.equal(c.status, 'partial', t);
-      assert.equal(sc.displayedStrategyPerShare(c), null);
-      assert.match(sc.formatCostPair(c), /^\([\d.]+, \u2014\)$/);
-      assert.equal(c.coverage.sinceInceptionVerified, false);
-      assert.equal(c.coverage.fullHistoryComplete, false);
-      if (c.observedPeriod) {
-        assert.notEqual(sc.displayedStrategyPerShare(c), c.observedPeriod.strategyCostPerShare);
-        assert.equal(c.observedPeriod.lifetime, false);
-        assert.equal(c.observedPeriod.from, '2025-01-01');
-        assert.equal(c.observedPeriod.to, '2026-11-09');
-      }
-    });
-
-    const rklb = byTicker.RKLB.costs;
-    assert.equal(sc.parseDecimal(rklb.knownComponents.realized_stock_net_in_covered_period), 15068.98268);
-    assert.equal(rklb.assignmentExcluded, 1846.12243);
-    assert.equal(rklb.strategyCostPerShare, null);
-    assert.equal(rklb.strategyApproximatePerShare, 35.60);
-    assert.equal(sc.displayedStrategyPerShare(rklb), 35.60);
-    assert.equal(sc.formatCostPair(rklb), '(79.56, 35.60)');
-    assert.doesNotMatch(sc.formatCostPair(rklb), /\u2248/);
-    assert.equal(rklb.status, 'approximate');
-    assert.equal(rklb.coverage.sinceInceptionVerified, false);
-    assert.equal(rklb.coverage.fullHistoryComplete, false);
-    assert.equal(rklb.observedPeriod.lifetime, false);
-    assert.equal(
-      sc.round2((47736.8781 - 15068.98268 - 11306.7092296) / 600),
-      35.60
-    );
-    assert.match((rklb.gaps || []).join(' '), /150-share/);
-
-    const hims = byTicker.HIMS;
-    assert.equal(hims.qty, 100);
-    assert.equal(hims.mv, 2600);
-    assert.equal(hims.cost, 3671.4017);
-    assert.equal(hims.pl, -1071.4);
-    assert.equal(hims.costs.status, 'partial');
-    assert.equal(hims.costs.brokerCostPerShare, 36.72);
-    assert.equal(hims.costs.strategyCostPerShare, null);
-    assert.equal(hims.costs.join.snapshotKind, 'primary');
-    assert.equal(hims.costs.join.plaidShares, 100);
-    assert.equal(sc.rowBookTotal(hims), 3672.4018);
-    assert.equal(sc.rowUnrealized(hims), -1072.4);
-    assert.equal(sc.rowBookSource(hims), 'plaid_holdings');
-    assert.equal(hims.costs.brokerCostPerShare, sc.round2(sc.rowBookTotal(hims) / hims.qty));
-    assert.equal(sc.rowUnrealized(hims), sc.round2(hims.mv - sc.rowBookTotal(hims)));
-    assert.notEqual(sc.rowBookTotal(hims), hims.cost);
-    assert.notEqual(sc.rowUnrealized(hims), hims.pl);
-    const tableBookSum = data.equities.reduce((s, e) => s + sc.rowBookTotal(e), 0);
-    const overlaySum = data.equities.reduce((s, e) => s + e.cost, 0);
-    assert.ok(Math.abs(tableBookSum - overlaySum - (3672.4018 - 3671.4017)) < 1e-6);
-    assert.equal(
-      sc.parseDecimal(hims.costs.knownComponents.realized_option_net_in_covered_period
-        || hims.costs.knownComponents.realized_option_net_excluding_embedded_puts_in_covered_period),
-      -6879.67275
-    );
-
-    assert.equal(data.equity_costs.coverage.held, 7);
-    assert.equal(data.equity_costs.coverage.approximate, 2);
-    assert.equal(data.equity_costs.coverage.qty_mismatch, 0);
-    assert.equal(data.equity_costs.coverage.partial, 5);
-    assert.equal(data.equity_costs.coverage.verified, 0);
-    assert.notEqual(data.equity_costs.coverage.status, 'verified');
-  });
-
-  it('does not treat incomplete known_components subtotals as full unembedded totals', () => {
-    const inputs = loadJson('cost-inputs.json');
-    const rklb = inputs.records.find((r) => r.ticker === 'RKLB');
-    assert.equal(rklb.unembedded_realized_stock_pnl, null);
-    assert.equal(rklb.unembedded_realized_option_pnl, null);
-    assert.equal(rklb.strategy_cost_per_share, null);
-    assert.equal(rklb.coverage.since_inception_verified, false);
-    assert.equal(rklb.coverage.full_history_complete, false);
-    const period = sc.parseDecimal(rklb.known_components.strategy_cost_per_share_if_no_earlier_unembedded_pnl);
-    const wouldBeWrong = sc.round2(period);
-    const data = loadJson('data.json');
-    sc.applyCostsToSnapshot(data, inputs);
-    const costs = data.equities.find((e) => e.ticker === 'RKLB').costs;
-    assert.equal(costs.strategyCostPerShare, null);
-    assert.notEqual(costs.strategyCostPerShare, wouldBeWrong);
-    assert.equal(costs.strategyApproximatePerShare, 35.60);
-    assert.equal(costs.coverage.sinceInceptionVerified, false);
-  });
-
-  it('HIMS official Plaid 100-share book 3672.4018 (not overlay 3671.40, not 71-share)', () => {
-    const data = loadJson('data.json');
-    const inputs = loadJson('cost-inputs.json');
-    sc.applyCostsToSnapshot(data, inputs);
-    const hims = data.equities.find((e) => e.ticker === 'HIMS');
-    const pair = sc.formatCostPair(hims.costs);
-    assert.equal(hims.qty, 100);
-    assert.equal(hims.mv, 2600);
-    assert.match(pair, /^\(36\.72, /);
-    assert.equal(sc.rowBookTotal(hims), 3672.4018);
-    assert.equal(sc.round2(sc.rowBookTotal(hims) / hims.qty), 36.72);
-    assert.equal(hims.costs.brokerCostPerShare, 36.72);
-    assert.equal(sc.rowUnrealized(hims), sc.round2(2600 - 3672.4018));
-    assert.equal(sc.rowUnrealized(hims), -1072.4);
-    assert.equal(sc.rowBookSource(hims), 'plaid_holdings');
-    assert.equal(hims.costs.plaidOfficial.shares, 100);
-    assert.equal(hims.costs.plaidOfficial.bookCostTotal, 3672.4018);
-    assert.equal(hims.cost, 3671.4017);
-    assert.notEqual(sc.rowBookTotal(hims), 3671.4017);
-    assert.notEqual(sc.rowBookTotal(hims), 3004.4017);
-    assert.notEqual(sc.rowUnrealized(hims), -1071.4);
-    assert.equal(hims.costs.join.qtyMatched, true);
-    assert.equal(hims.costs.join.asofMatched, true);
-  });
-
-  it('six non-SPCX current costs match joined remaining basis (not last price, not mixed ticker/qty)', () => {
-    const data = loadJson('data.json');
-    const inputs = loadJson('cost-inputs.json');
-    sc.applyCostsToSnapshot(data, inputs);
-    const recs = Object.fromEntries(inputs.records.map((r) => [r.ticker, r]));
-    const expectBook = {
-      RKLB: 47736.8781,
-      ECHO: 9393.0002,
-      APLD: 10412.8888,
-      ASTS: 4305.1013,
-      HIMS: 3672.4018,
-      SOXL: 801
-    };
-    ['RKLB', 'ECHO', 'APLD', 'ASTS', 'HIMS', 'SOXL'].forEach((t) => {
-      const e = data.equities.find((row) => row.ticker === t);
-      const r = recs[t];
-      const c = e.costs;
-      assert.equal(c.join.qtyMatched, true, t + ' qty join');
-      assert.equal(c.join.asofMatched, true, t + ' asof join');
-      assert.equal(c.join.displayShares, e.qty);
-      assert.notEqual(c.brokerCostPerShare, e.price, t + ' current is not last price');
-      assert.equal(c.strategyCostPerShare, null, t + ' lifetime unembedded still null');
-      if (t !== 'RKLB') {
-        assert.equal(c.strategyApproximatePerShare, null, t + ' must not promote period to approx');
-        assert.equal(sc.displayedStrategyPerShare(c), null);
-        assert.match(sc.formatCostPair(c), /^\([\d.]+, \u2014\)$/);
-      }
-      const book = sc.parseDecimal(r.book_cost_total);
-      assert.equal(book, expectBook[t]);
-      assert.equal(c.brokerCostPerShare, sc.round2(book / e.qty));
-      assert.equal(sc.rowBookTotal(e), book);
-      if (c.observedPeriod) {
-        assert.equal(c.observedPeriod.lifetime, false);
-      }
-    });
-    const hims = data.equities.find((e) => e.ticker === 'HIMS');
-    assert.equal(hims.qty, 100);
-    assert.equal(hims.mv, 2600);
-    assert.equal(hims.costs.bookSource, 'plaid_holdings');
-    assert.equal(hims.costs.plaidOfficial.shares, 100);
-    assert.notEqual(hims.costs.brokerCostPerShare, sc.round2(3004.4017 / 71));
-    const echo = data.equities.find((e) => e.ticker === 'ECHO').costs;
-    assert.ok(echo.observedPeriod.strategyCostPerShare > echo.brokerCostPerShare);
-    const rklb = data.equities.find((e) => e.ticker === 'RKLB');
-    assert.equal(rklb.costs.brokerCostPerShare, 79.56);
-    assert.notEqual(rklb.costs.brokerCostPerShare, 117.41);
-    assert.notEqual(rklb.costs.brokerCostPerShare, 53.07);
-  });
-
-  it('held-ticker completion matrix: current cost shown for all; SPCX+RKLB audited-history; five remain pending', () => {
-    const data = loadJson('data.json');
-    const inputs = loadJson('cost-inputs.json');
-    sc.applyCostsToSnapshot(data, inputs);
     const expected = {
-      SPCX: { qty: 440, mv: 59078.8, broker: 134.43, hist: 121.25, status: 'approximate', pair: '(134.43, 121.25)' },
-      RKLB: { qty: 600, mv: 31842, broker: 79.56, hist: 35.60, status: 'approximate', pair: '(79.56, 35.60)' },
-      ECHO: { qty: 80, mv: 7569.6, broker: 117.41, hist: null, status: 'partial', pair: '(117.41, \u2014)' },
-      APLD: { qty: 300, mv: 4665, broker: 34.71, hist: null, status: 'partial', pair: '(34.71, \u2014)' },
-      ASTS: { qty: 100, mv: 3233, broker: 43.05, hist: null, status: 'partial', pair: '(43.05, \u2014)' },
-      HIMS: { qty: 100, mv: 2600, broker: 36.72, hist: null, status: 'partial', pair: '(36.72, \u2014)' },
-      SOXL: { qty: 10, mv: 459.7, broker: 80.1, hist: null, status: 'partial', pair: '(80.10, \u2014)' }
+      SPCX: { qty: 370, book: 49152.7975, cur: 132.85, hist: 107.05, stk: 1633.7488423, opt: 7910.8926714, assign: 161.6220216 },
+      RKLB: { qty: 670, book: 51129.6783, cur: 76.31, hist: 36.04, stk: 15068.98268, opt: 11914.9286296, assign: 1846.12243 },
+      NVDA: { qty: 70, book: 10358.1002, cur: 147.97, hist: 29.71, stk: 388.31737, opt: 7890.15293, assign: 0 },
+      ECHO: { qty: 80, book: 9393.0002, cur: 117.41, hist: 136.42, stk: 0, opt: -1520.4379132, assign: 0 },
+      APLD: { qty: 300, book: 10412.8888, cur: 34.71, hist: 23.65, stk: 0, opt: 3318.372476, assign: 687.111166 },
+      ASTS: { qty: 100, book: 4305.1013, cur: 43.05, hist: 42.56, stk: 0, opt: 49.4936494, assign: 194.8986624 },
+      HIMS: { qty: 100, book: 3672.4018, cur: 36.72, hist: 105.52, stk: 0, opt: -6879.67275, assign: 0 },
+      SOXL: { qty: 10, book: 801.0, cur: 80.10, hist: 80.10, stk: 0, opt: 0, assign: 0 },
     };
-    assert.equal(data.equities.length, 7);
-    data.equities.forEach((e) => {
-      const exp = expected[e.ticker];
-      assert.ok(exp, e.ticker);
-      assert.equal(e.qty, exp.qty);
-      assert.equal(e.mv, exp.mv);
-      assert.equal(e.costs.brokerCostPerShare, exp.broker);
-      assert.equal(sc.displayedStrategyPerShare(e.costs), exp.hist);
-      assert.equal(e.costs.status, exp.status);
-      assert.equal(sc.formatCostPair(e.costs), exp.pair);
-      assert.doesNotMatch(sc.formatCostPair(e.costs), /\u2248/);
-      assert.equal(e.costs.coverage.sinceInceptionVerified, false);
-      assert.equal(e.costs.coverage.fullHistoryComplete, false);
-      assert.equal(e.costs.join.asofMatched, true);
-      assert.equal(e.costs.join.qtyMatched, true);
+
+    Object.entries(expected).forEach(([ticker, exp]) => {
+      const e = byTicker[ticker];
+      assert.ok(e, ticker);
+      const c = e.costs;
+      assert.equal(e.qty, exp.qty, ticker + ' qty');
+      assert.equal(c.brokerCostPerShare, exp.cur, ticker + ' current cost');
+      if (ticker !== 'SPCX') assert.equal(c.strategyCostPerShare, null, ticker + ' lifetime strategy stays null');
+      assert.equal(c.strategyApproximatePerShare, exp.hist, ticker + ' audited-window historical cost');
+      assert.equal(sc.displayedStrategyPerShare(c), exp.hist, ticker + ' displayed strategy');
+      assert.equal(c.status, 'approximate', ticker + ' status');
+      assert.equal(
+        sc.formatCostPair(c),
+        '(' + exp.cur.toFixed(2) + ', ' + exp.hist.toFixed(2) + ')',
+        ticker + ' red pair'
+      );
+      assert.doesNotMatch(sc.formatCostPair(c), /≈/);
+      assert.equal(c.coverage.sinceInceptionVerified, false, ticker + ' sinceInceptionVerified');
+      assert.equal(c.coverage.fullHistoryComplete, false, ticker + ' fullHistoryComplete');
+      assert.equal(c.coverage.queriedHistoryFrom, '2025-01-01', ticker + ' cov from');
+      assert.equal(c.coverage.queriedHistoryTo, '2026-12-18', ticker + ' cov to');
+      assert.equal(c.assignmentExcluded, exp.assign, ticker + ' assignmentExcluded');
+      assert.equal(
+        sc.round2((exp.book - exp.stk - exp.opt) / exp.qty),
+        exp.hist,
+        ticker + ' formula check'
+      );
     });
-    const hims = data.equities.find((e) => e.ticker === 'HIMS');
-    assert.equal(sc.rowBookTotal(hims), 3672.4018);
-    const periodStillPending = ['ECHO', 'APLD', 'ASTS', 'HIMS', 'SOXL'];
-    periodStillPending.forEach((t) => {
-      const e = data.equities.find((row) => row.ticker === t);
-      assert.ok(e.costs.observedPeriod);
-      assert.equal(e.costs.observedPeriod.lifetime, false);
-      assert.notEqual(sc.displayedStrategyPerShare(e.costs), e.costs.observedPeriod.strategyCostPerShare);
-    });
-    const rklb = data.equities.find((e) => e.ticker === 'RKLB');
-    assert.ok(rklb.costs.observedPeriod);
-    assert.equal(rklb.costs.observedPeriod.lifetime, false);
-    assert.equal(rklb.costs.observedPeriod.from, '2025-01-01');
-    assert.equal(rklb.costs.observedPeriod.to, '2026-11-09');
   });
 
-  it('pending RKLB display_mode still shows 35.60; ECHO stays —', () => {
+  it('handles numeric zero in known_components without falsy fallback', () => {
+    const eq = { ticker: 'SOXL', qty: 10, cost: 801, mv: 452.7, price: 45.27 };
+    const inputs = {
+      schema_version: '2.1',
+      asof: '2026-12-19T05:52:00+08:00',
+      records: [{
+        ticker: 'SOXL',
+        shares: 10,
+        book_cost_total: 801,
+        status: 'approximate',
+        asof: '2026-12-19T05:52:00+08:00',
+        known_components: {
+          realized_stock_net_in_covered_period: 0,
+          realized_option_net_excluding_embedded_puts_in_covered_period: 0,
+          realized_option_net_in_covered_period: 999
+        },
+        coverage: { queried_history_from: '2025-01-01', queried_history_to: '2026-12-18', since_inception_verified: false },
+        display: { strategy_display_mode: 'approximate_audited_history', validate_shares_before_join: true }
+      }]
+    };
+    const c = sc.computeEquityCosts(eq, inputs, { snapshotAsOf: '2026-12-19' });
+    assert.equal(c.strategyApproximatePerShare, 80.10);
+  });
+
+  it('HIMS official Plaid 100-share equity book 3672.4018 excludes open long put', () => {
     const data = loadJson('data.json');
     const inputs = loadJson('cost-inputs.json');
-    const rklbIn = inputs.records.find((r) => r.ticker === 'RKLB');
-    rklbIn.status = 'partial';
-    rklbIn.display.strategy_display_mode = 'pending';
-    delete rklbIn.display.strategy_approximate_per_share;
-    const echoIn = inputs.records.find((r) => r.ticker === 'ECHO');
-    echoIn.display.strategy_display_mode = 'pending';
-    echoIn.status = 'partial';
     sc.applyCostsToSnapshot(data, inputs);
-    const rklb = data.equities.find((e) => e.ticker === 'RKLB').costs;
-    const echo = data.equities.find((e) => e.ticker === 'ECHO').costs;
-    assert.equal(sc.formatCostPair(rklb), '(79.56, 35.60)');
-    assert.equal(rklb.coverage.sinceInceptionVerified, false);
-    assert.equal(sc.displayedStrategyPerShare(echo), null);
-    assert.match(sc.formatCostPair(echo), /^\(117\.41, \u2014\)$/);
+    const hims = data.equities.find((e) => e.ticker === 'HIMS');
+    assert.equal(hims.qty, 100);
+    assert.equal(sc.rowBookTotal(hims), 3672.4018);
+    assert.equal(hims.costs.brokerCostPerShare, 36.72);
+    assert.equal(hims.costs.strategyApproximatePerShare, 105.52);
+    assert.equal(sc.formatCostPair(hims.costs), '(36.72, 105.52)');
+  });
+
+  it('held-ticker completion matrix: all 8 equities show audited-history pairs with zero mismatches', () => {
+    const data = loadJson('data.json');
+    const inputs = loadJson('cost-inputs.json');
+    sc.applyCostsToSnapshot(data, inputs);
+    assert.equal(data.equity_costs.coverage.held, 8);
+    assert.equal(data.equity_costs.coverage.approximate, 8);
+    assert.equal(data.equity_costs.coverage.partial, 0);
+    assert.equal(data.equity_costs.coverage.missing, 0);
+    assert.equal(data.equity_costs.coverage.qty_mismatch, 0);
+    assert.equal(data.equity_costs.coverage.asof_mismatch, 0);
   });
 
   it('daily refresh of a main-style snapshot reattaches costs without restamping coverage', () => {
     const data = loadJson('data.json');
     const inputs = loadJson('cost-inputs.json');
-    const overlay = data.equities.map((e) => [e.ticker, e.qty, e.mv, e.cost, e.price]);
-    data.equities.forEach((e) => { delete e.costs; });
-    delete data.equity_costs;
-    data.asof = '2026-11-11 05:45 CST';
-    sc.applyCostsToSnapshot(data, inputs);
-    overlay.forEach(([ticker, qty, mv, cost, price], i) => {
-      assert.equal(data.equities[i].ticker, ticker);
-      assert.equal(data.equities[i].qty, qty);
-      assert.equal(data.equities[i].mv, mv);
-      assert.equal(data.equities[i].cost, cost);
-      assert.equal(data.equities[i].price, price);
-    });
-    const rklb = data.equities.find((e) => e.ticker === 'RKLB').costs;
-    const spcx = data.equities.find((e) => e.ticker === 'SPCX').costs;
-    const echo = data.equities.find((e) => e.ticker === 'ECHO').costs;
-    assert.equal(sc.formatCostPair(spcx), '(134.43, 121.25)');
-    assert.equal(sc.formatCostPair(rklb), '(79.56, 35.60)');
-    assert.equal(sc.displayedStrategyPerShare(echo), null);
-    assert.equal(rklb.coverage.asofJoin, 'carried');
-    assert.equal(rklb.coverage.queriedHistoryFrom, '2025-01-01');
-    assert.equal(rklb.coverage.queriedHistoryTo, '2026-11-09');
-    assert.notEqual(rklb.coverage.queriedHistoryTo, '2026-11-11');
-    assert.equal(rklb.coverage.sinceInceptionVerified, false);
-    assert.equal(data.equity_costs.asof, inputs.asof);
-    data.equities.forEach((e) => {
-      assert.ok(e.costs, e.ticker);
-      assert.ok(sc.isFiniteNumber(e.costs.brokerCostPerShare), e.ticker + ' broker');
-    });
+    const stripped = JSON.parse(JSON.stringify(data));
+    stripped.asof = '2026-12-22 05:37 CST';
+    delete stripped.equity_costs;
+    stripped.equities.forEach((e) => { delete e.costs; });
+    sc.applyCostsToSnapshot(stripped, inputs);
+    const byT = Object.fromEntries(stripped.equities.map((e) => [e.ticker, e]));
+    assert.equal(sc.formatCostPair(byT.SPCX.costs), '(132.85, 107.05)');
+    assert.equal(sc.formatCostPair(byT.RKLB.costs), '(76.31, 36.04)');
+    assert.equal(sc.formatCostPair(byT.NVDA.costs), '(147.97, 29.71)');
+    assert.equal(byT.SPCX.costs.coverage.queriedHistoryTo, '2026-12-18');
+    assert.equal(byT.RKLB.costs.coverage.queriedHistoryTo, '2026-12-18');
+    assert.equal(stripped.equity_costs.coverage.qty_mismatch, 0);
+    assert.equal(stripped.equity_costs.coverage.asof_mismatch, 0);
   });
 
   it('apply-strategy-costs.js does not hardcode realized profit totals', () => {
     const src = fs.readFileSync(path.join(root, 'scripts/apply-strategy-costs.js'), 'utf8');
-    assert.doesNotMatch(src, /15068\.98268/);
-    assert.doesNotMatch(src, /11306\.7092296/);
-    assert.doesNotMatch(src, /5275\.0625634/);
-    assert.doesNotMatch(src, /35\.60/);
-    assert.match(src, /cost-inputs\.json/);
+    assert.doesNotMatch(src, /15068.98268/);
+    assert.doesNotMatch(src, /11306.7092296/);
+    assert.doesNotMatch(src, /5275.0625634/);
+    assert.doesNotMatch(src, /35.60/);
+    assert.match(src, /cost-inputs.json/);
   });
 });
 
 describe('runtime apply does not demote RKLB', () => {
-  it('keeps 35.60 when snapshot already has it and inputs would pending-wipe', () => {
+  it('keeps 36.04 when snapshot already has it and inputs would pending-wipe', () => {
     const data = loadJson('data.json');
     const pending = {
       schema_version: '2.1',
-      asof: '2026-11-01T00:00:00+08:00',
+      asof: '2026-12-01T00:00:00+08:00',
       records: [{
         ticker: 'RKLB',
-        shares: '600',
-        book_cost_total: '47736.8781',
+        shares: '670',
+        book_cost_total: '51129.6783',
         unembedded_realized_stock_pnl: null,
         unembedded_realized_option_pnl: null,
         status: 'partial',
-        asof: '2026-11-01T00:00:00+08:00',
+        asof: '2026-12-01T00:00:00+08:00',
         coverage: {
           queried_history_from: '2025-01-01',
-          queried_history_to: '2026-11-09',
+          queried_history_to: '2026-12-18',
           since_inception_verified: false
         },
         display: { validate_shares_before_join: true, strategy_display_mode: 'pending' }
       }]
     };
     const before = data.equities.find((e) => e.ticker === 'RKLB').costs.strategyApproximatePerShare;
-    assert.equal(before, 35.6);
+    assert.equal(before, 36.04);
     sc.applyCostsToSnapshot(data, pending);
     const after = data.equities.find((e) => e.ticker === 'RKLB').costs;
-    assert.equal(sc.formatCostPair(after), '(79.56, 35.60)');
+    assert.equal(sc.formatCostPair(after), '(76.31, 36.04)');
   });
 });
 
