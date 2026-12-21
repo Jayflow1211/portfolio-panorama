@@ -106,7 +106,7 @@
           "historicalRealizedOptionNetProfit": "present",
           "currentShares": "present",
           "quantityJoin": "matched",
-          "asofJoin": "matched",
+          "asofJoin": "carried",
           "fullHistoryComplete": false,
           "sinceInceptionVerified": false,
           "queriedHistoryFrom": "2025-01-01",
@@ -125,9 +125,9 @@
           "snapshotKind": "primary",
           "pendingPlaid": true,
           "inputAsOf": "2026-12-19T05:52:00+08:00",
-          "holdingsAsOf": "2026-12-19 05:37 CST",
-          "asofMatched": true,
-          "carryForward": false,
+          "holdingsAsOf": "2026-12-22 05:37 CST",
+          "asofMatched": false,
+          "carryForward": true,
           "holdingsConnectionUpdated": null
         },
         "observedPeriod": {
@@ -257,7 +257,7 @@
       "costs": {
         "brokerCostPerShare": 76.31,
         "displayBookTotal": 51129.6783,
-        "displayUnrealized": -10976.58,
+        "displayUnrealized": -10179.28,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 51129.6783,
         "plaidOfficial": {
@@ -275,7 +275,7 @@
           "historicalRealizedOptionNetProfit": "missing",
           "currentShares": "present",
           "quantityJoin": "matched",
-          "asofJoin": "matched",
+          "asofJoin": "carried",
           "fullHistoryComplete": false,
           "sinceInceptionVerified": false,
           "queriedHistoryFrom": "2025-01-01",
@@ -294,9 +294,9 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-19T05:52:00+08:00",
-          "holdingsAsOf": "2026-12-19 05:37 CST",
-          "asofMatched": true,
-          "carryForward": false,
+          "holdingsAsOf": "2026-12-22 05:37 CST",
+          "asofMatched": false,
+          "carryForward": true,
           "holdingsConnectionUpdated": null
         },
         "observedPeriod": {
@@ -372,7 +372,7 @@
       "costs": {
         "brokerCostPerShare": 147.97,
         "displayBookTotal": 10358.1002,
-        "displayUnrealized": -472.7,
+        "displayUnrealized": -457.3,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 10358.1002,
         "plaidOfficial": {
@@ -390,7 +390,7 @@
           "historicalRealizedOptionNetProfit": "missing",
           "currentShares": "present",
           "quantityJoin": "matched",
-          "asofJoin": "matched",
+          "asofJoin": "carried",
           "fullHistoryComplete": false,
           "sinceInceptionVerified": false,
           "queriedHistoryFrom": "2025-01-01",
@@ -409,9 +409,9 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-19T05:52:00+08:00",
-          "holdingsAsOf": "2026-12-19 05:37 CST",
-          "asofMatched": true,
-          "carryForward": false,
+          "holdingsAsOf": "2026-12-22 05:37 CST",
+          "asofMatched": false,
+          "carryForward": true,
           "holdingsConnectionUpdated": null
         },
         "observedPeriod": {
@@ -489,7 +489,7 @@
       "costs": {
         "brokerCostPerShare": 117.41,
         "displayBookTotal": 9393.0002,
-        "displayUnrealized": -1229.8,
+        "displayUnrealized": -1223.4,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 9393.0002,
         "plaidOfficial": {
@@ -507,7 +507,7 @@
           "historicalRealizedOptionNetProfit": "missing",
           "currentShares": "present",
           "quantityJoin": "matched",
-          "asofJoin": "matched",
+          "asofJoin": "carried",
           "fullHistoryComplete": false,
           "sinceInceptionVerified": false,
           "queriedHistoryFrom": "2025-01-01",
@@ -526,9 +526,9 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-19T05:52:00+08:00",
-          "holdingsAsOf": "2026-12-19 05:37 CST",
-          "asofMatched": true,
-          "carryForward": false,
+          "holdingsAsOf": "2026-12-22 05:37 CST",
+          "asofMatched": false,
+          "carryForward": true,
           "holdingsConnectionUpdated": null
         },
         "observedPeriod": {
@@ -584,7 +584,7 @@
       "costs": {
         "brokerCostPerShare": 34.71,
         "displayBookTotal": 10412.8888,
-        "displayUnrealized": -6731.89,
+        "displayUnrealized": -6998.89,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 10412.8888,
         "plaidOfficial": {
@@ -602,7 +602,7 @@
           "historicalRealizedOptionNetProfit": "missing",
           "currentShares": "present",
           "quantityJoin": "matched",
-          "asofJoin": "matched",
+          "asofJoin": "carried",
           "fullHistoryComplete": false,
           "sinceInceptionVerified": false,
           "queriedHistoryFrom": "2025-01-01",
@@ -621,9 +621,9 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-19T05:52:00+08:00",
-          "holdingsAsOf": "2026-12-19 05:37 CST",
-          "asofMatched": true,
-          "carryForward": false,
+          "holdingsAsOf": "2026-12-22 05:37 CST",
+          "asofMatched": false,
+          "carryForward": true,
           "holdingsConnectionUpdated": null
         },
         "observedPeriod": {
@@ -679,7 +679,7 @@
       "costs": {
         "brokerCostPerShare": 43.05,
         "displayBookTotal": 4305.1013,
-        "displayUnrealized": -1493.1,
+        "displayUnrealized": -1022.1,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 4305.1013,
         "plaidOfficial": {
@@ -697,7 +697,7 @@
           "historicalRealizedOptionNetProfit": "missing",
           "currentShares": "present",
           "quantityJoin": "matched",
-          "asofJoin": "matched",
+          "asofJoin": "carried",
           "fullHistoryComplete": false,
           "sinceInceptionVerified": false,
           "queriedHistoryFrom": "2025-01-01",
@@ -716,9 +716,9 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-19T05:52:00+08:00",
-          "holdingsAsOf": "2026-12-19 05:37 CST",
-          "asofMatched": true,
-          "carryForward": false,
+          "holdingsAsOf": "2026-12-22 05:37 CST",
+          "asofMatched": false,
+          "carryForward": true,
           "holdingsConnectionUpdated": null
         },
         "observedPeriod": {
@@ -774,7 +774,7 @@
       "costs": {
         "brokerCostPerShare": 36.72,
         "displayBookTotal": 3672.4018,
-        "displayUnrealized": -2341.4,
+        "displayUnrealized": -2322.4,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 3672.4018,
         "plaidOfficial": {
@@ -792,7 +792,7 @@
           "historicalRealizedOptionNetProfit": "missing",
           "currentShares": "present",
           "quantityJoin": "matched",
-          "asofJoin": "matched",
+          "asofJoin": "carried",
           "fullHistoryComplete": false,
           "sinceInceptionVerified": false,
           "queriedHistoryFrom": "2025-01-01",
@@ -811,9 +811,9 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-19T05:52:00+08:00",
-          "holdingsAsOf": "2026-12-19 05:37 CST",
-          "asofMatched": true,
-          "carryForward": false,
+          "holdingsAsOf": "2026-12-22 05:37 CST",
+          "asofMatched": false,
+          "carryForward": true,
           "holdingsConnectionUpdated": null
         },
         "observedPeriod": {
@@ -869,7 +869,7 @@
       "costs": {
         "brokerCostPerShare": 80.1,
         "displayBookTotal": 801,
-        "displayUnrealized": -348.3,
+        "displayUnrealized": -358.6,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 801,
         "plaidOfficial": {
@@ -887,7 +887,7 @@
           "historicalRealizedOptionNetProfit": "missing",
           "currentShares": "present",
           "quantityJoin": "matched",
-          "asofJoin": "matched",
+          "asofJoin": "carried",
           "fullHistoryComplete": false,
           "sinceInceptionVerified": false,
           "queriedHistoryFrom": "2025-01-01",
@@ -906,9 +906,9 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-19T05:52:00+08:00",
-          "holdingsAsOf": "2026-12-19 05:37 CST",
-          "asofMatched": true,
-          "carryForward": false,
+          "holdingsAsOf": "2026-12-22 05:37 CST",
+          "asofMatched": false,
+          "carryForward": true,
           "holdingsConnectionUpdated": null
         },
         "observedPeriod": {
