@@ -67,7 +67,7 @@
       "qty": 370,
       "price": 150.35,
       "mv": 55629.5,
-      "cost": 50481.2515,
+      "cost": 49152.7975,
       "sector": "AI基建",
       "color": "#c084fc",
       "pl": 5148.25,
@@ -86,19 +86,19 @@
         }
       ],
       "costs": {
-        "brokerCostPerShare": 136.44,
-        "displayBookTotal": 50481.2515,
-        "displayUnrealized": 5148.25,
+        "brokerCostPerShare": 132.85,
+        "displayBookTotal": 49152.7975,
+        "displayUnrealized": 6476.7,
         "bookSource": "plaid_holdings",
-        "rawOverlayBook": 50481.2515,
+        "rawOverlayBook": 49152.7975,
         "plaidOfficial": {
           "shares": 370,
           "bookCostTotal": 49152.7975,
           "bookCostPerShare": 132.85
         },
-        "strategyCostPerShare": null,
-        "strategyApproximatePerShare": null,
-        "status": "asof_mismatch",
+        "strategyCostPerShare": 107.05,
+        "strategyApproximatePerShare": 107.05,
+        "status": "approximate",
         "asof": "2026-12-19T05:52:00+08:00",
         "coverage": {
           "remainingStockBookCost": "present",
@@ -106,7 +106,7 @@
           "historicalRealizedOptionNetProfit": "present",
           "currentShares": "present",
           "quantityJoin": "matched",
-          "asofJoin": "mismatched",
+          "asofJoin": "carried",
           "fullHistoryComplete": false,
           "sinceInceptionVerified": false,
           "queriedHistoryFrom": "2025-01-01",
@@ -114,10 +114,10 @@
         },
         "join": {
           "qtyMatched": true,
-          "bookMatched": false,
+          "bookMatched": true,
           "displayShares": 370,
           "inputShares": 370,
-          "displayBook": 50481.2515,
+          "displayBook": 49152.7975,
           "inputBook": 49152.7975,
           "plaidQty": 380,
           "plaidShares": 370,
@@ -127,7 +127,7 @@
           "inputAsOf": "2026-12-19T05:52:00+08:00",
           "holdingsAsOf": "2026-12-23 05:28 CST",
           "asofMatched": false,
-          "carryForward": false,
+          "carryForward": true,
           "holdingsConnectionUpdated": null
         },
         "observedPeriod": {
@@ -139,7 +139,7 @@
         "strategyDisplayMode": "approximate_audited_history",
         "strategyPrefix": null,
         "strategySuffix": null,
-        "strategyFallback": "—",
+        "strategyFallback": null,
         "feesMissing": [
           "commission on 2026-12-18 SOLD 10 SPCX @153 unknown, not invented"
         ],
@@ -234,7 +234,7 @@
         "holdingsSyncWarning": null,
         "methodology": "economic-attribution-v1",
         "components": {
-          "remainingStockBookCost": 50481.2515,
+          "remainingStockBookCost": 49152.7975,
           "historicalRealizedStockNetProfitNotAlreadyEmbedded": 1633.7488423,
           "historicalRealizedOptionNetProfitNotAlreadyEmbedded": 7910.8926714,
           "currentShares": 370
@@ -1120,12 +1120,12 @@
       "held": 8,
       "verified": 0,
       "provisional": 0,
-      "approximate": 7,
+      "approximate": 8,
       "partial": 0,
       "missing": 0,
       "qty0": 0,
       "qty_mismatch": 0,
-      "asof_mismatch": 1
+      "asof_mismatch": 0
     },
     "notes": [
       "Economic attribution, not tax basis. Unknown is null, not 0.",
