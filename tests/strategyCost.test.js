@@ -516,9 +516,9 @@ describe('live snapshot + cost-inputs (honest audited window, no fabricated prof
     const byTicker = Object.fromEntries(data.equities.map((e) => [e.ticker, e]));
 
     const expected = {
-      SPCX: { qty: 370, book: 49152.7975, cur: 132.85, hist: 107.05, stk: 1633.7488423, opt: 7910.8926714, assign: 161.6220216 },
+      SPCX: { qty: 370, book: 49152.7975, cur: 132.85, hist: 104.75, stk: 1633.7488423, opt: 8759.8068414, assign: 161.6220216, covTo: '2026-12-23' },
       RKLB: { qty: 670, book: 51129.6783, cur: 76.31, hist: 36.04, stk: 15068.98268, opt: 11914.9286296, assign: 1846.12243 },
-      NVDA: { qty: 70, book: 10358.1002, cur: 147.97, hist: 29.71, stk: 388.31737, opt: 7890.15293, assign: 0 },
+      NVDA: { qty: 70, book: 10358.1002, cur: 147.97, hist: 27.43, stk: 388.31737, opt: 8049.37630, assign: 0, covTo: '2026-12-23' },
       ECHO: { qty: 80, book: 9393.0002, cur: 117.41, hist: 136.42, stk: 0, opt: -1520.4379132, assign: 0 },
       APLD: { qty: 300, book: 10412.8888, cur: 34.71, hist: 23.65, stk: 0, opt: 3318.372476, assign: 687.111166 },
       ASTS: { qty: 100, book: 4305.1013, cur: 43.05, hist: 42.56, stk: 0, opt: 49.4936494, assign: 194.8986624 },
@@ -545,7 +545,7 @@ describe('live snapshot + cost-inputs (honest audited window, no fabricated prof
       assert.equal(c.coverage.sinceInceptionVerified, false, ticker + ' sinceInceptionVerified');
       assert.equal(c.coverage.fullHistoryComplete, false, ticker + ' fullHistoryComplete');
       assert.equal(c.coverage.queriedHistoryFrom, '2025-01-01', ticker + ' cov from');
-      assert.equal(c.coverage.queriedHistoryTo, '2026-12-18', ticker + ' cov to');
+      assert.equal(c.coverage.queriedHistoryTo, exp.covTo || '2026-12-18', ticker + ' cov to');
       assert.equal(c.assignmentExcluded, exp.assign, ticker + ' assignmentExcluded');
       assert.equal(
         sc.round2((exp.book - exp.stk - exp.opt) / exp.qty),
@@ -612,10 +612,10 @@ describe('live snapshot + cost-inputs (honest audited window, no fabricated prof
     stripped.equities.forEach((e) => { delete e.costs; });
     sc.applyCostsToSnapshot(stripped, inputs);
     const byT = Object.fromEntries(stripped.equities.map((e) => [e.ticker, e]));
-    assert.equal(sc.formatCostPair(byT.SPCX.costs), '(132.85, 107.05)');
+    assert.equal(sc.formatCostPair(byT.SPCX.costs), '(132.85, 104.75)');
     assert.equal(sc.formatCostPair(byT.RKLB.costs), '(76.31, 36.04)');
-    assert.equal(sc.formatCostPair(byT.NVDA.costs), '(147.97, 29.71)');
-    assert.equal(byT.SPCX.costs.coverage.queriedHistoryTo, '2026-12-18');
+    assert.equal(sc.formatCostPair(byT.NVDA.costs), '(147.97, 27.43)');
+    assert.equal(byT.SPCX.costs.coverage.queriedHistoryTo, '2026-12-23');
     assert.equal(byT.RKLB.costs.coverage.queriedHistoryTo, '2026-12-18');
     assert.equal(stripped.equity_costs.coverage.qty_mismatch, 0);
     assert.equal(stripped.equity_costs.coverage.asof_mismatch, 0);
