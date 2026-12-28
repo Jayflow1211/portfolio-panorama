@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "asof": "2026-12-25T05:50:00+08:00",
+  "asof": "2026-12-29T05:50:00+08:00",
   "timezone": "Asia/Shanghai",
   "currency": "USD",
   "formula": "strategy_cost_per_share = (book_cost_total - unembedded_realized_stock_pnl - unembedded_realized_option_pnl) / shares",
@@ -759,10 +759,83 @@
         "meaning": "Official remaining book (70 shares / $10,358.1002) matching Plaid snapshot; audited 2025-01-01..2026-12-18 realized stock and option P&L tracked in known_components.",
         "holdings_valuation_timestamp_provided": true
       }
+    },
+    {
+      "ticker": "VSAT",
+      "shares": "10.0000000000",
+      "book_cost_total": "600.0000",
+      "book_cost_per_share": "60.00",
+      "unembedded_realized_stock_pnl": null,
+      "unembedded_realized_option_pnl": null,
+      "assignment_adjustment_excluded": "0",
+      "strategy_cost_total": null,
+      "strategy_cost_per_share": null,
+      "status": "approximate",
+      "asof": "2026-12-29T05:50:00+08:00",
+      "currency": "USD",
+      "coverage": {
+        "queried_history_from": "2025-01-01",
+        "queried_history_to": "2026-12-28",
+        "first_returned_account_trade": "2025-02-24",
+        "ticker_first_observed_trade": "20260626",
+        "ticker_last_observed_trade": "20261228",
+        "all_returned_trade_records_processed": true,
+        "all_requested_period_stock_and_option_closes_matched": true,
+        "source_reports_have_transfers_and_corporate_actions": false,
+        "full_history_complete": false,
+        "since_inception_verified": false,
+        "remaining_basis_embedding_verified": true,
+        "reported_holdings_valuation_timestamp": null,
+        "holdings_connection_updated_asia_shanghai": "2026-12-22T01:09:01.862699+08:00"
+      },
+      "fees_missing": [
+        "commission on 2026-12-28 BOUGHT 10 VSAT @60 unknown, not invented"
+      ],
+      "provenance": [
+        "IB 2026 YTD official Activity Statement (2026-01-01 through 2026-11-16): 7 closed short put series, 25 executions, realized option net $2,160.2844116, zero stock or assignment activity",
+        "IB official November 2026 monthly statement, Plaid transactions through 2026-12-17, and USOptions 11月/12月 cross-check: zero VSAT activity between 2026-11-17 and 2026-12-27",
+        "2026-12-28 IB trade confirmation (09:43:32 ET): BOUGHT 10 VSAT @60 ($600.00 book basis excluding unknown commission); Plaid connection status error since 2026-12-21T17:09:01Z, VSAT not yet absorbed",
+        "Yahoo Finance official regular-session close 2026-12-28 16:00 ET for valuation (VSAT 59.72)"
+      ],
+      "known_components": {
+        "scope": "Audited 2025-01-01 through 2026-12-28 (official YTD statement + Nov monthly + Plaid + 2026-12-28 IB buy confirmation); 2026 closed short puts realized net $2,160.2844116, 0 realized stock P&L, 10 shares bought @60 on 2026-12-28 (commission pending broker absorption).",
+        "realized_stock_net_in_covered_period": "0",
+        "realized_option_net_excluding_embedded_puts_in_covered_period": "2160.2844116",
+        "assigned_call_credit_included_once_in_option_pnl": "0",
+        "strategy_cost_total_if_no_earlier_unembedded_pnl": "-1560.2844116",
+        "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "-156.02844116",
+        "reconstructed_current_quantity": "10",
+        "reconstructed_broker_basis": "600.0000",
+        "broker_basis_minus_reconstruction": "0"
+      },
+      "gaps": [
+        "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
+        "2026-12-28 BOUGHT 10 VSAT @60 commission unknown and position not yet absorbed by Plaid (connection status error since 2026-12-21T17:09:01Z); remaining book basis will reconcile once official broker statement or Plaid refreshes."
+      ],
+      "display": {
+        "book_cost_label": "当前成本（账面/股）",
+        "strategy_cost_label": "历史成本（策略有效/股）",
+        "strategy_display_mode": "approximate_audited_history",
+        "strategy_fallback_text": "全历史待核实",
+        "do_not_coerce_null_to_zero": true,
+        "validate_shares_before_join": true,
+        "strategy_approximate_per_share": "-156.03",
+        "strategy_prefix": null,
+        "strategy_suffix": null
+      },
+      "book_cost_verification": {
+        "status": "provisional_pending_broker",
+        "matches_institution_snapshot": false,
+        "matches_original_statement_or_assignment_bridge": false,
+        "difference_vs_unrounded_fill_reconstruction": "0",
+        "meaning": "Pending IB buy confirmation 10 shares @60 ($600.00 excl. unknown commission); Plaid connection error since 2026-12-21T17:09:01Z does not yet list VSAT",
+        "holdings_valuation_timestamp_provided": false
+      }
     }
   ],
   "book_cost_status": "As of Plaid connection 2026-12-02T07:49:49.059702+00:00 (Wed 02:49 ET, Tuesday book): official remaining books are still SPCX 425 / 56616.8787, RKLB 670 / 51129.6783, NVDA 70 / 10358.1002, ECHO 80 / 9393.0002, APLD 300 / 10412.8888, ASTS 100 / 4305.1013, HIMS 100 / 3672.4018, SOXL 10 / 801.0000. finance_query_portfolio_transactions now includes 2026-12-01 rows (NVDA Jan15 120P two buys qty 100 fees 1.0113 and 0.3113; RKLB Dec18 50P buy qty 200 fees 0.7806) and has no 2026-12-02 rows. Equity qty and remaining books are unchanged, so current per-share broker costs are unchanged. SPCX covered-period historical cost is newly audited for the Wednesday close of Feb19'27 105P (sheet/rank gross P=$577, official opening net 835.9485 minus close debit 260 = 575.9485, close commission unknown): approximate 114.78 → 113.43. RKLB covered-period option net is restated for the official Tuesday close commission 0.7806 (display 36.04 unchanged at two decimals). NVDA Tuesday close P=$476 remains unallocated to the current 70-share lot; official Plaid close fees 1.3226 are recorded but lifetime strategy cost stays unset. Open option premium is excluded from stock book and realized option P&L. Official Plaid holdings still list the Wednesday-closed SPCX Feb19 105P (lag); that close is booked on the sheet and is treated as realized for cost attribution above. | 2026-12-12: Plaid connection 2026-12-11T07:03:17Z (Fri 02:03 ET pre-session) official books unchanged except pending Friday fills: SPCX displayed 400 with pro-rata book 53286.4741 after SOLD 25 @143 (Plaid still 425 / 56616.8787). Other equities unchanged: RKLB 670 / 51129.6783, NVDA 70 / 10358.1002, ECHO 80 / 9393.0002, APLD 300 / 10412.8888, ASTS 100 / 4305.1013, HIMS 100 / 3672.4018, SOXL 10 / 801.0000.",
   "notes": [
-    "2026-12-19: Official Plaid 2026-12-18T10:59:16Z absorbed 2026-12-17 SOLD 10 SPCX @152 (380 / 50481.2515; removed basis 1370.0847, fee 1.0313) and BOUGHT 1 NVDA Jan15'27 120P @3.28 (fee 1.0153, official net 370.23). Realigned SPCX cost-inputs to displayed 370 shares after confirmed 2026-12-18 SOLD 10 SPCX @153 (1a28aeb51ae09b4a, pending Plaid); covered-period strategy 108.26 -> 107.05 before unknown Dec 18 sale commission."
+    "2026-12-19: Official Plaid 2026-12-18T10:59:16Z absorbed 2026-12-17 SOLD 10 SPCX @152 (380 / 50481.2515; removed basis 1370.0847, fee 1.0313) and BOUGHT 1 NVDA Jan15'27 120P @3.28 (fee 1.0153, official net 370.23). Realigned SPCX cost-inputs to displayed 370 shares after confirmed 2026-12-18 SOLD 10 SPCX @153 (1a28aeb51ae09b4a, pending Plaid); covered-period strategy 108.26 -> 107.05 before unknown Dec 18 sale commission.",
+    "2026-12-29: Added audited VSAT cost record for 2026-12-28 BOUGHT 10 VSAT @60 (book $600.00 excl. unknown commission, pending Plaid); incorporates verified 2026 YTD closed short-put realized net $2,160.2844116 (7 contracts, 25 executions, 2026-06-26..2026-10-27), yielding covered-period strategy cost -$156.03/sh (not floored)."
   ]
 }

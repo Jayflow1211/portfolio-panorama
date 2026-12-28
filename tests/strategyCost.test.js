@@ -504,7 +504,7 @@ describe('live snapshot + cost-inputs (honest audited window, no fabricated prof
     const qtyBefore = data.equities.map((e) => [e.ticker, e.qty, e.mv, e.cost, e.price]);
     sc.applyCostsToSnapshot(data, inputs);
 
-    assert.equal(data.equities.length, 8);
+    assert.equal(data.equities.length, 9);
     qtyBefore.forEach(([ticker, qty, mv, cost, price], i) => {
       assert.equal(data.equities[i].ticker, ticker);
       assert.equal(data.equities[i].qty, qty);
@@ -524,6 +524,7 @@ describe('live snapshot + cost-inputs (honest audited window, no fabricated prof
       ASTS: { qty: 100, book: 4305.1013, cur: 43.05, hist: 42.56, stk: 0, opt: 49.4936494, assign: 194.8986624 },
       HIMS: { qty: 100, book: 3672.4018, cur: 36.72, hist: 105.52, stk: 0, opt: -6879.67275, assign: 0 },
       SOXL: { qty: 10, book: 801.0, cur: 80.10, hist: 80.10, stk: 0, opt: 0, assign: 0 },
+      VSAT: { qty: 10, book: 600.0, cur: 60.00, hist: -156.03, stk: 0, opt: 2160.2844116, assign: 0, covTo: '2026-12-28' },
     };
 
     Object.entries(expected).forEach(([ticker, exp]) => {
@@ -591,12 +592,12 @@ describe('live snapshot + cost-inputs (honest audited window, no fabricated prof
     assert.equal(sc.formatCostPair(hims.costs), '(36.72, 105.52)');
   });
 
-  it('held-ticker completion matrix: all 8 equities show audited-history pairs with zero mismatches', () => {
+  it('held-ticker completion matrix: all 9 equities show audited-history pairs with zero mismatches', () => {
     const data = loadJson('data.json');
     const inputs = loadJson('cost-inputs.json');
     sc.applyCostsToSnapshot(data, inputs);
-    assert.equal(data.equity_costs.coverage.held, 8);
-    assert.equal(data.equity_costs.coverage.approximate, 8);
+    assert.equal(data.equity_costs.coverage.held, 9);
+    assert.equal(data.equity_costs.coverage.approximate, 9);
     assert.equal(data.equity_costs.coverage.partial, 0);
     assert.equal(data.equity_costs.coverage.missing, 0);
     assert.equal(data.equity_costs.coverage.qty_mismatch, 0);
