@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "asof": "2026-12-31T05:52:00+08:00",
+  "asof": "2027-01-01T05:55:00+08:00",
   "timezone": "Asia/Shanghai",
   "currency": "USD",
   "formula": "strategy_cost_per_share = (book_cost_total - unembedded_realized_stock_pnl - unembedded_realized_option_pnl) / shares",
@@ -768,23 +768,23 @@
     },
     {
       "ticker": "VSAT",
-      "shares": "10.0000000000",
-      "book_cost_total": "600.0000",
-      "book_cost_per_share": "60.00",
+      "shares": "30.0000000000",
+      "book_cost_total": "1760.0000",
+      "book_cost_per_share": "58.67",
       "unembedded_realized_stock_pnl": null,
       "unembedded_realized_option_pnl": null,
       "assignment_adjustment_excluded": "0",
       "strategy_cost_total": null,
       "strategy_cost_per_share": null,
       "status": "approximate",
-      "asof": "2026-12-29T05:50:00+08:00",
+      "asof": "2027-01-01T05:55:00+08:00",
       "currency": "USD",
       "coverage": {
         "queried_history_from": "2025-01-01",
-        "queried_history_to": "2026-12-28",
+        "queried_history_to": "2026-12-31",
         "first_returned_account_trade": "2025-02-24",
         "ticker_first_observed_trade": "20260626",
-        "ticker_last_observed_trade": "20261228",
+        "ticker_last_observed_trade": "20261231",
         "all_returned_trade_records_processed": true,
         "all_requested_period_stock_and_option_closes_matched": true,
         "source_reports_have_transfers_and_corporate_actions": false,
@@ -795,28 +795,30 @@
         "holdings_connection_updated_asia_shanghai": "2026-12-22T01:09:01.862699+08:00"
       },
       "fees_missing": [
-        "commission on 2026-12-28 BOUGHT 10 VSAT @60 unknown, not invented"
+        "commission on 2026-12-28 BOUGHT 10 VSAT @60 unknown, not invented",
+        "commission on 2026-12-31 BOUGHT 20 VSAT @58 unknown, not invented"
       ],
       "provenance": [
         "IB 2026 YTD official Activity Statement (2026-01-01 through 2026-11-16): 7 closed short put series, 25 executions, realized option net $2,160.2844116, zero stock or assignment activity",
         "IB official November 2026 monthly statement, Plaid transactions through 2026-12-17, and USOptions 11月/12月 cross-check: zero VSAT activity between 2026-11-17 and 2026-12-27",
         "2026-12-28 IB trade confirmation (09:43:32 ET): BOUGHT 10 VSAT @60 ($600.00 book basis excluding unknown commission); Plaid connection status error since 2026-12-21T17:09:01Z, VSAT not yet absorbed",
-        "Yahoo Finance official regular-session close 2026-12-28 16:00 ET for valuation (VSAT 59.72)"
+        "2026-12-31 IB trade confirmation (11:11:11 ET): BOUGHT 20 VSAT @58 ($1,160.00 book basis excluding unknown commission); cumulative 30 shares / $1,760.00 book basis excluding unknown commissions",
+        "CNBC regular-session close 2026-12-31 16:00 ET for valuation (VSAT 58.70)"
       ],
       "known_components": {
-        "scope": "Audited 2025-01-01 through 2026-12-28 (official YTD statement + Nov monthly + Plaid + 2026-12-28 IB buy confirmation); 2026 closed short puts realized net $2,160.2844116, 0 realized stock P&L, 10 shares bought @60 on 2026-12-28 (commission pending broker absorption).",
+        "scope": "Audited 2025-01-01 through 2026-12-31 (official YTD statement + Nov monthly + Plaid + 2026-12-28 & 2026-12-31 IB buy confirmations); 2026 closed short puts realized net $2,160.2844116, 0 realized stock P&L, 10 shares bought @60 on 2026-12-28 and 20 shares bought @58 on 2026-12-31 (commissions pending broker absorption).",
         "realized_stock_net_in_covered_period": "0",
         "realized_option_net_excluding_embedded_puts_in_covered_period": "2160.2844116",
         "assigned_call_credit_included_once_in_option_pnl": "0",
-        "strategy_cost_total_if_no_earlier_unembedded_pnl": "-1560.2844116",
-        "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "-156.02844116",
-        "reconstructed_current_quantity": "10",
-        "reconstructed_broker_basis": "600.0000",
+        "strategy_cost_total_if_no_earlier_unembedded_pnl": "-400.2844116",
+        "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "-13.34281372",
+        "reconstructed_current_quantity": "30",
+        "reconstructed_broker_basis": "1760.0000",
         "broker_basis_minus_reconstruction": "0"
       },
       "gaps": [
         "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
-        "2026-12-28 BOUGHT 10 VSAT @60 commission unknown and position not yet absorbed by Plaid (connection status error since 2026-12-21T17:09:01Z); remaining book basis will reconcile once official broker statement or Plaid refreshes."
+        "2026-12-28 BOUGHT 10 VSAT @60 and 2026-12-31 BOUGHT 20 VSAT @58 commissions unknown and position not yet absorbed by Plaid (connection status error since 2026-12-21T17:09:01Z); remaining book basis will reconcile once official broker statement or Plaid refreshes."
       ],
       "display": {
         "book_cost_label": "当前成本（账面/股）",
@@ -825,7 +827,7 @@
         "strategy_fallback_text": "全历史待核实",
         "do_not_coerce_null_to_zero": true,
         "validate_shares_before_join": true,
-        "strategy_approximate_per_share": "-156.03",
+        "strategy_approximate_per_share": "-13.34",
         "strategy_prefix": null,
         "strategy_suffix": null
       },
@@ -834,7 +836,7 @@
         "matches_institution_snapshot": false,
         "matches_original_statement_or_assignment_bridge": false,
         "difference_vs_unrounded_fill_reconstruction": "0",
-        "meaning": "Pending IB buy confirmation 10 shares @60 ($600.00 excl. unknown commission); Plaid connection error since 2026-12-21T17:09:01Z does not yet list VSAT",
+        "meaning": "Pending IB buy confirmations 10 shares @60 + 20 shares @58 ($1,760.00 excl. unknown commissions); Plaid connection error since 2026-12-21T17:09:01Z does not yet list VSAT",
         "holdings_valuation_timestamp_provided": false
       }
     }

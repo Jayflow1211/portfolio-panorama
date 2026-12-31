@@ -813,83 +813,84 @@
         }
       ],
       "costs": {
-        "brokerCostPerShare": null,
-        "displayBookTotal": null,
-        "displayUnrealized": null,
-        "bookSource": "qty_mismatch",
+        "brokerCostPerShare": 58.67,
+        "displayBookTotal": 1760,
+        "displayUnrealized": 1,
+        "bookSource": "plaid_holdings",
         "rawOverlayBook": 1760,
         "plaidOfficial": {
-          "shares": 10,
-          "bookCostTotal": 600,
-          "bookCostPerShare": 60
+          "shares": 30,
+          "bookCostTotal": 1760,
+          "bookCostPerShare": 58.67
         },
         "strategyCostPerShare": null,
-        "strategyApproximatePerShare": null,
-        "status": "qty_mismatch",
-        "asof": "2026-12-29T05:50:00+08:00",
+        "strategyApproximatePerShare": -13.34,
+        "status": "approximate",
+        "asof": "2027-01-01T05:55:00+08:00",
         "coverage": {
-          "remainingStockBookCost": "mismatched",
+          "remainingStockBookCost": "present",
           "historicalRealizedStockNetProfit": "missing",
           "historicalRealizedOptionNetProfit": "missing",
           "currentShares": "present",
-          "quantityJoin": "mismatched",
-          "asofJoin": "mismatched",
+          "quantityJoin": "matched",
+          "asofJoin": "matched",
           "fullHistoryComplete": false,
           "sinceInceptionVerified": false,
           "queriedHistoryFrom": "2025-01-01",
-          "queriedHistoryTo": "2026-12-28"
+          "queriedHistoryTo": "2026-12-31"
         },
         "join": {
-          "qtyMatched": false,
-          "bookMatched": false,
+          "qtyMatched": true,
+          "bookMatched": true,
           "displayShares": 30,
-          "inputShares": 10,
-          "displayBook": null,
-          "inputBook": 600,
+          "inputShares": 30,
+          "displayBook": 1760,
+          "inputBook": 1760,
           "plaidQty": 0,
-          "plaidShares": 10,
-          "plaidBook": 600,
+          "plaidShares": 30,
+          "plaidBook": 1760,
           "snapshotKind": "primary",
           "pendingPlaid": true,
-          "inputAsOf": "2026-12-29T05:50:00+08:00",
+          "inputAsOf": "2027-01-01T05:55:00+08:00",
           "holdingsAsOf": "2027-01-01 05:31 CST",
-          "asofMatched": false,
+          "asofMatched": true,
           "carryForward": false,
           "holdingsConnectionUpdated": null
         },
         "observedPeriod": {
-          "strategyCostPerShare": -156.03,
+          "strategyCostPerShare": -13.34,
           "from": "2025-01-01",
-          "to": "2026-12-28",
+          "to": "2026-12-31",
           "lifetime": false
         },
-        "strategyDisplayMode": "pending",
+        "strategyDisplayMode": "approximate_audited_history",
         "strategyPrefix": null,
         "strategySuffix": null,
-        "strategyFallback": "全历史待核实",
+        "strategyFallback": null,
         "feesMissing": [
-          "commission on 2026-12-28 BOUGHT 10 VSAT @60 unknown, not invented"
+          "commission on 2026-12-28 BOUGHT 10 VSAT @60 unknown, not invented",
+          "commission on 2026-12-31 BOUGHT 20 VSAT @58 unknown, not invented"
         ],
         "assignmentExcluded": 0,
         "knownComponents": {
-          "scope": "Audited 2025-01-01 through 2026-12-28 (official YTD statement + Nov monthly + Plaid + 2026-12-28 IB buy confirmation); 2026 closed short puts realized net $2,160.2844116, 0 realized stock P&L, 10 shares bought @60 on 2026-12-28 (commission pending broker absorption).",
+          "scope": "Audited 2025-01-01 through 2026-12-31 (official YTD statement + Nov monthly + Plaid + 2026-12-28 & 2026-12-31 IB buy confirmations); 2026 closed short puts realized net $2,160.2844116, 0 realized stock P&L, 10 shares bought @60 on 2026-12-28 and 20 shares bought @58 on 2026-12-31 (commissions pending broker absorption).",
           "realized_stock_net_in_covered_period": "0",
           "realized_option_net_excluding_embedded_puts_in_covered_period": "2160.2844116",
           "assigned_call_credit_included_once_in_option_pnl": "0",
-          "strategy_cost_total_if_no_earlier_unembedded_pnl": "-1560.2844116",
-          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "-156.02844116",
-          "reconstructed_current_quantity": "10",
-          "reconstructed_broker_basis": "600.0000",
+          "strategy_cost_total_if_no_earlier_unembedded_pnl": "-400.2844116",
+          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "-13.34281372",
+          "reconstructed_current_quantity": "30",
+          "reconstructed_broker_basis": "1760.0000",
           "broker_basis_minus_reconstruction": "0"
         },
         "gaps": [
           "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
-          "2026-12-28 BOUGHT 10 VSAT @60 commission unknown and position not yet absorbed by Plaid (connection status error since 2026-12-21T17:09:01Z); remaining book basis will reconcile once official broker statement or Plaid refreshes."
+          "2026-12-28 BOUGHT 10 VSAT @60 and 2026-12-31 BOUGHT 20 VSAT @58 commissions unknown and position not yet absorbed by Plaid (connection status error since 2026-12-21T17:09:01Z); remaining book basis will reconcile once official broker statement or Plaid refreshes."
         ],
         "holdingsSyncWarning": null,
         "methodology": "economic-attribution-v1",
         "components": {
-          "remainingStockBookCost": null,
+          "remainingStockBookCost": 1760,
           "historicalRealizedStockNetProfitNotAlreadyEmbedded": null,
           "historicalRealizedOptionNetProfitNotAlreadyEmbedded": null,
           "currentShares": 30
@@ -1245,7 +1246,7 @@
   "equity_costs": {
     "schema_version": 1,
     "methodology": "economic-attribution-v1",
-    "asof": "2026-12-31T05:52:00+08:00",
+    "asof": "2027-01-01T05:55:00+08:00",
     "holdings_connection_updated": null,
     "currency": "USD",
     "coverage": {
@@ -1253,11 +1254,11 @@
       "held": 9,
       "verified": 0,
       "provisional": 0,
-      "approximate": 8,
+      "approximate": 9,
       "partial": 0,
       "missing": 0,
       "qty0": 0,
-      "qty_mismatch": 1,
+      "qty_mismatch": 0,
       "asof_mismatch": 0
     },
     "notes": [

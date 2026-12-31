@@ -524,7 +524,7 @@ describe('live snapshot + cost-inputs (honest audited window, no fabricated prof
       ASTS: { qty: 100, book: 4305.1013, cur: 43.05, hist: 42.56, stk: 0, opt: 49.4936494, assign: 194.8986624 },
       HIMS: { qty: 100, book: 3672.4018, cur: 36.72, hist: 105.52, stk: 0, opt: -6879.67275, assign: 0 },
       SOXL: { qty: 10, book: 801.0, cur: 80.10, hist: 80.10, stk: 0, opt: 0, assign: 0 },
-      VSAT: { qty: 10, book: 600.0, cur: 60.00, hist: -156.03, stk: 0, opt: 2160.2844116, assign: 0, covTo: '2026-12-28' },
+      VSAT: { qty: 30, book: 1760.0, cur: 58.67, hist: -13.34, stk: 0, opt: 2160.2844116, assign: 0, covTo: '2026-12-31' },
     };
 
     Object.entries(expected).forEach(([ticker, exp]) => {
