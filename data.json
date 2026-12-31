@@ -1,45 +1,45 @@
 {
-  "asof": "2026-12-31 05:32 CST",
+  "asof": "2027-01-01 05:31 CST",
   "account": {
     "name": "Xianjie Shen",
     "masked": "U****6865",
     "status": "ready"
   },
   "source": "plaid+yahoo_official_close+month_tab+rank+USOptions sheet premiums",
-  "nav": 137066.99,
-  "stock": 117199.2,
+  "nav": 136225.59,
+  "stock": 117517.8,
   "opt": -3344.17,
-  "cash": 23183.85,
+  "cash": 22023.85,
   "other": 28.11,
   "realized": 43464.85,
   "risk": 15795,
-  "equity_unrealized": -22625.77,
+  "equity_unrealized": -23467.17,
   "open_short_contracts": 4,
   "equity_count": 9,
-  "stock_pct": 85.51,
-  "opt_pct": -2.44,
-  "cash_pct": 16.91,
+  "stock_pct": 86.27,
+  "opt_pct": -2.45,
+  "cash_pct": 16.17,
   "other_pct": 0.02,
-  "risk_pct": 11.52,
+  "risk_pct": 11.59,
   "daily_pl": null,
   "note_daily_pl": "Plaid/Finance holdings do not expose daily P/L; column left N/A",
   "allocation_abs": {
-    "sum": 143755.33,
+    "sum": 142913.93,
     "slices": [
       {
         "key": "cash",
         "label": "现金",
-        "value": 23183.85,
-        "signed": 23183.85,
-        "pct_nav": 16.91,
+        "value": 22023.85,
+        "signed": 22023.85,
+        "pct_nav": 16.17,
         "color": "#22c55e"
       },
       {
         "key": "stock",
         "label": "股票",
-        "value": 117199.2,
-        "signed": 117199.2,
-        "pct_nav": 85.51,
+        "value": 117517.8,
+        "signed": 117517.8,
+        "pct_nav": 86.27,
         "color": "#38bdf8"
       },
       {
@@ -47,7 +47,7 @@
         "label": "期权",
         "value": 3344.17,
         "signed": -3344.17,
-        "pct_nav": -2.44,
+        "pct_nav": -2.45,
         "color": "#c084fc"
       },
       {
@@ -65,18 +65,18 @@
       "ticker": "SPCX",
       "name": "SpaceX Class A",
       "qty": 370,
-      "price": 151,
-      "mv": 55870,
+      "price": 152.34,
+      "mv": 56365.8,
       "cost": 49152.7975,
       "sector": "AI基建",
       "color": "#c084fc",
-      "pl": 6717.2,
-      "pct_stock": 47.67,
-      "pct_nav": 40.76,
+      "pl": 7213,
+      "pct_stock": 47.96,
+      "pct_nav": 41.38,
       "daily_pl": null,
       "pending_plaid": true,
       "plaid_qty": 380,
-      "qty_source": "price Yahoo regular-session close 2026-12-28 154.47 (Plaid mark stale, conn updated_at 2026-12-21T17:09:01Z status error); pending IB confirm 1a28aeb51ae09b4a SOLD 10 SPCX @153 (2026-12-18 15:50 ET, stock); Plaid qty still 380, sale not absorbed; price Yahoo regular-session close 2026-12-29 154.50 (Plaid mark stale, conn updated_at 2026-12-21T17:09:01Z status error); price CNBC regular-session close 2026-12-30 151.00 (Plaid mark stale, conn updated_at 2026-12-21T17:09:01Z status error)",
+      "qty_source": "price Yahoo regular-session close 2026-12-28 154.47 (Plaid mark stale, conn updated_at 2026-12-21T17:09:01Z status error); pending IB confirm 1a28aeb51ae09b4a SOLD 10 SPCX @153 (2026-12-18 15:50 ET, stock); Plaid qty still 380, sale not absorbed; price Yahoo regular-session close 2026-12-29 154.50 (Plaid mark stale, conn updated_at 2026-12-21T17:09:01Z status error); price CNBC regular-session close 2026-12-30 151.00 (Plaid mark stale, conn updated_at 2026-12-21T17:09:01Z status error); price CNBC regular-session close 2026-12-31 152.34 (Plaid mark stale, conn updated_at 2026-12-21T17:09:01Z status error)",
       "pending_fills": [
         {
           "side": "SOLD",
@@ -98,7 +98,7 @@
       "costs": {
         "brokerCostPerShare": 132.85,
         "displayBookTotal": 49152.7975,
-        "displayUnrealized": 6717.2,
+        "displayUnrealized": 7213,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 49152.7975,
         "plaidOfficial": {
@@ -116,7 +116,7 @@
           "historicalRealizedOptionNetProfit": "present",
           "currentShares": "present",
           "quantityJoin": "matched",
-          "asofJoin": "matched",
+          "asofJoin": "carried",
           "fullHistoryComplete": false,
           "sinceInceptionVerified": false,
           "queriedHistoryFrom": "2025-01-01",
@@ -135,9 +135,9 @@
           "snapshotKind": "primary",
           "pendingPlaid": true,
           "inputAsOf": "2026-12-31T05:52:00+08:00",
-          "holdingsAsOf": "2026-12-31 05:32 CST",
-          "asofMatched": true,
-          "carryForward": false,
+          "holdingsAsOf": "2027-01-01 05:31 CST",
+          "asofMatched": false,
+          "carryForward": true,
           "holdingsConnectionUpdated": null
         },
         "observedPeriod": {
@@ -267,19 +267,19 @@
       "ticker": "RKLB",
       "name": "Rocket Lab",
       "qty": 670,
-      "price": 53.46,
-      "mv": 35818.2,
+      "price": 51.95,
+      "mv": 34806.5,
       "cost": 51129.6783,
       "sector": "太空",
       "color": "#2563eb",
-      "pl": -15311.48,
-      "pct_stock": 30.56,
-      "pct_nav": 26.13,
+      "pl": -16323.18,
+      "pct_stock": 29.62,
+      "pct_nav": 25.55,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 76.31,
         "displayBookTotal": 51129.6783,
-        "displayUnrealized": -15311.48,
+        "displayUnrealized": -16323.18,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 51129.6783,
         "plaidOfficial": {
@@ -316,7 +316,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-19T05:52:00+08:00",
-          "holdingsAsOf": "2026-12-31 05:32 CST",
+          "holdingsAsOf": "2027-01-01 05:31 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -382,19 +382,19 @@
       "ticker": "NVDA",
       "name": "NVIDIA Corp",
       "qty": 70,
-      "price": 136.67,
-      "mv": 9566.9,
+      "price": 134.85,
+      "mv": 9439.5,
       "cost": 10358.1002,
       "sector": "其他",
       "color": "#64748b",
-      "pl": -791.2,
-      "pct_stock": 8.16,
-      "pct_nav": 6.98,
+      "pl": -918.6,
+      "pct_stock": 8.03,
+      "pct_nav": 6.93,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 147.97,
         "displayBookTotal": 10358.1002,
-        "displayUnrealized": -791.2,
+        "displayUnrealized": -918.6,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 10358.1002,
         "plaidOfficial": {
@@ -431,7 +431,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-24T05:50:00+08:00",
-          "holdingsAsOf": "2026-12-31 05:32 CST",
+          "holdingsAsOf": "2027-01-01 05:31 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -501,19 +501,19 @@
       "ticker": "ECHO",
       "name": "EchoStar",
       "qty": 80,
-      "price": 99.52,
-      "mv": 7961.6,
+      "price": 98.9,
+      "mv": 7912,
       "cost": 9393.0002,
       "sector": "太空",
       "color": "#60a5fa",
-      "pl": -1431.4,
-      "pct_stock": 6.79,
+      "pl": -1481,
+      "pct_stock": 6.73,
       "pct_nav": 5.81,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 117.41,
         "displayBookTotal": 9393.0002,
-        "displayUnrealized": -1431.4,
+        "displayUnrealized": -1481,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 9393.0002,
         "plaidOfficial": {
@@ -550,7 +550,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-19T05:52:00+08:00",
-          "holdingsAsOf": "2026-12-31 05:32 CST",
+          "holdingsAsOf": "2027-01-01 05:31 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -596,19 +596,19 @@
       "ticker": "APLD",
       "name": "Applied Digital",
       "qty": 300,
-      "price": 10.94,
-      "mv": 3282,
+      "price": 10.71,
+      "mv": 3213,
       "cost": 10412.8888,
       "sector": "AI基建",
       "color": "#9333ea",
-      "pl": -7130.89,
-      "pct_stock": 2.8,
-      "pct_nav": 2.39,
+      "pl": -7199.89,
+      "pct_stock": 2.73,
+      "pct_nav": 2.36,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 34.71,
         "displayBookTotal": 10412.8888,
-        "displayUnrealized": -7130.89,
+        "displayUnrealized": -7199.89,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 10412.8888,
         "plaidOfficial": {
@@ -645,7 +645,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-19T05:52:00+08:00",
-          "holdingsAsOf": "2026-12-31 05:32 CST",
+          "holdingsAsOf": "2027-01-01 05:31 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -691,19 +691,19 @@
       "ticker": "ASTS",
       "name": "AST SpaceMobile Inc",
       "qty": 100,
-      "price": 25.19,
-      "mv": 2519,
+      "price": 24.83,
+      "mv": 2483,
       "cost": 4305.1013,
       "sector": "其他",
       "color": "#64748b",
-      "pl": -1786.1,
-      "pct_stock": 2.15,
-      "pct_nav": 1.84,
+      "pl": -1822.1,
+      "pct_stock": 2.11,
+      "pct_nav": 1.82,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 43.05,
         "displayBookTotal": 4305.1013,
-        "displayUnrealized": -1786.1,
+        "displayUnrealized": -1822.1,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 4305.1013,
         "plaidOfficial": {
@@ -740,7 +740,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-19T05:52:00+08:00",
-          "holdingsAsOf": "2026-12-31 05:32 CST",
+          "holdingsAsOf": "2027-01-01 05:31 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -783,22 +783,136 @@
       }
     },
     {
+      "ticker": "VSAT",
+      "name": "Viasat Inc",
+      "qty": 30,
+      "price": 58.7,
+      "mv": 1761,
+      "cost": 1760,
+      "sector": "其他",
+      "color": "#64748b",
+      "pl": 1,
+      "pct_stock": 1.5,
+      "pct_nav": 1.29,
+      "daily_pl": null,
+      "pending_plaid": true,
+      "plaid_qty": 0,
+      "qty_source": "price Yahoo regular-session close 2026-12-28 59.72; pending IB confirm 1a2bd1b638ffc4f1 BOUGHT 10 VSAT @ 60 (2026-12-28 09:43 ET, stock); Plaid does not list VSAT, conn stale; price Yahoo regular-session close 2026-12-29 60.50 (Plaid mark stale, conn updated_at 2026-12-21T17:09:01Z status error); price CNBC regular-session close 2026-12-30 59.83 (Plaid mark stale, conn updated_at 2026-12-21T17:09:01Z status error); pending IB confirm 1a2ccdeb504a3c16 BOUGHT 20 VSAT @ 58 (2026-12-31 11:11 ET, stock); Plaid does not list VSAT, conn stale; price CNBC regular-session close 2026-12-31 58.70",
+      "pending_fills": [
+        {
+          "side": "BOUGHT",
+          "qty": 10,
+          "price": 60,
+          "trade_time_et": "2026-12-28 09:43:32 -0500"
+        },
+        {
+          "side": "BOUGHT",
+          "qty": 20,
+          "price": 58,
+          "trade_time_et": "2026-12-31 11:11:11 -0500"
+        }
+      ],
+      "costs": {
+        "brokerCostPerShare": null,
+        "displayBookTotal": null,
+        "displayUnrealized": null,
+        "bookSource": "qty_mismatch",
+        "rawOverlayBook": 1760,
+        "plaidOfficial": {
+          "shares": 10,
+          "bookCostTotal": 600,
+          "bookCostPerShare": 60
+        },
+        "strategyCostPerShare": null,
+        "strategyApproximatePerShare": null,
+        "status": "qty_mismatch",
+        "asof": "2026-12-29T05:50:00+08:00",
+        "coverage": {
+          "remainingStockBookCost": "mismatched",
+          "historicalRealizedStockNetProfit": "missing",
+          "historicalRealizedOptionNetProfit": "missing",
+          "currentShares": "present",
+          "quantityJoin": "mismatched",
+          "asofJoin": "mismatched",
+          "fullHistoryComplete": false,
+          "sinceInceptionVerified": false,
+          "queriedHistoryFrom": "2025-01-01",
+          "queriedHistoryTo": "2026-12-28"
+        },
+        "join": {
+          "qtyMatched": false,
+          "bookMatched": false,
+          "displayShares": 30,
+          "inputShares": 10,
+          "displayBook": null,
+          "inputBook": 600,
+          "plaidQty": 0,
+          "plaidShares": 10,
+          "plaidBook": 600,
+          "snapshotKind": "primary",
+          "pendingPlaid": true,
+          "inputAsOf": "2026-12-29T05:50:00+08:00",
+          "holdingsAsOf": "2027-01-01 05:31 CST",
+          "asofMatched": false,
+          "carryForward": false,
+          "holdingsConnectionUpdated": null
+        },
+        "observedPeriod": {
+          "strategyCostPerShare": -156.03,
+          "from": "2025-01-01",
+          "to": "2026-12-28",
+          "lifetime": false
+        },
+        "strategyDisplayMode": "pending",
+        "strategyPrefix": null,
+        "strategySuffix": null,
+        "strategyFallback": "全历史待核实",
+        "feesMissing": [
+          "commission on 2026-12-28 BOUGHT 10 VSAT @60 unknown, not invented"
+        ],
+        "assignmentExcluded": 0,
+        "knownComponents": {
+          "scope": "Audited 2025-01-01 through 2026-12-28 (official YTD statement + Nov monthly + Plaid + 2026-12-28 IB buy confirmation); 2026 closed short puts realized net $2,160.2844116, 0 realized stock P&L, 10 shares bought @60 on 2026-12-28 (commission pending broker absorption).",
+          "realized_stock_net_in_covered_period": "0",
+          "realized_option_net_excluding_embedded_puts_in_covered_period": "2160.2844116",
+          "assigned_call_credit_included_once_in_option_pnl": "0",
+          "strategy_cost_total_if_no_earlier_unembedded_pnl": "-1560.2844116",
+          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "-156.02844116",
+          "reconstructed_current_quantity": "10",
+          "reconstructed_broker_basis": "600.0000",
+          "broker_basis_minus_reconstruction": "0"
+        },
+        "gaps": [
+          "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
+          "2026-12-28 BOUGHT 10 VSAT @60 commission unknown and position not yet absorbed by Plaid (connection status error since 2026-12-21T17:09:01Z); remaining book basis will reconcile once official broker statement or Plaid refreshes."
+        ],
+        "holdingsSyncWarning": null,
+        "methodology": "economic-attribution-v1",
+        "components": {
+          "remainingStockBookCost": null,
+          "historicalRealizedStockNetProfitNotAlreadyEmbedded": null,
+          "historicalRealizedOptionNetProfitNotAlreadyEmbedded": null,
+          "currentShares": 30
+        }
+      }
+    },
+    {
       "ticker": "HIMS",
       "name": "Hims & Hers",
       "qty": 100,
-      "price": 12.29,
-      "mv": 1229,
+      "price": 12,
+      "mv": 1200,
       "cost": 3672.4018,
       "sector": "医疗",
       "color": "#22c55e",
-      "pl": -2443.4,
-      "pct_stock": 1.05,
-      "pct_nav": 0.9,
+      "pl": -2472.4,
+      "pct_stock": 1.02,
+      "pct_nav": 0.88,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 36.72,
         "displayBookTotal": 3672.4018,
-        "displayUnrealized": -2443.4,
+        "displayUnrealized": -2472.4,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 3672.4018,
         "plaidOfficial": {
@@ -835,7 +949,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-19T05:52:00+08:00",
-          "holdingsAsOf": "2026-12-31 05:32 CST",
+          "holdingsAsOf": "2027-01-01 05:31 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -878,130 +992,22 @@
       }
     },
     {
-      "ticker": "VSAT",
-      "name": "Viasat Inc",
-      "qty": 10,
-      "price": 59.83,
-      "mv": 598.3,
-      "cost": 600,
-      "sector": "其他",
-      "color": "#64748b",
-      "pl": -1.7,
-      "pct_stock": 0.51,
-      "pct_nav": 0.44,
-      "daily_pl": null,
-      "pending_plaid": true,
-      "plaid_qty": 0,
-      "qty_source": "price Yahoo regular-session close 2026-12-28 59.72; pending IB confirm 1a2bd1b638ffc4f1 BOUGHT 10 VSAT @ 60 (2026-12-28 09:43 ET, stock); Plaid does not list VSAT, conn stale; price Yahoo regular-session close 2026-12-29 60.50 (Plaid mark stale, conn updated_at 2026-12-21T17:09:01Z status error); price CNBC regular-session close 2026-12-30 59.83 (Plaid mark stale, conn updated_at 2026-12-21T17:09:01Z status error)",
-      "pending_fills": [
-        {
-          "side": "BOUGHT",
-          "qty": 10,
-          "price": 60,
-          "trade_time_et": "2026-12-28 09:43:32 -0500"
-        }
-      ],
-      "costs": {
-        "brokerCostPerShare": 60,
-        "displayBookTotal": 600,
-        "displayUnrealized": -1.7,
-        "bookSource": "plaid_holdings",
-        "rawOverlayBook": 600,
-        "plaidOfficial": {
-          "shares": 10,
-          "bookCostTotal": 600,
-          "bookCostPerShare": 60
-        },
-        "strategyCostPerShare": null,
-        "strategyApproximatePerShare": -156.03,
-        "status": "approximate",
-        "asof": "2026-12-29T05:50:00+08:00",
-        "coverage": {
-          "remainingStockBookCost": "present",
-          "historicalRealizedStockNetProfit": "missing",
-          "historicalRealizedOptionNetProfit": "missing",
-          "currentShares": "present",
-          "quantityJoin": "matched",
-          "asofJoin": "carried",
-          "fullHistoryComplete": false,
-          "sinceInceptionVerified": false,
-          "queriedHistoryFrom": "2025-01-01",
-          "queriedHistoryTo": "2026-12-28"
-        },
-        "join": {
-          "qtyMatched": true,
-          "bookMatched": true,
-          "displayShares": 10,
-          "inputShares": 10,
-          "displayBook": 600,
-          "inputBook": 600,
-          "plaidQty": 0,
-          "plaidShares": 10,
-          "plaidBook": 600,
-          "snapshotKind": "primary",
-          "pendingPlaid": true,
-          "inputAsOf": "2026-12-29T05:50:00+08:00",
-          "holdingsAsOf": "2026-12-31 05:32 CST",
-          "asofMatched": false,
-          "carryForward": true,
-          "holdingsConnectionUpdated": null
-        },
-        "observedPeriod": {
-          "strategyCostPerShare": -156.03,
-          "from": "2025-01-01",
-          "to": "2026-12-28",
-          "lifetime": false
-        },
-        "strategyDisplayMode": "approximate_audited_history",
-        "strategyPrefix": null,
-        "strategySuffix": null,
-        "strategyFallback": null,
-        "feesMissing": [
-          "commission on 2026-12-28 BOUGHT 10 VSAT @60 unknown, not invented"
-        ],
-        "assignmentExcluded": 0,
-        "knownComponents": {
-          "scope": "Audited 2025-01-01 through 2026-12-28 (official YTD statement + Nov monthly + Plaid + 2026-12-28 IB buy confirmation); 2026 closed short puts realized net $2,160.2844116, 0 realized stock P&L, 10 shares bought @60 on 2026-12-28 (commission pending broker absorption).",
-          "realized_stock_net_in_covered_period": "0",
-          "realized_option_net_excluding_embedded_puts_in_covered_period": "2160.2844116",
-          "assigned_call_credit_included_once_in_option_pnl": "0",
-          "strategy_cost_total_if_no_earlier_unembedded_pnl": "-1560.2844116",
-          "strategy_cost_per_share_if_no_earlier_unembedded_pnl": "-156.02844116",
-          "reconstructed_current_quantity": "10",
-          "reconstructed_broker_basis": "600.0000",
-          "broker_basis_minus_reconstruction": "0"
-        },
-        "gaps": [
-          "Account inception date and pre-2025 realized history not confirmed; absence of returned older data is not proof of lifetime zero.",
-          "2026-12-28 BOUGHT 10 VSAT @60 commission unknown and position not yet absorbed by Plaid (connection status error since 2026-12-21T17:09:01Z); remaining book basis will reconcile once official broker statement or Plaid refreshes."
-        ],
-        "holdingsSyncWarning": null,
-        "methodology": "economic-attribution-v1",
-        "components": {
-          "remainingStockBookCost": 600,
-          "historicalRealizedStockNetProfitNotAlreadyEmbedded": null,
-          "historicalRealizedOptionNetProfitNotAlreadyEmbedded": null,
-          "currentShares": 10
-        }
-      }
-    },
-    {
       "ticker": "SOXL",
       "name": "Direxion Shares ETF Trust",
       "qty": 10,
-      "price": 35.42,
-      "mv": 354.2,
+      "price": 33.7,
+      "mv": 337,
       "cost": 801,
       "sector": "其他",
       "color": "#64748b",
-      "pl": -446.8,
-      "pct_stock": 0.3,
-      "pct_nav": 0.26,
+      "pl": -464,
+      "pct_stock": 0.29,
+      "pct_nav": 0.25,
       "daily_pl": null,
       "costs": {
         "brokerCostPerShare": 80.1,
         "displayBookTotal": 801,
-        "displayUnrealized": -446.8,
+        "displayUnrealized": -464,
         "bookSource": "plaid_holdings",
         "rawOverlayBook": 801,
         "plaidOfficial": {
@@ -1038,7 +1044,7 @@
           "snapshotKind": "primary",
           "pendingPlaid": false,
           "inputAsOf": "2026-12-19T05:52:00+08:00",
-          "holdingsAsOf": "2026-12-31 05:32 CST",
+          "holdingsAsOf": "2027-01-01 05:31 CST",
           "asofMatched": false,
           "carryForward": true,
           "holdingsConnectionUpdated": null
@@ -1081,91 +1087,91 @@
       }
     }
   ],
-  "stock_total": 117199.2,
+  "stock_total": 117517.8,
   "sectors": [
     {
       "name": "太空",
-      "amount": 43779.8,
-      "pct_stock": 37.36,
+      "amount": 42718.5,
+      "pct_stock": 36.35,
       "color": "#2563eb",
       "holdings": [
         {
           "ticker": "RKLB",
-          "amount": 35818.2,
-          "pct_stock": 30.56,
-          "pct_sector": 81.81
+          "amount": 34806.5,
+          "pct_stock": 29.62,
+          "pct_sector": 81.48
         },
         {
           "ticker": "ECHO",
-          "amount": 7961.6,
-          "pct_stock": 6.79,
-          "pct_sector": 18.19
+          "amount": 7912,
+          "pct_stock": 6.73,
+          "pct_sector": 18.52
         }
       ]
     },
     {
       "name": "AI基建",
-      "amount": 59152,
-      "pct_stock": 50.47,
+      "amount": 59578.8,
+      "pct_stock": 50.7,
       "color": "#9333ea",
       "holdings": [
         {
           "ticker": "SPCX",
-          "amount": 55870,
-          "pct_stock": 47.67,
-          "pct_sector": 94.45
+          "amount": 56365.8,
+          "pct_stock": 47.96,
+          "pct_sector": 94.61
         },
         {
           "ticker": "APLD",
-          "amount": 3282,
-          "pct_stock": 2.8,
-          "pct_sector": 5.55
+          "amount": 3213,
+          "pct_stock": 2.73,
+          "pct_sector": 5.39
         }
       ]
     },
     {
       "name": "医疗",
-      "amount": 1229,
-      "pct_stock": 1.05,
+      "amount": 1200,
+      "pct_stock": 1.02,
       "color": "#22c55e",
       "holdings": [
         {
           "ticker": "HIMS",
-          "amount": 1229,
-          "pct_stock": 1.05,
+          "amount": 1200,
+          "pct_stock": 1.02,
           "pct_sector": 100
         }
       ]
     },
     {
       "name": "其他",
-      "amount": 13038.4,
-      "pct_stock": 11.12,
+      "amount": 14020.5,
+      "pct_stock": 11.93,
       "color": "#64748b",
       "holdings": [
         {
           "ticker": "NVDA",
-          "amount": 9566.9,
-          "pct_stock": 8.16,
-          "pct_sector": 73.37
+          "amount": 9439.5,
+          "pct_stock": 8.03,
+          "pct_sector": 67.33
         },
         {
           "ticker": "ASTS",
-          "amount": 2519,
-          "pct_stock": 2.15,
-          "pct_sector": 19.32
+          "amount": 2483,
+          "pct_stock": 2.11,
+          "pct_sector": 17.71
         },
         {
           "ticker": "VSAT",
-          "amount": 598.3,
-          "pct_stock": 0.51,
-          "pct_sector": 4.59
+          "amount": 1761,
+          "pct_stock": 1.5,
+          "pct_sector": 12.56
         },
         {
           "ticker": "SOXL",
-          "amount": 354.2,
-          "pct_stock": 0.3,
-          "pct_sector": 2.72
+          "amount": 337,
+          "pct_stock": 0.29,
+          "pct_sector": 2.4
         }
       ]
     }
@@ -1247,11 +1253,11 @@
       "held": 9,
       "verified": 0,
       "provisional": 0,
-      "approximate": 9,
+      "approximate": 8,
       "partial": 0,
       "missing": 0,
       "qty0": 0,
-      "qty_mismatch": 0,
+      "qty_mismatch": 1,
       "asof_mismatch": 0
     },
     "notes": [
